@@ -85,12 +85,12 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [x] 22. `/aktualnosci/[slug]` (bez bloku „Inne aktualności” – decyzja)
 - [x] 23. `/osteopata-dzieciecy`
 - [x] 24. `/neurologopeda-katowice`
-- [ ] 25. `/terapia-ortopedyczna`
+- [x] 25. `/terapia-ortopedyczna`
 - [ ] 26. `/fizjoterapia-sportowa`
 - [ ] 27. `/psycholog-dzieciecy`
 - [ ] 28. `/trener-personalny-dla-dzieci`
 - [ ] 29. `/trening-personalny-dla-kobiet-w-ciazy-i-po-porodzie`
-- [ ] 30. Raport (zebrane po drodze: aktualność „Nowy fizjoterapeuta…” – „specjalizujący się w ortopedii”; „Osteopata w Dobrym Miejscu!” – „pasją”, „na najwyższym poziomie”, „najlepszych specjalistów” oraz duże `imageHeight` dla zdjęcia portretowego; `osteopatiaDziecica`: „profesjonalne kształcenie… co gwarantuje wysoki poziom wiedzy”, „Szczególnie polecamy wizytę profilaktyczną”, baner „najlepszy start w życie”; `neurologopeda`: „z bogatym doświadczeniem klinicznym”, „każdy poczuł się w dobrych rękach”, baner „najlepszą drogę wsparcia”, „pozwoli na uzyskanie lepszych efektów terapeutycznych”): wpisy i pola w Contentful do poprawy wg `ZMIANY-TRESCI.md` (bez zmian w kodzie)
+- [ ] 30. Raport (zebrane po drodze: aktualność „Nowy fizjoterapeuta…” – „specjalizujący się w ortopedii”; „Osteopata w Dobrym Miejscu!” – „pasją”, „na najwyższym poziomie”, „najlepszych specjalistów” oraz duże `imageHeight` dla zdjęcia portretowego; `osteopatiaDziecica`: „profesjonalne kształcenie… co gwarantuje wysoki poziom wiedzy”, „Szczególnie polecamy wizytę profilaktyczną”, baner „najlepszy start w życie”; `neurologopeda`: „z bogatym doświadczeniem klinicznym”, „każdy poczuł się w dobrych rękach”, baner „najlepszą drogę wsparcia”, „pozwoli na uzyskanie lepszych efektów terapeutycznych”; `terapiaOrtopedyczna`: lead „kompleksową terapię… z empatią, wiedzą i ogromnym zaangażowaniem”, „z bogatym doświadczeniem”, sekcja „Dlaczego warto?” (obietnice: „przyspieszyć powrót”, „zmniejszyć ból”), „nasi pacjenci chętniej i szybciej wracają”): wpisy i pola w Contentful do poprawy wg `ZMIANY-TRESCI.md` (bez zmian w kodzie)
 
 ### F. Usługi z treścią w kodzie
 
