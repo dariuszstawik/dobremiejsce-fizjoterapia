@@ -77,7 +77,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 ### E. Szablony i strony z Contentful
 
 - [x] 18. Nowy wygląd `page-template`
-- [ ] 19. `/blog`
+- [x] 19. `/blog`
 - [ ] 20. `/blog/[slug]`
 - [ ] 21. `/aktualnosci`
 - [ ] 22. `/aktualnosci/[slug]`
