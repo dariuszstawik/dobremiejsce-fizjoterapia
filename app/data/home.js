@@ -124,3 +124,30 @@ export const FOUNDERS = [
 
 // Liczba specjalistów – do potwierdzenia (ZMIANY-TRESCI.md)
 export const TEAM_SIZE = 16;
+
+// „Jak umówić pierwszą wizytę?” – kroki.
+export const FIRST_VISIT_STEPS = [
+  {
+    title: "Wybierz specjalistę lub zadzwoń",
+    text: "Jeśli nie wiesz, do kogo się zgłosić, zadzwoń – pomożemy dobrać specjalistę.",
+  },
+  {
+    title: "Przyjdź na wizytę diagnostyczną",
+    text: "Wizyta trwa godzinę: wywiad, badanie i omówienie wyników. Zabierz dokumentację medyczną dziecka.",
+  },
+  {
+    title: "Otrzymaj plan terapii",
+    text: "Ustalamy częstotliwość spotkań i ćwiczenia do domu.",
+  },
+];
+
+// „Przykładowe ceny” (cena od). Pełny cennik: app/cennik/page.js – przy zmianie cen
+// sprawdź, czy te wartości nadal są najniższymi cenami w danej kategorii.
+export const SAMPLE_PRICES = [
+  { name: "Fizjoterapia dzieci", time: "45 min", price: "180 zł" },
+  { name: "Wizyta diagnostyczna fizjoterapeutyczna", time: "1 h", price: "230 zł" },
+  { name: "Terapia integracji sensorycznej", time: "45 min", price: "180 zł" },
+  { name: "Logopedia / neurologopedia", time: "30 min", price: "130 zł" },
+  { name: "Osteopatia", time: "", price: "230 zł" },
+  { name: "Trening personalny dziecka", time: "45 min", price: "150 zł" },
+];

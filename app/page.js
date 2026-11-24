@@ -4,6 +4,8 @@ import AgeGroups from "./components/home/AgeGroups";
 import Services from "./components/home/Services";
 import HowWeWork from "./components/home/HowWeWork";
 import TeamTeaser from "./components/home/TeamTeaser";
+import Reviews from "./components/home/Reviews";
+import FirstVisit from "./components/home/FirstVisit";
 import SectionTitle from "./components/section-title";
 import Button from "./components/Button";
 import BlogCard from "./components/blog-card";
@@ -39,16 +41,8 @@ export default async function Home() {
       <Services />
       <HowWeWork />
       <TeamTeaser />
-      <SectionTitle title="Opinie klientów" />
-
-      <script
-        src="https://static.elfsight.com/platform/platform.js"
-        async
-      ></script>
-      <div
-        className="elfsight-app-09f8947f-4893-4371-af58-0d0a25bb0561"
-        data-elfsight-app-lazy
-      ></div>
+      <Reviews />
+      <FirstVisit />
       <div className="container mt-24 mb-48 px-4 mx-auto max-w-[90%] flex flex-col lg:flex-row gap-16">
         <div className="max-w-[100%] lg:max-w-[50%] mx-auto flex flex-col gap-10">
           <div>

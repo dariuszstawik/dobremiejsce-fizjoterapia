@@ -33,7 +33,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] CookieYes zgłasza błąd na `localhost` (baner przypisany do domeny produkcyjnej) – sprawdzić na podglądzie Vercel.
 - [ ] Strona `/regulamin-podmiotu-leczniczego` nie ma linku nigdzie na stronie (ani w starej stopce, ani w makiecie) – dodać do stopki obok „Informacji dla pacjenta”?
 - [ ] Jednorazowo (1 na ~10 wczytań) wystąpił w konsoli błąd hydracji React #418 na stronie głównej – prawdopodobnie wyścig ze skryptami Elfsight/CookieYes; obserwować przy kolejnych testach.
-- [ ] Strona główna ładuje skrypt Elfsight drugi raz (obok layoutu) → w konsoli „Application google-reviews is already registered” – do naprawy w punkcie 14.
+- [ ] Elfsight: podwójny skrypt platformy usunięty (pkt 14). Błąd „Application google-reviews is already registered” zostaje, bo dwa widżety opinii (plakietka i sekcja) używają różnych wersji aplikacji (v3.58.3 / v3.58.4) – do ujednolicenia w panelu Elfsight (np. ponowne zapisanie obu widżetów). Tam też ewentualnie kolory kart (tło `#FFF7EE`).
 - [ ] Notki założycielek na stronie głównej (z makiety): „specjalizuje się w terapii wcześniaków / dzieci z MPD” – wg CLAUDE.md tylko przy formalnej specjalizacji; na O nas zmieniono na „w pracy zajmuje się głównie”. Ujednolicić? (`FOUNDERS` w `app/data/home.js`)
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
 
@@ -60,7 +60,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [x] 11. „W czym możemy pomóc?” – grupy wiekowe
 - [x] 12. „Specjaliści w jednym miejscu” – karty usług
 - [x] 13. „Jak pracujemy” + „Poznaj nasz zespół”
-- [ ] 14. „Opinie klientów” + „Jak umówić pierwszą wizytę?”
+- [x] 14. „Opinie klientów” (widżet Elfsight – decyzja) + „Jak umówić pierwszą wizytę?”
 - [ ] 15. FAQ + wpisy bloga + Kontakt; usunięcie nieużywanych starych komponentów strony głównej
 
 ### D. O nas (`/o-nas`) wg `o-nas-v2`
