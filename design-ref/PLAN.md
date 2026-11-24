@@ -19,6 +19,8 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 
 ## Decyzje
 
+- Wpis na blogu: blok „Przeczytaj też” (3 inne wpisy) – zgoda na dodatkowe zapytanie do Contentful o listę `blogPost` (punkt 20).
+
 - Nowe zdjęcia z `assets/nowe-foto/` – na razie pomijamy, używamy zdjęć z makiet.
 - Nagłówek i mobilny pasek „Zadzwoń / Umów wizytę” są w `app/layout.js` (stary `Navbar` usunięty z podstron).
 - Opis meta strony: „Dobre Miejsce w Katowicach: fizjoterapia niemowląt i dzieci, osteopatia, neurologopedia, integracja sensoryczna. ul. Waltera-Jankego 48/1, tel. 577 611 464.”
@@ -78,7 +80,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 
 - [x] 18. Nowy wygląd `page-template`
 - [x] 19. `/blog`
-- [ ] 20. `/blog/[slug]`
+- [x] 20. `/blog/[slug]` (+ „Przeczytaj też” – nowe zapytanie o listę `blogPost`, za zgodą)
 - [ ] 21. `/aktualnosci`
 - [ ] 22. `/aktualnosci/[slug]`
 - [ ] 23. `/osteopata-dzieciecy`

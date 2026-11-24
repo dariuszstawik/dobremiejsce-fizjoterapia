@@ -3,12 +3,15 @@ import Link from "next/link";
 
 // Karta wpisu (blog / aktualności): zdjęcie, tytuł, wstęp, „Czytaj dalej”.
 // Cała karta jest klikalna (link na tytule rozciągnięty na kartę – after:absolute).
-export default function BlogCard({ title, lead, img, href, headingLevel = 2 }) {
+// tone="white" – na kremowym tle sekcji (np. „Przeczytaj też”)
+export default function BlogCard({ title, lead, img, href, headingLevel = 2, tone = "cream" }) {
   const imgUrl = img?.fields?.file?.url ? `https:${img.fields.file.url}` : null;
   const Heading = `h${headingLevel}`;
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-card bg-cream transition-colors duration-200 hover:bg-blush">
+    <article
+      className={`group relative flex h-full flex-col overflow-hidden rounded-card transition-colors duration-200 hover:bg-blush ${tone === "white" ? "bg-white" : "bg-cream"}`}
+    >
       {imgUrl ? (
         <Image
           src={imgUrl}
