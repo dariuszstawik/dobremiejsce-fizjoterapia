@@ -34,6 +34,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Strona `/regulamin-podmiotu-leczniczego` nie ma linku nigdzie na stronie (ani w starej stopce, ani w makiecie) – dodać do stopki obok „Informacji dla pacjenta”?
 - [ ] Jednorazowo (1 na ~10 wczytań) wystąpił w konsoli błąd hydracji React #418 na stronie głównej – prawdopodobnie wyścig ze skryptami Elfsight/CookieYes; obserwować przy kolejnych testach.
 - [ ] Strona główna ładuje skrypt Elfsight drugi raz (obok layoutu) → w konsoli „Application google-reviews is already registered” – do naprawy w punkcie 14.
+- [ ] Notki założycielek na stronie głównej (z makiety): „specjalizuje się w terapii wcześniaków / dzieci z MPD” – wg CLAUDE.md tylko przy formalnej specjalizacji; na O nas zmieniono na „w pracy zajmuje się głównie”. Ujednolicić? (`FOUNDERS` w `app/data/home.js`)
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
 
 ## Punkty planu
@@ -58,7 +59,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [x] 10. Hero
 - [x] 11. „W czym możemy pomóc?” – grupy wiekowe
 - [x] 12. „Specjaliści w jednym miejscu” – karty usług
-- [ ] 13. „Jak pracujemy” + „Poznaj nasz zespół”
+- [x] 13. „Jak pracujemy” + „Poznaj nasz zespół”
 - [ ] 14. „Opinie klientów” + „Jak umówić pierwszą wizytę?”
 - [ ] 15. FAQ + wpisy bloga + Kontakt; usunięcie nieużywanych starych komponentów strony głównej
 

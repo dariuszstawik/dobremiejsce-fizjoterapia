@@ -76,3 +76,51 @@ export const AGE_GROUPS = [
     ],
   },
 ];
+
+// „Jak pracujemy” – 4 karty z faktami (ikony przypisane w komponencie HowWeWork).
+export const HOW_WE_WORK = [
+  {
+    key: "specjalnosci",
+    title: "Kilka specjalności w jednej placówce",
+    text: "W Dobrym Miejscu przyjmują fizjoterapeuci, neurologopedzi, logopedzi, osteopaci i terapeuci integracji sensorycznej. Specjaliści prowadzący terapię jednego dziecka mogą się ze sobą konsultować.",
+  },
+  {
+    key: "noworodki",
+    title: "Praca z noworodkami i wcześniakami",
+    text: "Przyjmujemy niemowlęta urodzone przedwcześnie i po pobycie na oddziale intensywnej terapii noworodka. Założycielki pracowały na oddziałach szpitalnych dla dzieci.",
+  },
+  {
+    key: "diagnostyka",
+    title: "Diagnostyka rozwoju niemowląt",
+    text: "Ocenę rozwoju niemowląt prowadzimy m.in. metodami HINE i Prechtla, od pierwszych tygodni życia.",
+  },
+  {
+    key: "zabawa",
+    title: "Ćwiczenia w formie zabawy i zalecenia do domu",
+    text: "Zajęcia z dziećmi prowadzimy z wykorzystaniem zabawy. Rodzice otrzymują ćwiczenia i wskazówki do wykonywania w domu.",
+  },
+];
+
+// „Poznaj nasz zespół” – założycielki.
+// UWAGA: [w nawiasach] placeholdery do uzupełnienia przed publikacją (design-ref/ZMIANY-TRESCI.md).
+export const FOUNDERS = [
+  {
+    name: "Kamila Włodarczyk",
+    role: "Fizjoterapeutka dziecięca, specjalizuje się w terapii wcześniaków",
+    bio: "Pracuje w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Szpitalu Miejskim w Rudzie Śląskiej [sprawdzić], na oddziałach neonatologicznych [sprawdzić]. Prowadzi diagnostykę i terapię niemowląt, w tym metodami [np. NDT-Bobath, HINE – uzupełnić kursy]. Współzałożycielka Dobrego Miejsca.",
+    img: "/home/kamila.jpg",
+    href: "/kamila-wlodarczyk",
+    cta: "więcej o Kamili",
+  },
+  {
+    name: "Martyna Cesarczyk",
+    role: "Fizjoterapeutka dziecięca, specjalizuje się w terapii dzieci z mózgowym porażeniem dziecięcym",
+    bio: "Pracowała w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Centrum Terapii Olinek w Warszawie [sprawdzić nazwę]. Prowadzi terapię dzieci [zakres wiekowy / metody – uzupełnić]. Współzałożycielka Dobrego Miejsca.",
+    img: "/home/martyna.jpg",
+    href: "/martyna-cesarczyk",
+    cta: "więcej o Martynie",
+  },
+];
+
+// Liczba specjalistów – do potwierdzenia (ZMIANY-TRESCI.md)
+export const TEAM_SIZE = 16;

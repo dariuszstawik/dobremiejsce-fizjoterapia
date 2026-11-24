@@ -2,9 +2,9 @@ import Image from "next/image";
 import Hero from "./components/home/Hero";
 import AgeGroups from "./components/home/AgeGroups";
 import Services from "./components/home/Services";
-import TeamSectionHomepage from "./components/team-section-homepage";
+import HowWeWork from "./components/home/HowWeWork";
+import TeamTeaser from "./components/home/TeamTeaser";
 import SectionTitle from "./components/section-title";
-import FeaturesHomepage from "./components/features-homepage";
 import Button from "./components/Button";
 import BlogCard from "./components/blog-card";
 import Link from "next/link";
@@ -37,9 +37,8 @@ export default async function Home() {
 
       <AgeGroups />
       <Services />
-      <TeamSectionHomepage />
-      <SectionTitle title="Dlaczego my?" />
-      <FeaturesHomepage />
+      <HowWeWork />
+      <TeamTeaser />
       <SectionTitle title="Opinie klientów" />
 
       <script

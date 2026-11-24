@@ -23,6 +23,7 @@ export default function SectionHeading({
   level = 2,
   id,
   className,
+  introClassName,
 }) {
   const Heading = `h${level}`;
 
@@ -39,7 +40,10 @@ export default function SectionHeading({
         {title}
       </Heading>
       {intro && (
-        <p className="mt-1.5 max-w-[560px] text-base text-ink-body text-pretty">{intro}</p>
+        // introClassName zastępuje domyślną szerokość wstępu (max-w-[560px])
+        <p className={cx("mt-1.5 text-base text-ink-body text-pretty", introClassName ?? "max-w-[560px]")}>
+          {intro}
+        </p>
       )}
     </div>
   );

@@ -18,12 +18,18 @@ export default function IconTile({
   size = "md",
   framed = false,
   iconSize,
+  iconClassName,
   stroke = 1.5,
   className,
 }) {
   const defaultIconSize = size === "lg" ? 64 : framed ? 28 : 32;
   const icon = Icon && (
-    <Icon size={iconSize ?? defaultIconSize} stroke={stroke} aria-hidden="true" />
+    <Icon
+      size={iconSize ?? defaultIconSize}
+      stroke={stroke}
+      aria-hidden="true"
+      className={iconClassName}
+    />
   );
 
   return (
