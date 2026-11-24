@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Hero from "./components/home/Hero";
+import AgeGroups from "./components/home/AgeGroups";
 import TeamSectionHomepage from "./components/team-section-homepage";
 import SectionTitle from "./components/section-title";
 import FeaturesHomepage from "./components/features-homepage";
-import ParagraphWithImageOnTheRight from "./components/paragraph-with-image-on-the-right";
 import Button from "./components/Button";
 import BlogCard from "./components/blog-card";
 import Link from "next/link";
@@ -34,86 +34,7 @@ export default async function Home() {
 
       <Hero />
 
-      <div className="container px-4 mx-auto max-w-[90%]">
-        <SectionTitle title="W czym możemy pomóc?" />
-        <div className="max-w-6xl mx-auto">
-          <ParagraphWithImageOnTheRight
-            title="Fizjoterapia niemowląt i&nbsp;wcześniaków"
-            subtitle="oferta"
-            img="/004blob.webp"
-            alt="Fizjoterapeutka dziecięca ćwiczy z niemowlęciem"
-            isLeft
-          >
-            <>
-              Fizjoterapia niemowląt w Katowicach: wspieramy prawidłowy rozwój
-              wcześniaków i niemowląt z zaburzeniami napięcia mięśniowego
-              <div className="flex flex-col gap-6 mr-auto mt-6">
-                <Button
-                  className="mr-auto mt-6"
-                  title="rehabilitacja wcześniaków"
-                  href="/rehabilitacja-wczesniakow"
-                />
-
-                <Button
-                  className="mr-auto mt-6"
-                  title="rehabilitacja niemowląt"
-                  href="/rehabilitacja-noworodkow"
-                />
-              </div>
-            </>
-          </ParagraphWithImageOnTheRight>
-        </div>
-
-        <div className="max-w-6xl mx-auto ">
-          <ParagraphWithImageOnTheRight
-            title="Diagnostyka rozwoju"
-            subtitle="oferta"
-            img="/003blob.webp"
-            alt="Dobre Miejsce w Katowicach zaprasza!"
-          >
-            Wczesne wykrywanie trudności rozwojowych metodami Prechtla i HINE
-            <div className="flex flex-col gap-6 mr-auto mt-6">
-              <Button
-                className="mr-auto mt-6"
-                title="diagnostyka Prechtla"
-                href="/diagnostyka-metoda-prechtla"
-              />
-
-              <Button
-                className="mr-auto mt-6"
-                title="diagnostyka Hine"
-                href="/diagnostyka-hine"
-              />
-            </div>
-          </ParagraphWithImageOnTheRight>
-        </div>
-
-        <div className="max-w-6xl mx-auto">
-          <ParagraphWithImageOnTheRight
-            title="Terapia integracji sensorycznej SI"
-            subtitle="oferta"
-            img="/terapiasiblob.webp"
-            alt="Dobre Miejsce w Katowicach zaprasza!"
-            buttonLink="/terapia-si-w-katowicach"
-            buttonTitle="dowiedz się więcej"
-            isLeft
-          >
-            Pomoc w lepszym rozumieniu i przetwarzaniu bodźców
-          </ParagraphWithImageOnTheRight>
-        </div>
-        <div className="max-w-6xl mx-auto">
-          <ParagraphWithImageOnTheRight
-            title="Korekcja wad postawy"
-            subtitle="oferta"
-            img="/wadypostawyblob1.webp"
-            alt="Korekcja wad postawy u dzieci – ćwiczenia na macie"
-            buttonLink="/terapia-wad-postawy-u-dzieci"
-            buttonTitle="dowiedz się więcej"
-          >
-            Profilaktyka i terapia problemów z postawą ciała
-          </ParagraphWithImageOnTheRight>
-        </div>
-      </div>
+      <AgeGroups />
       <TeamSectionHomepage />
       <SectionTitle title="Dlaczego my?" />
       <FeaturesHomepage />

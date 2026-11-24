@@ -2,7 +2,7 @@ import { Fade } from "react-awesome-reveal";
 
 export default function FeaturesHomepage() {
   return (
-    <section className="mt-12 mb-24">
+    <section className="relative mt-12 mb-24">
       <div className="bgy1-blur absolute right-0 top-0 z-0 h-full w-full opacity-20 sm:hidden"></div>
       <div className="container mx-auto px-8 sm:max-w-xl md:max-w-full md:px-24 lg:max-w-screen-xl lg:px-8">
         <Fade direction="bottom" delay="30" triggerOnce>

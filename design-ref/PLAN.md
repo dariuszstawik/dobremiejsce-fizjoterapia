@@ -26,7 +26,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 
 ## Otwarte kwestie
 
-- [ ] **Skolioza (FITS)** i **Logopeda** (menu „Oferta”) nie mają własnych podstron – tymczasowo prowadzą do „Wad postawy” i „Neurologopedy”.
+- [ ] **Skolioza (FITS)** i **Logopeda** (menu „Oferta”) nie mają własnych podstron – tymczasowo prowadzą do „Wad postawy” i „Neurologopedy”. To samo w pigułkach grup wiekowych na stronie głównej: „Terapia skolioz FITS” → wady postawy, „Logopedia” → neurologopeda, a „Fizjoterapia” u Malucha (1–3 lata) → fizjoterapia niemowląt (`app/data/home.js`).
 - [ ] Menu „Oferta” wg makiety nie zawiera **treningu dla kobiet w ciąży** ani **psychologa** – podstrony istnieją, ale nie ma do nich linku z menu. Dodać trening do grupy „Ruch i trening”?
 - [ ] Ostrzeżenia Next 16: `images.domains` → `images.remotePatterns`, `middleware.js` → `proxy.js` – osobny commit, za zgodą.
 - [ ] `npm audit`: 15 podatności w zależnościach (m.in. `next`, `postcss`) – osobny krok z aktualizacją, najlepiej przed publikacją.
@@ -55,7 +55,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 ### C. Strona główna (`/`) wg `strona-glowna-v6`
 
 - [x] 10. Hero
-- [ ] 11. „W czym możemy pomóc?” – grupy wiekowe
+- [x] 11. „W czym możemy pomóc?” – grupy wiekowe
 - [ ] 12. „Specjaliści w jednym miejscu” – karty usług
 - [ ] 13. „Jak pracujemy” + „Poznaj nasz zespół”
 - [ ] 14. „Opinie klientów” + „Jak umówić pierwszą wizytę?”
