@@ -35,6 +35,10 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Jednorazowo (1 na ~10 wczytań) wystąpił w konsoli błąd hydracji React #418 na stronie głównej – prawdopodobnie wyścig ze skryptami Elfsight/CookieYes; obserwować przy kolejnych testach.
 - [ ] Elfsight: podwójny skrypt platformy usunięty (pkt 14). Błąd „Application google-reviews is already registered” zostaje, bo dwa widżety opinii (plakietka i sekcja) używają różnych wersji aplikacji (v3.58.3 / v3.58.4) – do ujednolicenia w panelu Elfsight (np. ponowne zapisanie obu widżetów). Tam też ewentualnie kolory kart (tło `#FFF7EE`).
 - [ ] Notki założycielek na stronie głównej (z makiety): „specjalizuje się w terapii wcześniaków / dzieci z MPD” – wg CLAUDE.md tylko przy formalnej specjalizacji; na O nas zmieniono na „w pracy zajmuje się głównie”. Ujednolicić? (`FOUNDERS` w `app/data/home.js`)
+- [ ] Build co jakiś czas przerywa się na pobieraniu fontu Google (`next/font/google`, 3 razy w tej sesji). Propozycja: font Figtree w projekcie przez `next/font/local` – build bez zależności od sieci.
+- [ ] Strona główna nie pokazuje już aktualności (makieta), ale zapytanie o `news` w `app/page.js` zostało (bez zmian w pobieraniu danych bez zgody). Usunąć je?
+- [ ] Pakiet `reactjs-popup` nie jest już używany (usunięty `simple-popup`) – do odinstalowania w punkcie 63, za zgodą.
+- [x] Wpis „Kiedy warto zgłosić się z niemowlakiem do osteopaty?” istnieje w Contentful (ze zdjęciem `niemowlak.webp`) – punkt z `ZMIANY-TRESCI.md` załatwiony.
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
 
 ## Punkty planu
@@ -61,7 +65,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [x] 12. „Specjaliści w jednym miejscu” – karty usług
 - [x] 13. „Jak pracujemy” + „Poznaj nasz zespół”
 - [x] 14. „Opinie klientów” (widżet Elfsight – decyzja) + „Jak umówić pierwszą wizytę?”
-- [ ] 15. FAQ + wpisy bloga + Kontakt; usunięcie nieużywanych starych komponentów strony głównej
+- [x] 15. FAQ + wpisy bloga + Kontakt; usunięcie nieużywanych starych komponentów strony głównej
 
 ### D. O nas (`/o-nas`) wg `o-nas-v2`
 

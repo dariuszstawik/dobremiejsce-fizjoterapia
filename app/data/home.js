@@ -151,3 +151,31 @@ export const SAMPLE_PRICES = [
   { name: "Osteopatia", time: "", price: "230 zł" },
   { name: "Trening personalny dziecka", time: "45 min", price: "150 zł" },
 ];
+
+// „Najczęściej zadawane pytania” (akordeon, pierwsze pytanie otwarte).
+export const FAQ = [
+  {
+    q: "Do kogo iść najpierw?",
+    a: "Najczęściej zaczynamy od wizyty diagnostycznej u fizjoterapeuty lub neurologopedy. W razie wątpliwości zadzwoń – doradzimy.",
+  },
+  {
+    q: "Od jakiego wieku przyjmujecie dzieci?",
+    a: "Od pierwszych dni życia, także wcześniaki po wypisie ze szpitala.",
+  },
+  {
+    q: "Czy oferujecie wizyty na NFZ?",
+    a: "Nie, wszystkie usługi są prywatne, zgodnie z cennikiem na stronie.",
+  },
+  {
+    q: "Czy przyjmujecie dorosłych?",
+    a: "Tak – osteopatia, neurologopedia, logopedia i trening w ciąży i po porodzie.",
+  },
+];
+
+// Wpisy bloga na stronie głównej (slugi wpisów `blogPost` w Contentful, w tej kolejności).
+// Gdy któregoś wpisu nie ma w Contentful, jego miejsce zajmuje najnowszy z pozostałych.
+export const FEATURED_BLOG_SLUGS = [
+  "kiedy-zglosic-sie-z-dzieckiem-do-logopedy-a-kiedy-do-neurologopedy",
+  "kiedy-warto-zglosic-sie-z-niemowlakiem-do-osteopaty",
+  "dlaczego-moje-dziecko-obraca-sie-tylko-przez-jeden-bok",
+];

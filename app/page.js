@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Hero from "./components/home/Hero";
 import AgeGroups from "./components/home/AgeGroups";
 import Services from "./components/home/Services";
@@ -6,13 +5,9 @@ import HowWeWork from "./components/home/HowWeWork";
 import TeamTeaser from "./components/home/TeamTeaser";
 import Reviews from "./components/home/Reviews";
 import FirstVisit from "./components/home/FirstVisit";
-import SectionTitle from "./components/section-title";
-import Button from "./components/Button";
-import BlogCard from "./components/blog-card";
-import Link from "next/link";
+import FaqAndBlog from "./components/home/FaqAndBlog";
+import ContactStrip from "./components/home/ContactStrip";
 import { client } from "@/lib/contentful/client";
-import BlogList from "./components/blog-list";
-import SimplePopup from "./components/simple-popup";
 
 async function getContentfulContent() {
   const resBlog = await client.getEntries({
@@ -26,58 +21,22 @@ async function getContentfulContent() {
   return { blogPosts: resBlog.items, newsPosts: resNews.items };
 }
 
+// Strona główna wg makiety design-ref/strona-glowna-v6.dc.html
 export default async function Home() {
-  const contentfulContent = await getContentfulContent();
-  const blogPosts = contentfulContent.blogPosts;
-  const newsPosts = contentfulContent.newsPosts;
-  // const blogPosts = await getContentfulContent();
+  // newsPosts nie są w nowej wersji strony głównej używane (zapytanie bez zmian – zob. PLAN.md)
+  const { blogPosts } = await getContentfulContent();
 
   return (
     <>
-
       <Hero />
-
       <AgeGroups />
       <Services />
       <HowWeWork />
       <TeamTeaser />
       <Reviews />
       <FirstVisit />
-      <div className="container mt-24 mb-48 px-4 mx-auto max-w-[90%] flex flex-col lg:flex-row gap-16">
-        <div className="max-w-[100%] lg:max-w-[50%] mx-auto flex flex-col gap-10">
-          <div>
-            <SectionTitle title="Aktualności" isAlignedLeft />
-            <div className="w-full flex flex-wrap gap-16 justify-center items-center ">
-              {blogPosts && (
-                <BlogList
-                  blogPosts={newsPosts}
-                  isOnHomepage
-                  isNews
-                  amount={1}
-                />
-              )}
-            </div>
-          </div>
-          <Button title="przejdź do aktualności" href="/aktualnosci"></Button>
-        </div>
-        <div className="max-w-[100%] lg:max-w-[50%] mx-auto flex flex-col gap-10">
-          <div>
-            <SectionTitle
-              title="Blog: pytania rodziców"
-              isAlignedLeft
-              subtitle="Fizjoterapia dzieci"
-            />
-            <div className="w-full flex flex-wrap gap-16 justify-center items-center ">
-              {blogPosts && (
-                <BlogList blogPosts={blogPosts} isOnHomepage amount={1} />
-              )}
-            </div>
-          </div>
-          <Button title="przejdź do bloga" href="/blog"></Button>
-        </div>
-        {/* <SimplePopup /> */}
-      </div>
-      {/* </div> */}
+      <FaqAndBlog blogPosts={blogPosts} />
+      <ContactStrip />
     </>
   );
 }
