@@ -17,7 +17,7 @@ export const metadata = {
       "Fizjoterapia sportowa dla dzieci i młodzieży Katowice | Dobre Miejsce",
     description:
       "Fizjoterapię sportową dzieci i młodzieży w Dobrym Miejscu prowadzi Sebastian Niemczyk – absolwent Akademii Wychowania Fizycznego w Katowicach, od 2017 roku stale rozwijający się klinicznie i szkoleniowo.",
-    url: "https://dobremiejsce-fizjoterapia.pl/osteopatia-dziecieca",
+    url: "https://dobremiejsce-fizjoterapia.pl/fizjoterapia-sportowa",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
     type: "website",
@@ -46,16 +46,12 @@ export default async function PsychologDzieciecy() {
   return (
     <>
       <PageTemplate
-        // isBlog
         title={content.fields.title}
         lead={content.fields.lead}
         img={`https:${
           content.fields.image ? content.fields.image.fields.file.url : ""
-        }`} //content.fields.image ? content.fields.image.fields.file.url : ""}
-        // alt={
-        //   content.fields.image ? content.fields.image.fields.description : ""
-        // }
-        alt=""
+        }`}
+        alt={content.fields.image?.fields?.description || ""}
         bannerTitle={content.fields.bannerTitle || ""}
         bannerBody={documentToReactComponents(content.fields.bannerBody) || ""}
       >
