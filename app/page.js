@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Hero from "./components/home/Hero";
 import AgeGroups from "./components/home/AgeGroups";
+import Services from "./components/home/Services";
 import TeamSectionHomepage from "./components/team-section-homepage";
 import SectionTitle from "./components/section-title";
 import FeaturesHomepage from "./components/features-homepage";
@@ -35,6 +36,7 @@ export default async function Home() {
       <Hero />
 
       <AgeGroups />
+      <Services />
       <TeamSectionHomepage />
       <SectionTitle title="Dlaczego my?" />
       <FeaturesHomepage />
