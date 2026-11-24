@@ -71,7 +71,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 ### D. O nas (`/o-nas`) wg `o-nas-v2`
 
 - [x] 16. Sekcje 1–5 (intro, historia z fasadą filmu FB, kompleksowe podejście, opieka od pierwszych dni, jak pracujemy)
-- [ ] 17. Sekcje 6–9 (grupy dzieci, zespół, rejestracja, „Jak do nas trafić” z fasadą mapy)
+- [x] 17. Sekcje 6–9 (grupy dzieci, zespół, rejestracja, „Jak do nas trafić” z fasadą mapy)
 
 ### E. Szablony i strony z Contentful
 

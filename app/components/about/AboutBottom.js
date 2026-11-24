@@ -1,0 +1,193 @@
+import Image from "next/image";
+import {
+  IconCheck,
+  IconClock,
+  IconInfoCircle,
+  IconMapPin,
+  IconPhone,
+  IconRoute,
+} from "@tabler/icons-react";
+import { CONTACT } from "@/app/data/site";
+import { FOUNDERS } from "@/app/data/home";
+import {
+  ABOUT_FOUNDER_TEXTS,
+  ABOUT_TEAM_OTHERS,
+  CARE_LIST,
+  DIRECTIONS_URL,
+  MAP_EMBED_SRC,
+  OPENING_HOURS,
+} from "@/app/data/about";
+import { ButtonLink, Container, Section, SectionHeading } from "@/app/components/ui";
+import TeamTeaser from "@/app/components/home/TeamTeaser";
+import MapFacade from "./MapFacade";
+
+// Strona O nas wg makiety o-nas-v2 – sekcje 6–9.
+
+// 6. „Obejmujemy opieką dzieci:” – lista z ptaszkami, notka o dorosłych, zdjęcie (białe)
+export function AboutCareList() {
+  return (
+    <section aria-labelledby="opieka-lista-tytul" className="bg-white">
+      <Container className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,400px),1fr))] items-center gap-[clamp(40px,6vw,88px)] pb-section pt-[clamp(24px,4vw,48px)]">
+        <div className="flex flex-col gap-6">
+          <SectionHeading
+            id="opieka-lista-tytul"
+            eyebrow="Dobre Miejsce w Katowicach"
+            title="Obejmujemy opieką dzieci:"
+            align="left"
+          />
+          <ul className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,230px),1fr))] gap-x-7 gap-y-3">
+            {CARE_LIST.map((item) => (
+              <li key={item} className="flex items-start gap-2.5 text-base leading-[1.45] text-ink">
+                <IconCheck
+                  size={20}
+                  stroke={2}
+                  aria-hidden="true"
+                  className="mt-px flex-none text-brand"
+                />
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p className="rounded-card bg-cream px-[22px] py-4 text-[15px] text-ink-body text-pretty">
+            <b className="font-semibold text-ink">Przyjmujemy też dorosłych</b>: osteopatia,
+            neurologopedia (m.in. porażenie nerwu twarzowego), trening dla kobiet w ciąży i po
+            porodzie.
+          </p>
+        </div>
+        <Image
+          src="/about/therapy-older.jpg"
+          alt="Fizjoterapeutka podczas ćwiczeń z dzieckiem"
+          width={975}
+          height={1300}
+          sizes="(min-width: 900px) 480px, calc(100vw - 48px)"
+          className="aspect-[.9] w-full max-w-[480px] justify-self-center object-cover object-[50%_40%]"
+          style={{ borderRadius: "44% 56% 40% 60% / 58% 42% 58% 42%" }}
+        />
+      </Container>
+    </section>
+  );
+}
+
+// 7. „Nasz zespół” – ta sama sekcja co na stronie głównej, z tekstami z makiety O nas (kremowe)
+export function AboutTeam() {
+  const founders = FOUNDERS.map((f) => ({ ...f, ...ABOUT_FOUNDER_TEXTS[f.name] }));
+  return (
+    <TeamTeaser
+      eyebrow="Dobre Miejsce"
+      title="Nasz zespół"
+      founders={founders}
+      othersText={ABOUT_TEAM_OTHERS}
+    />
+  );
+}
+
+// 8. „Rejestracja” – zdjęcie, tekst, „Umów wizytę”, telefon (białe)
+export function AboutRegistration() {
+  return (
+    <Section
+      tone="white"
+      aria-labelledby="rejestracja-tytul"
+      containerClassName="grid grid-cols-[repeat(auto-fit,minmax(min(100%,400px),1fr))] items-center gap-[clamp(40px,6vw,88px)]"
+    >
+      <Image
+        src="/about/dobremiejsce001.jpg"
+        alt="Uśmiechnięta dziewczynka bawiąca się w gabinecie"
+        width={1200}
+        height={1797}
+        sizes="(min-width: 900px) 460px, calc(100vw - 48px)"
+        className="aspect-square w-full max-w-[460px] justify-self-center object-cover object-[30%_35%]"
+        style={{ borderRadius: "52% 48% 62% 38% / 40% 54% 46% 60%" }}
+      />
+      <div className="flex max-w-[540px] flex-col gap-4">
+        <SectionHeading
+          id="rejestracja-tytul"
+          eyebrow="Dobre Miejsce w Katowicach"
+          title="Rejestracja"
+          align="left"
+        />
+        <p className="text-base text-ink-body text-pretty">
+          Wizyty umawiamy telefonicznie: {CONTACT.phone} lub przez system rezerwacji online.
+        </p>
+        <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <ButtonLink href={CONTACT.bookingUrl} size="lg">
+            Umów wizytę
+          </ButtonLink>
+          <a
+            href={CONTACT.phoneHref}
+            className="flex min-h-11 items-center gap-1.5 whitespace-nowrap font-semibold text-ink hover:text-accent"
+          >
+            <IconPhone size={18} stroke={1.75} aria-hidden="true" className="text-brand" />
+            {CONTACT.phone}
+          </a>
+        </div>
+      </div>
+    </Section>
+  );
+}
+
+function ContactItem({ icon: Icon, label, children }) {
+  return (
+    <div className="flex items-start gap-3.5">
+      <Icon size={24} stroke={1.75} aria-hidden="true" className="mt-0.5 flex-none text-brand" />
+      <div>
+        <dt className="text-sm text-ink-muted">{label}</dt>
+        <dd className="mt-0.5 text-[17px] font-semibold leading-[1.45] text-ink">{children}</dd>
+      </div>
+    </div>
+  );
+}
+
+// 9. „Jak do nas trafić” – zmiana adresu, adres/telefon/godziny, mapa (kremowe)
+export function AboutContact() {
+  return (
+    <section id="kontakt" aria-labelledby="kontakt-tytul" className="bg-cream">
+      <Container className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,380px),1fr))] items-stretch gap-[clamp(32px,5vw,64px)] py-[clamp(64px,7vw,96px)]">
+        <div className="flex flex-col gap-6">
+          <SectionHeading
+            id="kontakt-tytul"
+            eyebrow="Kontakt"
+            title="Jak do nas trafić"
+            align="left"
+          />
+          <div className="flex items-start gap-3 rounded-2xl bg-white px-5 py-4 shadow-[inset_0_0_0_1.5px_#FF6E41]">
+            <IconInfoCircle
+              size={22}
+              stroke={1.75}
+              aria-hidden="true"
+              className="mt-px flex-none text-accent"
+            />
+            <p className="text-[15px] leading-normal text-ink-lead text-pretty">
+              <strong className="font-semibold text-ink">Zmieniliśmy adres.</strong> Gabinet działa
+              teraz pod nowym adresem w Katowicach.
+            </p>
+          </div>
+          <dl className="flex flex-col gap-5">
+            <ContactItem icon={IconMapPin} label="Adres">
+              ul. Gen. Zygmunta Waltera-Jankego 48/1
+              <br />
+              40-612 Katowice
+            </ContactItem>
+            <ContactItem icon={IconPhone} label="Telefon">
+              <a href={CONTACT.phoneHref} className="text-ink hover:text-accent hover:underline">
+                {CONTACT.phone}
+              </a>
+            </ContactItem>
+            <ContactItem icon={IconClock} label="Godziny otwarcia">
+              {OPENING_HOURS}
+            </ContactItem>
+          </dl>
+          <div className="mt-1 flex flex-wrap gap-x-4 gap-y-3">
+            <ButtonLink href={CONTACT.bookingUrl} size="lg">
+              Umów wizytę
+            </ButtonLink>
+            <ButtonLink href={DIRECTIONS_URL} variant="secondary" size="lg" className="!px-6">
+              <IconRoute size={20} stroke={1.75} aria-hidden="true" />
+              Wyznacz trasę
+            </ButtonLink>
+          </div>
+        </div>
+        <MapFacade src={MAP_EMBED_SRC} address={CONTACT.address} />
+      </Container>
+    </section>
+  );
+}

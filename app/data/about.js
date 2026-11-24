@@ -69,3 +69,41 @@ export const VALUES = [
     text: "Każdy Rodzic, który jest zaniepokojony rozwojem swojego malucha, bądź potrzebuje profilaktycznej wizyty lub wsparcia w kwestiach czynności pielęgnacyjnych jest u nas miło widziany.",
   },
 ];
+
+// „Obejmujemy opieką dzieci:”
+export const CARE_LIST = [
+  "Urodzone przedwcześnie",
+  "Po długotrwałej hospitalizacji",
+  "Z zaburzeniami napięcia mięśniowego",
+  "Z zaburzeniami w rozwoju psycho-ruchowym",
+  "Z trudnościami z organizacją i integracją sensoryczną",
+  "Z zaburzeniami neurologicznymi",
+  "Z wadami genetycznymi",
+  "Z wadami postawy ciała i skoliozą",
+  "Z trudnościami w mowie, ssaniu i karmieniu",
+  "Z trudnymi emocjami i zachowaniami",
+  "Po urazach i kontuzjach sportowych",
+  "Po zabiegach ortopedycznych",
+];
+
+// Założycielki na O nas – inne role i notki niż na stronie głównej (wersja z makiety o-nas-v2)
+export const ABOUT_FOUNDER_TEXTS = {
+  "Kamila Włodarczyk": {
+    role: "Fizjoterapeutka dziecięca. W pracy zajmuje się głównie terapią wcześniaków",
+    bio: "Certyfikowana terapeutka NDT-Bobath. W pracy zajmuje się głównie rehabilitacją wcześniaków i noworodków. Ma doświadczenie pracy na oddziale intensywnej terapii noworodka.",
+  },
+  "Martyna Cesarczyk": {
+    role: "Fizjoterapeutka dziecięca. W pracy zajmuje się głównie terapią dzieci z mózgowym porażeniem dziecięcym",
+    bio: "Fizjoterapeutka pediatryczna, prowadzi terapię neurorozwojową. W pracy zajmuje się głównie dziećmi z mózgowym porażeniem dziecięcym i innymi schorzeniami neurologicznymi oraz korekcją wad postawy.",
+  },
+};
+
+export const ABOUT_TEAM_OTHERS =
+  "fizjoterapeutki, neurologopedki, logopedka, osteopaci, terapeuta SI, psycholog i trenerka.";
+
+// „Jak do nas trafić”
+export const OPENING_HOURS = "[Godziny otwarcia]"; // placeholder – do uzupełnienia (ZMIANY-TRESCI.md)
+export const MAP_EMBED_SRC =
+  "https://maps.google.com/maps?q=Waltera-Jankego%2048%2C%2040-612%20Katowice&z=16&output=embed";
+export const DIRECTIONS_URL =
+  "https://www.google.com/maps/dir/?api=1&destination=Waltera-Jankego%2048%2C%2040-612%20Katowice";

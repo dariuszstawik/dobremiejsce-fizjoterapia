@@ -5,12 +5,16 @@ import { FOUNDERS, TEAM_SIZE } from "@/app/data/home";
 import { ButtonLink, Card, Section, SectionHeading } from "@/app/components/ui";
 
 const OTHERS = TEAM_SIZE - FOUNDERS.length;
+const DEFAULT_OTHERS_TEXT =
+  "fizjoterapeutki, neurologopedki, logopedka, osteopaci, terapeuta SI i trenerka.";
 
 // „Poznaj nasz zespół” – karty założycielek i pasek „+14 kolejnych specjalistów”.
-// Używana na stronie głównej i (w punkcie 17) na stronie O nas.
+// Używana na stronie głównej i na O nas (inne nagłówki, notki założycielek i lista specjalistów).
 export default function TeamTeaser({
   eyebrow = "Zespół",
   title = "Poznaj nasz zespół",
+  founders = FOUNDERS,
+  othersText = DEFAULT_OTHERS_TEXT,
   intro = `Dobre Miejsce założyły fizjoterapeutki dziecięce Kamila Włodarczyk i Martyna Cesarczyk. Dziś tworzy je ${TEAM_SIZE} specjalistów, którzy wspólnie dbają o rozwój Twojego dziecka.`,
 }) {
   return (
@@ -25,7 +29,7 @@ export default function TeamTeaser({
       />
 
       <ul className="mx-auto grid max-w-[940px] grid-cols-[repeat(auto-fit,minmax(min(100%,380px),1fr))] gap-7">
-        {FOUNDERS.map((f) => (
+        {founders.map((f) => (
           <li key={f.name}>
             <Card className="flex h-full flex-col items-center gap-2.5 px-9 pb-9 pt-10 text-center">
               <Image
@@ -50,7 +54,7 @@ export default function TeamTeaser({
         ))}
       </ul>
 
-      <Card className="mx-auto mt-11 flex max-w-[940px] flex-wrap items-center justify-center gap-x-7 gap-y-5 px-7 py-[22px]">
+      <Card className="mx-auto mt-[clamp(28px,4vw,44px)] flex max-w-[940px] flex-wrap items-center justify-center gap-x-7 gap-y-5 px-7 py-[22px]">
         <div aria-hidden="true" className="flex items-center pl-2.5">
           {Array.from({ length: 5 }, (_, i) => (
             <span
@@ -66,7 +70,7 @@ export default function TeamTeaser({
         </div>
         <p className="max-w-[380px] text-[15px] text-ink-body text-pretty">
           <strong className="font-semibold text-ink">{OTHERS} kolejnych specjalistów:</strong>{" "}
-          fizjoterapeutki, neurologopedki, logopedka, osteopaci, terapeuta SI i trenerka.
+          {othersText}
         </p>
         <ButtonLink href="/zespol" variant="secondary">
           Poznaj cały zespół&nbsp;<span aria-hidden="true">→</span>
