@@ -12,7 +12,7 @@ export default function WitamyNaBlogu() {
       >
         {
           <>
-            <article className="max-w-4xl mx-auto">
+            <article className="prose-dm mx-auto max-w-4xl">
               <h2 className="mb-3 mt-10 text-3xl font-bold text-gray">
                 Dlaczego powstał ten blog?
               </h2>

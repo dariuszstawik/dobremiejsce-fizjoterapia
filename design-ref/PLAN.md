@@ -40,6 +40,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Pakiet `reactjs-popup` nie jest już używany (usunięty `simple-popup`) – do odinstalowania w punkcie 63, za zgodą.
 - [x] Wpis „Kiedy warto zgłosić się z niemowlakiem do osteopaty?” istnieje w Contentful (ze zdjęciem `niemowlak.webp`) – punkt z `ZMIANY-TRESCI.md` załatwiony.
 - [ ] O nas → „Kompleksowe podejście”: oprócz kwestii z `ZMIANY-TRESCI.md` także „prowadzona w przyjaznej, pełnej ciepła atmosferze” (ocena własnej pracy?) – do decyzji klienta. Opis meta O nas zmieniony na faktograficzny (stary: „najlepszą możliwą opiekę”).
+- [ ] Teksty banerów „Umów wizytę” wpisane w kodzie podstron (np. rehabilitacja wcześniaków: „profesjonalną opiekę”, „wieloletnim doświadczeniu”, „najlepszy możliwy sposób”; HINE: „klucz do skutecznej terapii”) – do poprawy w punktach 31–38 (w kodzie) i do raportu w punkcie 30 (Contentful: `bannerTitle`, `bannerBody`).
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
 
 ## Punkty planu
@@ -75,7 +76,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 
 ### E. Szablony i strony z Contentful
 
-- [ ] 18. Nowy wygląd `page-template`
+- [x] 18. Nowy wygląd `page-template`
 - [ ] 19. `/blog`
 - [ ] 20. `/blog/[slug]`
 - [ ] 21. `/aktualnosci`

@@ -1,6 +1,12 @@
-import Banner from "../banner";
 import Image from "next/image";
+import Link from "next/link";
+import Banner from "../banner";
+import { CONTACT } from "@/app/data/site";
+import { ButtonLink, Container, Eyebrow } from "@/app/components/ui";
 
+// Wspólny szablon podstron: usługi (z Contentful i w kodzie), wpisy bloga i aktualności,
+// zespół. Nagłówek jak na O nas (etykieta, H1, wstęp, „Umów wizytę”, duże zdjęcie),
+// treść w kolumnie z typografią .prose-dm, na końcu usług baner „Umów wizytę”.
 export default function PageTemplate({
   title,
   bannerTitle,
@@ -16,138 +22,77 @@ export default function PageTemplate({
   isTeamPage,
   hasNoBanner,
 }) {
+  const isPost = isBlog || isNews;
+  const isService = !isPost && !isTeamPage;
+  const showBooking = isService && !hasNoBanner;
+  // wpisy bez zdjęcia w Contentful przekazują samo „https:”
+  const hasImage = Boolean(img) && img !== "https:";
+
+  const eyebrow = isNews
+    ? "Aktualności"
+    : isBlog
+      ? "Blog: pytania rodziców"
+      : isTeamPage
+        ? "Dobre Miejsce – fizjoterapia dzieci"
+        : "Oferta";
+
   return (
-    <section className=" py-32 mt-12 md:pt-40 container mx-auto px-8 sm:max-w-xl md:max-w-full md:px-24 lg:max-w-screen-xl lg:px-8">
-      <div className="bgy1-blur absolute right-0 top-0 z-0 h-full w-full opacity-20 sm:hidden"></div>
-      {(isBlog || isNews || isTeamPage) && (
-        <Image
-          src="/blob3.svg"
-          width={1024}
-          height={512}
-          // priority
-          alt="Blog decoration"
-          className="w-[1024px] absolute bottom-64 -left-32"
-        />
-      )}
-      <div className="relative container mx-auto px-4 z-10">
-        {isNews && (
-          <p
-            className="
-mb-6 text-xl"
+    <section className="bg-white">
+      <Container className="pb-section pt-[clamp(32px,4.5vw,56px)]">
+        {isPost && (
+          <Link
+            href={isNews ? "/aktualnosci" : "/blog"}
+            className="mb-6 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-link hover:text-link-hover hover:underline"
           >
-            {" "}
-            Aktualności
-          </p>
-        )}
-        {isBlog && (
-          <p
-            className="
-mb-6 text-xl"
-          >
-            Blog: pytania rodziców
-          </p>
+            <span aria-hidden="true">←</span>
+            {isNews ? "Wszystkie aktualności" : "Wszystkie wpisy na blogu"}
+          </Link>
         )}
 
-        {isTeamPage && (
-          <p
-            className="
-mb-6 text-xl"
-          >
-            Dobre Miejsce - fizjoterapia dzieci
-          </p>
-        )}
+        <header className="flex flex-col items-start">
+          <Eyebrow>{eyebrow}</Eyebrow>
+          <h1 className="mt-2 max-w-[24ch] text-h1-sub text-ink-heading text-balance">{title}</h1>
+          {lead && (
+            <p className="mt-[18px] max-w-[68ch] text-[clamp(17px,1.1vw,19px)] leading-[1.6] text-ink-lead text-pretty">
+              {lead}
+            </p>
+          )}
+          {showBooking && (
+            <ButtonLink href={CONTACT.bookingUrl} className="mt-6 !px-6">
+              Umów wizytę
+            </ButtonLink>
+          )}
+        </header>
 
-        <div className="w-full flex justify-between items-start">
-          <h1 className="mb-6 font-heading text-4xl md:text-5xl font-bold leading-tight max-w-5xl">
-            {title}
-          </h1>
-        </div>
-
-        <p className="mb-6 text-2xl max-w-5xl ">{lead}</p>
-
-        {isBlog || isNews || isTeamPage || hasNoBanner ? (
-          <span className="block h-8" />
-        ) : (
-          <a
-            className="inline-block whitespace-nowrap rounded-full bg-orange px-5 py-4 mb-8  text-white no-underline shadow-lg hover:bg-heavy hover:text-white"
-            href="https://dobremiejscefizjoterapiadzieci.booksy.com/"
-            target="_blank"
-            rel="noreferrer noopener nofollow"
-          >
-            Umów wizytę
-          </a>
-        )}
-
-        {/* <div
-          className="mb-16 relative overflow-hidden rounded-3xl"
-          style={{ height: imgHeight ? `${imgHeight}px` : "512px" }}
-        > */}
-
-        {img && (
+        {hasImage && (
           <div
-            className="
-    mb-16 group relative w-full overflow-hidden rounded-3xl
-    h-[var(--h)] md:h-[var(--h-md)] lg:h-[var(--h-lg)]
-  "
+            className="relative mt-[clamp(32px,3.5vw,44px)] h-[var(--h)] w-full overflow-hidden rounded-card bg-cream md:h-[var(--h-md)] lg:h-[var(--h-lg)]"
             style={{
-              "--h": `${imgHeight ? imgHeight / 2 : 300}px`,
+              "--h": `${imgHeight ? imgHeight / 2 : 260}px`,
               "--h-md": `${imgHeight ?? 400}px`,
-              "--h-lg": `${imgHeight ?? 512}px`,
+              "--h-lg": `${imgHeight ?? 480}px`,
             }}
           >
-            <img
+            <Image
               src={img}
               alt={alt ?? title ?? ""}
-              className={[
-                "absolute inset-0 w-full h-full",
-                "object-cover",
-                imgBottom ? "object-bottom" : "object-center",
-                "transition-transform duration-200 group-hover:scale-105",
-                "block",
-              ].join(" ")}
-              loading="lazy"
+              fill
+              priority
+              sizes="(min-width: 1160px) 1112px, calc(100vw - 48px)"
+              className={imgBottom ? "object-cover object-bottom" : "object-cover object-center"}
             />
           </div>
         )}
-        {/* <Image
-            className="object-cover transform hover:scale-105 rounded-3xl transition duration-200"
-            src={img}
-            alt={alt || title}
-            fill
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1100px"
-            priority
-            style={{
-              objectFit: "cover",
-              objectPosition: "center",
-              // objectPosition: imgBottom ? "bottom" : "center",
-            }}
-          /> */}
 
-        {/* <img
-            src={img}
-            alt={alt || title}
-            className="w-full transform hover:scale-105 rounded-3xl transition duration-200"
-            style={{
-              objectFit: "cover",
-              // objectPosition: "center",
-              objectPosition: imgBottom ? "bottom" : "center",
-            }}
-          /> */}
-
-        {/* </div> */}
         {isTeamPage ? (
-          <div>{children}</div>
+          <div className="mt-12">{children}</div>
         ) : (
-          <article
-            className={`${isTeamPage ? "w-full" : "max-w-4xl"}  mx-auto`}
-          >
-            {children}
-            {!(isBlog || isNews || isTeamPage || hasNoBanner) && (
-              <Banner bannerTitle={bannerTitle}>{bannerBody}</Banner>
-            )}
-          </article>
+          <div className="mx-auto mt-12 max-w-[760px]">
+            <article className="prose-dm">{children}</article>
+            {showBooking && <Banner bannerTitle={bannerTitle}>{bannerBody}</Banner>}
+          </div>
         )}
-      </div>
+      </Container>
     </section>
   );
 }
