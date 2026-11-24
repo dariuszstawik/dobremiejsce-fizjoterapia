@@ -20,12 +20,12 @@ export async function generateMetadata({ params }) {
     : "https://dobremiejsce-fizjoterapia.pl/dobremiejsce009.jpg";
 
   return {
-    title: `${blogPost.fields.title || "Blog"} | Dobre Miejsce`,
+    title: `${blogPost.fields.title || "Aktualności"} | Dobre Miejsce`,
     description: blogPost.fields.lead,
     openGraph: {
-      title: `${blogPost.fields.title || "Blog"} | Dobre Miejsce`,
+      title: `${blogPost.fields.title || "Aktualności"} | Dobre Miejsce`,
       description: blogPost.fields.lead,
-      url: `https://dobremiejsce-fizjoterapia.pl/blog/${slug}`,
+      url: `https://dobremiejsce-fizjoterapia.pl/aktualnosci/${slug}`,
       siteName: "Dobre Miejsce - fizjoterapia dzieci",
       locale: "pl_PL",
       type: "website",
@@ -65,11 +65,8 @@ export default async function Page({ params }) {
         lead={blogPost.fields.lead}
         img={`https:${
           blogPost.fields.image ? blogPost.fields.image.fields.file.url : ""
-        }`} //blogPost.fields.image ? blogPost.fields.image.fields.file.url : ""}
-        // alt={
-        //   blogPost.fields.image ? blogPost.fields.image.fields.description : ""
-        // }
-        alt=""
+        }`}
+        alt={blogPost.fields.image?.fields?.description || ""}
         imgHeight={blogPost.fields.imageHeight || "512"}
       >
         {documentToReactComponents(blogPost.fields.body)}

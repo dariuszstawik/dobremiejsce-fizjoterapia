@@ -82,7 +82,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [x] 19. `/blog`
 - [x] 20. `/blog/[slug]` (+ „Przeczytaj też” – nowe zapytanie o listę `blogPost`, za zgodą)
 - [x] 21. `/aktualnosci`
-- [ ] 22. `/aktualnosci/[slug]`
+- [x] 22. `/aktualnosci/[slug]` (bez bloku „Inne aktualności” – decyzja)
 - [ ] 23. `/osteopata-dzieciecy`
 - [ ] 24. `/neurologopeda-katowice`
 - [ ] 25. `/terapia-ortopedyczna`
@@ -90,7 +90,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] 27. `/psycholog-dzieciecy`
 - [ ] 28. `/trener-personalny-dla-dzieci`
 - [ ] 29. `/trening-personalny-dla-kobiet-w-ciazy-i-po-porodzie`
-- [ ] 30. Raport: wpisy i pola w Contentful do poprawy wg `ZMIANY-TRESCI.md` (bez zmian w kodzie)
+- [ ] 30. Raport (zebrane po drodze: aktualność „Nowy fizjoterapeuta…” – „specjalizujący się w ortopedii”; „Osteopata w Dobrym Miejscu!” – „pasją”, „na najwyższym poziomie”, „najlepszych specjalistów” oraz duże `imageHeight` dla zdjęcia portretowego): wpisy i pola w Contentful do poprawy wg `ZMIANY-TRESCI.md` (bez zmian w kodzie)
 
 ### F. Usługi z treścią w kodzie
 
