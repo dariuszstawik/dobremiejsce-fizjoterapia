@@ -1,5 +1,5 @@
 import Image from "next/image";
-import HeroSection from "./components/hero-section";
+import Hero from "./components/home/Hero";
 import TeamSectionHomepage from "./components/team-section-homepage";
 import SectionTitle from "./components/section-title";
 import FeaturesHomepage from "./components/features-homepage";
@@ -32,7 +32,7 @@ export default async function Home() {
   return (
     <>
 
-      <HeroSection />
+      <Hero />
 
       <div className="container px-4 mx-auto max-w-[90%]">
         <SectionTitle title="W czym możemy pomóc?" />
