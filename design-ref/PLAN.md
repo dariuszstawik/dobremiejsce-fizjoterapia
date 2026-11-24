@@ -81,7 +81,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [x] 18. Nowy wygląd `page-template`
 - [x] 19. `/blog`
 - [x] 20. `/blog/[slug]` (+ „Przeczytaj też” – nowe zapytanie o listę `blogPost`, za zgodą)
-- [ ] 21. `/aktualnosci`
+- [x] 21. `/aktualnosci`
 - [ ] 22. `/aktualnosci/[slug]`
 - [ ] 23. `/osteopata-dzieciecy`
 - [ ] 24. `/neurologopeda-katowice`

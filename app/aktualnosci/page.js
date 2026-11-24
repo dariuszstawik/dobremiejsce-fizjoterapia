@@ -1,7 +1,6 @@
 import { client } from "@/lib/contentful/client";
-import BlogCard from "../components/blog-card";
 import BlogList from "../components/blog-list";
-import SectionTitle from "../components/section-title";
+import { Container, Eyebrow } from "../components/ui";
 
 export const metadata = {
   title: "Aktualności | Dobre Miejsce",
@@ -11,7 +10,7 @@ export const metadata = {
     title: "Aktualności | Dobre Miejsce",
     description:
       "Aktualności z życia gabinetu Dobre Miejsce - fizjoterapia dzieci",
-    url: "https://dobremiejsce-fizjoterapia.pl/blog",
+    url: "https://dobremiejsce-fizjoterapia.pl/aktualnosci",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
     type: "website",
@@ -35,20 +34,25 @@ async function getContentfulContent() {
 }
 
 export default async function Aktualnosci() {
-  const blogPosts = await getContentfulContent();
+  const newsPosts = await getContentfulContent();
 
   return (
-    <>
-      <section className="container pt-32 mb-44 px-4 mt-12 md:pt-24 mx-auto max-w-[90%] ">
-        <img
-          src="/blob3.svg"
-          className="w-[1024px] absolute bottom-64 -left-32 -z-10"
-        />
-        <SectionTitle title="Aktualności" />
-        <div className="w-full flex flex-wrap gap-16 justify-center items-center ">
-          {blogPosts && <BlogList blogPosts={blogPosts} amount={6} isNews />}
-        </div>
-      </section>
-    </>
+    <section className="bg-white">
+      <Container className="pb-section pt-[clamp(32px,4.5vw,56px)]">
+        <header className="mb-[clamp(40px,5vw,56px)] flex flex-col items-start">
+          <Eyebrow>Dobre Miejsce w Katowicach</Eyebrow>
+          <h1 className="mt-2 text-h1-sub text-ink-heading">Aktualności</h1>
+          <p className="mt-[18px] max-w-[68ch] text-[clamp(17px,1.1vw,19px)] leading-[1.6] text-ink-lead text-pretty">
+            Bieżące informacje z życia gabinetu Dobre Miejsce w Katowicach.
+          </p>
+        </header>
+
+        {newsPosts?.length ? (
+          <BlogList blogPosts={newsPosts} amount={9} isNews />
+        ) : (
+          <p className="text-ink-body">Obecnie nie ma nowych aktualności.</p>
+        )}
+      </Container>
+    </section>
   );
 }
