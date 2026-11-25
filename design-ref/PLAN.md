@@ -41,6 +41,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Notki założycielek na stronie głównej (z makiety): „specjalizuje się w terapii wcześniaków / dzieci z MPD” – wg CLAUDE.md tylko przy formalnej specjalizacji; na O nas zmieniono na „w pracy zajmuje się głównie”. Ujednolicić? (`FOUNDERS` w `app/data/home.js`)
 - [ ] Build co jakiś czas przerywa się na pobieraniu fontu Google (`next/font/google`, 3 razy w tej sesji). Propozycja: font Figtree w projekcie przez `next/font/local` – build bez zależności od sieci.
 - [ ] Strona główna nie pokazuje już aktualności (makieta), ale zapytanie o `news` w `app/page.js` zostało (bez zmian w pobieraniu danych bez zgody). Usunąć je?
+- [ ] Plik `app/pricelistData.js` (stary, płaski cennik) nie jest już nigdzie importowany (punkt 58) – do usunięcia w punkcie 63.
 - [ ] Pakiet `reactjs-popup` nie jest już używany (usunięty `simple-popup`) – do odinstalowania w punkcie 63, za zgodą.
 - [x] Wpis „Kiedy warto zgłosić się z niemowlakiem do osteopaty?” istnieje w Contentful (ze zdjęciem `niemowlak.webp`) – punkt z `ZMIANY-TRESCI.md` załatwiony.
 - [ ] O nas → „Kompleksowe podejście”: oprócz kwestii z `ZMIANY-TRESCI.md` także „prowadzona w przyjaznej, pełnej ciepła atmosferze” (ocena własnej pracy?) – do decyzji klienta. Opis meta O nas zmieniony na faktograficzny (stary: „najlepszą możliwą opiekę”).
@@ -295,6 +296,16 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Dokumentacja | „Wystawienie specjalistycznej opinii” bez czasu trwania | ok – ewentualnie dopisać, czego dotyczy opinia |
 | Nagłówek | etykieta „Dobre Miejsce – fizjoterapia dzieci” nad „Cennik usług*” | ok; ewentualnie data aktualizacji cennika („Ceny od 1 września 2026 r.”) |
 
+### `/informacje-dla-pacjenta` (punkt 58)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| **Standardy Ochrony Małoletnich** | pozycja była zakomentowana w kodzie (bez pliku) | **ważne:** podmioty pracujące z dziećmi mają obowiązek mieć i opublikować standardy ochrony małoletnich (tzw. ustawa Kamilka, od 15.02.2024, wdrożenie do 15.08.2024) – w wersji pełnej i skróconej dla dzieci. Do sprawdzenia przez gabinet; gdy będzie plik PDF – dodać pozycję do listy |
+| Lista dokumentów | brak linku do strony `/regulamin-podmiotu-leczniczego` (pełny regulamin) | dodać pozycję „Regulamin podmiotu leczniczego” z linkiem do tej strony (zob. otwarte kwestie) |
+| Opis meta | „Dokumenty i regulaminy” | „Dokumenty dla pacjentów Dobrego Miejsca w Katowicach: wyciąg z regulaminu organizacyjnego, informacja o prawach pacjenta.” |
+| Tytuł pozycji | „ Informacja o prawach pacjenta” (spacja na początku) | bez spacji |
+| Przyciski | „pobierz” | ewentualnie „pobierz PDF” (czytnik ekranu dostaje już pełną nazwę pliku) |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -377,7 +388,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 ### H. Pozostałe strony
 
 - [x] 57. `/cennik` (wyszukiwarka i dane z `pricelistData.js` bez zmian logiki)
-- [ ] 58. `/informacje-dla-pacjenta`
+- [x] 58. `/informacje-dla-pacjenta`
 - [ ] 59. `/kontakt`
 - [ ] 60. `/polityka-prywatnosci`
 - [ ] 61. `/regulamin-podmiotu-leczniczego`

@@ -20,6 +20,8 @@ export default function PricingLi({ title, description, price, download, href })
           className="inline-flex min-h-11 shrink-0 items-center rounded-full bg-accent px-5 text-sm font-semibold text-white transition-colors hover:bg-accent-hover hover:text-white"
         >
           {download}
+          {/* kilka przycisków „pobierz” na stronie – czytnik ekranu dostaje nazwę pliku */}
+          <span className="sr-only">: {title?.trim()} (PDF)</span>
         </a>
       )}
     </li>
