@@ -256,6 +256,13 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Akapit 3 | „…kieruję się **holistycznym** spojrzeniem na organizm…” | może zostać (opis podejścia) |
 | Kwalifikacje – literówki | „Integracja strukturalna… mięśniowo-powięziowe**”** – Kurs”, „Mobilizacji / Masażu / Terapii…” (dopełniacz bez „Kurs”), „Wilieme” | usunąć cudzysłów, „Mobilizacja… / Masaż… / Terapia…”, sprawdzić pisownię nazwiska prowadzącej |
 
+### `/michal-matuszak` (punkt 54)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Wstęp | „Absolwent Flanders International College of **Osteophaty**, **specjalista z wieloletnim doświadczeniem**.” | „Absolwent Flanders International College of Osteopathy.” (literówka + ocena) |
+| Zakończenie | „Zapraszam na **kompleksową** diagnostykę osteopatyczną…” | „Zapraszam na diagnostykę osteopatyczną…” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -331,7 +338,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 51. `/katarzyna-gaweda`
 - [x] 52. `/katarzyna-loranc`
 - [x] 53. `/michal-handzlik`
-- [ ] 54. `/michal-matuszak`
+- [x] 54. `/michal-matuszak`
 - [ ] 55. `/sabina-szober`
 - [ ] 56. `/sebastian-niemczyk`
 
