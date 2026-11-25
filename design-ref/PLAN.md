@@ -150,6 +150,16 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Literówki | „wg. metody”, „pacjentami-jedną”, „Świata- również”, „Rodzinom”, „Świata” | „wg metody”, półpauzy ze spacjami, małe litery |
 | Fakt do potwierdzenia | „…jako konsultant w Oddziale Neonatologii Szpitala Miejskiego w Rudzie Śląskiej” | potwierdza `[sprawdzić]` z notki na stronie głównej – jeśli aktualne, usunąć placeholder w `app/data/home.js` |
 
+### `/martyna-cesarczyk` (punkt 42)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice”, „…fizjoterapeuta dzieci w Katowicach” | „Fizjoterapeutka dziecięca – Katowice” |
+| Akapit 3 | „…najbardziej **pasjonuje mnie** praca z dziećmi z MPD…” | „…w pracy zajmuję się głównie dziećmi z mózgowym porażeniem dziecięcym…” |
+| Kwalifikacje – **marka** | „Dobór indywidualnych wkładek **Igli MEDI** 2023” | nazwa kursu to fakt (kwalifikacja) – do decyzji; ewentualnie „Dobór indywidualnych wkładek ortopedycznych 2023” |
+| Nazwa placówki | „Centrum Intensywnej Terapii Olinek w Warszawie” | sprawdzić nazwę (jak w punkcie 35) |
+| Literówki | „słabo wzroczności”, „Guzetta”, „HINE (HAMMERSMITH INFANT NEUROLOGICAL EXAMINATION)”, „GTS - Stopa” | „słabowzroczności”, „Guzzetta”, „HINE (Hammersmith Infant Neurological Examination)”, półpauza |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -213,7 +223,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 - [x] 40. `/zespol`
 - [x] 41. Wspólny komponent profilu specjalisty + `/kamila-wlodarczyk`
-- [ ] 42. `/martyna-cesarczyk`
+- [x] 42. `/martyna-cesarczyk`
 - [ ] 43. `/aleksandra-deninger`
 - [ ] 44. `/aleksandra-fraczek`
 - [ ] 45. `/anna-plaszczyk`
