@@ -1,12 +1,13 @@
 import PageTemplate from "@/app/components/page-template";
 import { client } from "@/lib/contentful/client";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
-import { PhoneCall } from "lucide-react"; // Dodany import ikony
+
+const DESCRIPTION =
+  "Trening personalny dla kobiet w ciąży i po porodzie w Katowicach – ćwiczenia dopasowane do etapu ciąży i okresu po porodzie. Dobre Miejsce, ul. Waltera-Jankego 48/1, tel. 577 611 464.";
 
 export const metadata = {
   title: "Trening personalny dla kobiet w ciąży i po porodzie | Dobre Miejsce",
-  description:
-    "Trening z Katarzyną Gruszecki to przestrzeń, w której poczujesz się w 100% bezpieczna, zaopiekowana i zrozumiana jako kobieta i mama.",
+  description: DESCRIPTION,
   robots: {
     index: true,
     follow: true,
@@ -15,8 +16,7 @@ export const metadata = {
   openGraph: {
     title:
       "Trening personalny dla kobiet w ciąży i po porodzie | Dobre Miejsce",
-    description:
-      "Trening z Katarzyną Gruszecki to przestrzeń, w której poczujesz się w 100% bezpieczna, zaopiekowana i zrozumiana jako kobieta i mama.",
+    description: DESCRIPTION,
     url: "https://dobremiejsce-fizjoterapia.pl/trening-personalny-dla-kobiet-w-ciazy-i-po-porodzie",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
@@ -46,84 +46,16 @@ export default async function TreningPersonalnyDlaKobietWCiazy() {
   return (
     <>
       <PageTemplate
-        // isBlog
         title={content.fields.title}
         lead={content.fields.lead}
         img={`https:${
           content.fields.image ? content.fields.image.fields.file.url : ""
         }`}
-        alt=""
-        // hasNoBanner
+        alt={content.fields.image?.fields?.description || ""}
         bannerTitle={content.fields.bannerTitle || ""}
         bannerBody={documentToReactComponents(content.fields.bannerBody) || ""}
       >
-        {/* Nowa sekcja rejestracji telefonicznej umieszczona przed główną treścią CMS */}
-        {/* <div className="mb-12 mt-8 max-w-2xl rounded-2xl bg-white p-6 shadow-lg border border-gray-100">
-          <div className="mb-4 flex items-center gap-4">
-            <h3 className="text-xl font-bold text-gray">Umów wizytę</h3>
-            <a
-              href="https://logmedporadnie.pl/kontakt/"
-              target="_blank"
-              className="ml-auto h-8 w-auto object-contain lg:h-10"
-            >
-              <img
-                src="https://logmedporadnie.pl/wp-content/themes/logmed/img/logo.png"
-                alt="Logo Logmed"
-                className="ml-auto h-8 w-auto object-contain lg:h-10"
-              />
-            </a>
-          </div>
-          <p className="mb-6 text-md text-gray-600 lg:text-lg">
-            Rejestracja na konsultacje i terapię u neurologopedy odbywa się{" "}
-            <strong>wyłącznie telefonicznie</strong>. Zadzwoń do nas, a chętnie
-            pomożemy ustalić dogodny termin!
-          </p>
-          <a
-            href="tel:+48577611464"
-            className="inline-flex w-fit items-center gap-3 whitespace-nowrap rounded-full bg-orange px-6 py-4 text-white no-underline shadow-md transition-all hover:scale-105 hover:bg-heavy hover:text-white"
-          >
-            <PhoneCall size={24} />
-            <span className="text-lg font-bold tracking-wide lg:text-xl">
-              577 611 464
-            </span>
-          </a>
-        </div> */}
-
-        {/* Główna treść z Contentful */}
-
         {documentToReactComponents(content.fields.body)}
-
-        {/* Nowa sekcja rejestracji telefonicznej umieszczona przed główną treścią CMS */}
-        {/* <div className="mb-12 mt-8 max-w-2xl rounded-2xl bg-white p-6 shadow-lg border border-gray-100">
-          <div className="mb-4 flex items-center gap-4">
-            <h3 className="text-xl font-bold text-gray">Umów wizytę</h3>
-            <a
-              href="https://logmedporadnie.pl/kontakt/"
-              target="_blank"
-              className="ml-auto h-8 w-auto object-contain lg:h-10"
-            >
-              <img
-                src="https://logmedporadnie.pl/wp-content/themes/logmed/img/logo.png"
-                alt="Logo Logmed"
-                className="ml-auto h-8 w-auto object-contain lg:h-10"
-              />
-            </a>
-          </div>
-          <p className="mb-6 text-md text-gray-600 lg:text-lg">
-            Rejestracja na konsultacje i terapię u neurologopedy odbywa się{" "}
-            <strong>wyłącznie telefonicznie</strong>. Zadzwoń do nas, a chętnie
-            pomożemy ustalić dogodny termin!
-          </p>
-          <a
-            href="tel:+48577611464"
-            className="inline-flex w-fit items-center gap-3 whitespace-nowrap rounded-full bg-orange px-6 py-4 text-white no-underline shadow-md transition-all hover:scale-105 hover:bg-heavy hover:text-white"
-          >
-            <PhoneCall size={24} />
-            <span className="text-lg font-bold tracking-wide lg:text-xl">
-              577 611 464
-            </span>
-          </a>
-        </div> */}
       </PageTemplate>
     </>
   );
