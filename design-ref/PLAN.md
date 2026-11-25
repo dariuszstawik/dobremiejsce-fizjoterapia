@@ -231,6 +231,15 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Cała strona | profil psychologa | strona główna wg makiety nie wspomina psychologa – do decyzji, czy profil zostaje (zob. `RAPORT-CONTENTFUL.md`, 1.5) |
 | Akapit 2 | „…**nie skupianie** się tylko na trudnościach… dbać o jakość życia swoją i swoich bliskich **:)**” | „nieskupianie się”, bez emotikony |
 
+### `/katarzyna-gaweda` (punkt 51)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice” | „Fizjoterapeutka dziecięca – Katowice” |
+| Wstęp – literówki | „…w Katowicach**,** oraz studiów podyplomowych na kierunku **pedagigika**.” | „…w Katowicach oraz studiów podyplomowych na kierunku pedagogika.” |
+| Akapit 3 | „**Specjalizuję się** w pracy z niemowlętami. …sama jestem mamą wiem…” | jeśli to nie formalna specjalizacja: „W pracy zajmuję się głównie niemowlętami.”; przecinek: „mamą, wiem” |
+| Akapit 4 | „…aby móc **jak najlepiej** otoczyć indywidualną opieką…”, „dziećmi autystycznymi**,** i z zaburzeniami” | „…aby otoczyć indywidualną opieką…”, bez przecinka przed „i” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -303,7 +312,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 48. `/julianna-gwozdz`
 - [x] 49. `/kaja-smolenska-ozog`
 - [x] 50. `/kamila-tomaszkiewicz`
-- [ ] 51. `/katarzyna-gaweda`
+- [x] 51. `/katarzyna-gaweda`
 - [ ] 52. `/katarzyna-loranc`
 - [ ] 53. `/michal-handzlik`
 - [ ] 54. `/michal-matuszak`
