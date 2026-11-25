@@ -140,6 +140,16 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Katarzyna Gruszecki | nazwisko na liście vs adres `/katarzyna-loranc` i plik zdjęcia `katarzyna-loranc-sm.webp` | potwierdzić nazwisko (zob. punkt 52) |
 | Psycholog | Kamila Tomaszkiewicz na liście | strona główna wg makiety nie wspomina psychologa – do decyzji, czy zostaje (zob. `RAPORT-CONTENTFUL.md`, 1.5) |
 
+### `/kamila-wlodarczyk` (punkt 41)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice”, „…fizjoterapeuta dzieci w Katowicach” | „Fizjoterapeutka dziecięca – Katowice” |
+| Wstęp | „…natomiast **specjalizuję się** w diagnozie rozwojowej oraz terapii noworodków…” | jeśli to nie formalna specjalizacja: „…natomiast w pracy zajmuję się głównie diagnozą rozwojową oraz terapią noworodków…” |
+| Akapit 3 | „**Pasja zawodowa** zaprowadziła mnie do **wyjątkowego porozumienia** z najmniejszymi pacjentami-jedną z moich misji jest pomoc noworodkom i ich Rodzinom w adaptacji do nowego Świata- również…” | „Jedną z moich misji jest pomoc noworodkom i ich rodzinom w adaptacji do nowego świata – również po wyjściu z Oddziału Intensywnej Terapii.” |
+| Literówki | „wg. metody”, „pacjentami-jedną”, „Świata- również”, „Rodzinom”, „Świata” | „wg metody”, półpauzy ze spacjami, małe litery |
+| Fakt do potwierdzenia | „…jako konsultant w Oddziale Neonatologii Szpitala Miejskiego w Rudzie Śląskiej” | potwierdza `[sprawdzić]` z notki na stronie głównej – jeśli aktualne, usunąć placeholder w `app/data/home.js` |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -202,7 +212,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 ### G. Zespół
 
 - [x] 40. `/zespol`
-- [ ] 41. Wspólny komponent profilu specjalisty + `/kamila-wlodarczyk`
+- [x] 41. Wspólny komponent profilu specjalisty + `/kamila-wlodarczyk`
 - [ ] 42. `/martyna-cesarczyk`
 - [ ] 43. `/aleksandra-deninger`
 - [ ] 44. `/aleksandra-fraczek`
