@@ -331,6 +331,18 @@ Treść prawna – zmiany powinien zatwierdzić gabinet (ewentualnie prawnik / I
 | Opis meta | „Dbamy o Twoją prywatność…” | „Polityka prywatności strony Dobre Miejsce – fizjoterapia dzieci: administrator danych, pliki cookies, Google Analytics, Twoje prawa.” |
 | Adres administratora | „ul. Gen. Zygmunta Waltera Jankego 48/1” | „Waltera-Jankego” (z łącznikiem) |
 
+### `/regulamin-podmiotu-leczniczego` (punkt 61)
+
+Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| **Kompletność** | „§8–§15. Zasady, odwołania, jakość, dokumentacja, monitoring – Kolejne paragrafy regulują m.in. …” (streszczenie zamiast treści paragrafów) | wkleić pełną treść §8–§15 z obowiązującego regulaminu (regulamin organizacyjny musi być udostępniony w całości) |
+| **Załącznik nr 1 – cennik** | dwie pozycje z ceną „—” | wpisać aktualne ceny albo odesłać do `/cennik` („Aktualny cennik: dobremiejsce-fizjoterapia.pl/cennik”) |
+| Godziny | §7: „poniedziałek–sobota, 8:00–20:00” | jeśli aktualne – użyć tych godzin w placeholderze `[Godziny otwarcia]` na O nas i na stronie Kontakt |
+| Dostępność strony | brak linku do regulaminu na stronie | link w stopce lub na `/informacje-dla-pacjenta` (otwarte kwestie) |
+| Opis meta | brak (dodany tylko tytuł „Regulamin organizacyjny | Dobre Miejsce”) | „Regulamin organizacyjny podmiotu leczniczego Dobre Miejsce Fizjoterapia Dzieci sp. z o.o. w Katowicach.” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -416,7 +428,7 @@ Treść prawna – zmiany powinien zatwierdzić gabinet (ewentualnie prawnik / I
 - [x] 58. `/informacje-dla-pacjenta`
 - [x] 59. `/kontakt`
 - [x] 60. `/polityka-prywatnosci`
-- [ ] 61. `/regulamin-podmiotu-leczniczego`
+- [x] 61. `/regulamin-podmiotu-leczniczego`
 - [ ] 62. `/maintenance`
 - [ ] 63. Sprzątanie: nieużywane komponenty, obrazy i klasy starego wyglądu (lista do akceptacji przed usunięciem)
 
