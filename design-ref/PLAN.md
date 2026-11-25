@@ -192,6 +192,14 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Zakończenie | „Mój cel to… **uśmiechnięte dziecko, które jest sprawne** i ma pewność siebie w ruchu.” | do rozważenia (obietnica efektu) |
 | Interpunkcja | „metody - łączę”, „całe ciało - od stóp”, wielka litera po dwukropku („globalnie: Szukam”) | półpauzy, mała litera po dwukropku |
 
+### `/ewelina-roszkowska` (punkt 46)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice” | „Fizjoterapeutka dziecięca – Katowice” |
+| Wstęp | „…a moją **zawodową pasją** jest wspieranie prawidłowego rozwoju ruchowego najmłodszych.” | „…W pracy zajmuję się wspieraniem rozwoju ruchowego dzieci.” |
+| Literówka | „terapii wad postawy- pomagam” | „terapii wad postawy – pracuję z dziećmi i młodzieżą ze skoliozami…” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -259,7 +267,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 43. `/aleksandra-deninger`
 - [x] 44. `/aleksandra-fraczek`
 - [x] 45. `/anna-plaszczyk`
-- [ ] 46. `/ewelina-roszkowska`
+- [x] 46. `/ewelina-roszkowska`
 - [ ] 47. `/jakub-smistek`
 - [ ] 48. `/julianna-gwozdz`
 - [ ] 49. `/kaja-smolenska-ozog`
