@@ -64,6 +64,23 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 | Ostatnia sekcja | „…: **profesjonalne wsparcie**” – „certyfikowani **specjaliści z wieloletnim doświadczeniem**… Rozumiemy, jak ważna jest wczesna diagnostyka, dlatego…” | „Kto przeprowadza badanie?” – „badanie przeprowadzają certyfikowani fizjoterapeuci, którzy na co dzień pracują z najmłodszymi pacjentami. Dbamy o spokojną atmosferę podczas badania.” |
 | **Merytoryka** – „Kiedy wykonujemy badanie?” | „Ruchy globalne pojawiają się… między 9 a 12 tygodniem życia i utrzymują się do około 46-49 tygodnia.” | **do sprawdzenia przez fizjoterapeutkę**: prawdopodobnie pomieszane rachunki wieku – ruchy wiercące (fidgety) pojawiają się ok. 6.–9. tyg. po terminie porodu (= 46.–49. tydz. wieku postmenstruacyjnego) i trwają do ok. 20. tyg. po terminie (zgodne z „do 5 miesiąca życia” wyżej). |
 
+### `/terapia-si-w-katowicach` (punkt 35)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Opis meta | „…Certyfikowani terapeuci SI Martyna Cesarczyk i Jakub Śmistek **pomogą Twojemu dziecku**. Umów wizytę!” | „Diagnoza i terapia integracji sensorycznej w Katowicach. Prowadzą certyfikowani terapeuci SI: Martyna Cesarczyk i Jakub Śmistek. Dobre Miejsce, tel. 577 611 464.” |
+| Baner | „Wspólnie **zadbamy o harmonijny rozwój** Twojego dziecka.” | usunąć zdanie albo „Po diagnozie omówimy z Tobą wyniki i plan terapii.” |
+| Nagłówek | „**Profesjonalna** diagnoza SI Katowice” | „Diagnoza SI Katowice” |
+| Nagłówek | „Terapia SI w Katowicach - jak pomagamy?” | „Terapia SI w Katowicach – jak wygląda?” (półpauza) |
+| Terapia, lista | „**poprawiamy** koordynację i planowanie ruchowe” | „ćwiczymy koordynację i planowanie ruchowe” |
+| Rodzina | „odpowiadamy na **wszystkie** pytania i wątpliwości” | „odpowiadamy na pytania i wątpliwości” |
+| Nagłówek + wstęp | „**Doświadczeni** terapeuci SI” – „…dwoje **doświadczonych specjalistów, którym możesz zaufać**.” | „Kto prowadzi terapię SI?” – „Terapię integracji sensorycznej w Dobrym Miejscu prowadzą:” |
+| Martyna Cesarczyk | „fizjoterapeutka dziecięca **z bogatym doświadczeniem** zdobywanym m.in. w…”; „…certyfikat… I i II stopnia – **dzięki czemu każde dziecko jest u niej w najlepszych rękach**.” | „fizjoterapeutka dziecięca, pracowała m.in. w…”; zakończyć na „…certyfikat diagnozy i terapii integracji sensorycznej I i II stopnia.” |
+| Martyna Cesarczyk – nazwa | „Centrum Intensywnej Terapii Olinek w Warszawie” | **sprawdzić nazwę** (w makiecie „Centrum Terapii Olinek [sprawdzić nazwę]”, `ZMIANY-TRESCI.md`) |
+| Jakub Śmistek | „…by terapia była nie tylko **skuteczna**, ale też ciekawa i motywująca…” | „…by terapia była ciekawa i motywująca…” |
+| Zakończenie | „Wierzymy, że za każdym dzieckiem stoi ogromny potencjał – a naszym zadaniem jest pomóc mu go odkryć. Umów wizytę u Martyny lub Jakuba **już dziś!**” | usunąć pierwsze zdanie; link: „Umów wizytę u Martyny lub Jakuba” |
+| Myślniki | „przeciwnie - zbyt mocno”, „Martyna Cesarczyk - fizjoterapeutka” | półpauza „–” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -117,7 +134,7 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 - [x] 32. `/rehabilitacja-wczesniakow`
 - [x] 33. `/diagnostyka-hine`
 - [x] 34. `/diagnostyka-metoda-prechtla`
-- [ ] 35. `/terapia-si-w-katowicach`
+- [x] 35. `/terapia-si-w-katowicach`
 - [ ] 36. `/terapia-wad-postawy-u-dzieci`
 - [ ] 37. `/terapia-oddechowa`
 - [ ] 38. `/wkladki-ortopedyczne-igli-junior` (URL bez zmian, w treści „wkładki ortopedyczne”)
