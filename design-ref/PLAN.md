@@ -41,11 +41,12 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Notki założycielek na stronie głównej (z makiety): „specjalizuje się w terapii wcześniaków / dzieci z MPD” – wg CLAUDE.md tylko przy formalnej specjalizacji; na O nas zmieniono na „w pracy zajmuje się głównie”. Ujednolicić? (`FOUNDERS` w `app/data/home.js`)
 - [ ] Build co jakiś czas przerywa się na pobieraniu fontu Google (`next/font/google`, 3 razy w tej sesji). Propozycja: font Figtree w projekcie przez `next/font/local` – build bez zależności od sieci.
 - [ ] Strona główna nie pokazuje już aktualności (makieta), ale zapytanie o `news` w `app/page.js` zostało (bez zmian w pobieraniu danych bez zgody). Usunąć je?
-- [ ] Plik `app/pricelistData.js` (stary, płaski cennik) nie jest już nigdzie importowany (punkt 58) – do usunięcia w punkcie 63.
-- [ ] Pakiet `reactjs-popup` nie jest już używany (usunięty `simple-popup`) – do odinstalowania w punkcie 63, za zgodą.
+- [x] Plik `app/pricelistData.js` – usunięty w punkcie 63.
+- [ ] Pakiety `lucide-react`, `react-awesome-reveal`, `@next/third-parties` i `reactjs-popup` nie są już używane – w punkcie 63 **zostawione** (decyzja: bez odinstalowania na razie). Poprzednia notatka: pakiet `reactjs-popup` nie jest już używany (usunięty `simple-popup`) – do odinstalowania w punkcie 63, za zgodą.
 - [x] Wpis „Kiedy warto zgłosić się z niemowlakiem do osteopaty?” istnieje w Contentful (ze zdjęciem `niemowlak.webp`) – punkt z `ZMIANY-TRESCI.md` załatwiony.
 - [ ] O nas → „Kompleksowe podejście”: oprócz kwestii z `ZMIANY-TRESCI.md` także „prowadzona w przyjaznej, pełnej ciepła atmosferze” (ocena własnej pracy?) – do decyzji klienta. Opis meta O nas zmieniony na faktograficzny (stary: „najlepszą możliwą opiekę”).
 - [ ] Teksty banerów „Umów wizytę” wpisane w kodzie podstron (np. rehabilitacja wcześniaków: „profesjonalną opiekę”, „wieloletnim doświadczeniu”, „najlepszy możliwy sposób”; HINE: „klucz do skutecznej terapii”) – w punktach 31–33 poprawione w kodzie, od 34 propozycje w sekcji „Rekomendacje zmian treści” i do raportu w punkcie 30 (Contentful: `bannerTitle`, `bannerBody`).
+- [ ] `public/sitemap.xml` jest statyczny i nieaktualny (brak m.in. aktualności, większości wpisów bloga, części profili i usług: neurologopeda, kobiety w ciąży; zawiera tylko 1 wpis bloga). Propozycja: `app/sitemap.js` generowany z listy stron i wpisów z Contentful (nowe zapytanie – za zgodą).
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
 
 ## Rekomendacje zmian treści (do decyzji – niewprowadzone)
@@ -438,7 +439,7 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 - [x] 60. `/polityka-prywatnosci`
 - [x] 61. `/regulamin-podmiotu-leczniczego`
 - [x] 62. `/maintenance`
-- [ ] 63. Sprzątanie: nieużywane komponenty, obrazy i klasy starego wyglądu (lista do akceptacji przed usunięciem)
+- [x] 63. Sprzątanie: nieużywane komponenty, obrazy i klasy starego wyglądu (lista do akceptacji przed usunięciem)
 
 ### I. Kontrola
 

@@ -13,14 +13,6 @@ export default {
         nav: "1100px",
       },
       colors: {
-        // --- Stary wygląd (do usunięcia po przebudowie wszystkich podstron) ---
-        orange: "#ff6e41",
-        peach: "#fff6f2",
-        secondaryOrange: "#ffcea0ff",
-        light: "rgb(255 206 160)",
-        heavy: "rgb(25 26 21)",
-
-        // --- Nowy system wizualny (redesign) ---
         ink: {
           DEFAULT: "#1F1B18", // tekst główny, obrys focusa
           heading: "#2E2925", // H1
