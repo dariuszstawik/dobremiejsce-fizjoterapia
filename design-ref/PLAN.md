@@ -240,6 +240,13 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Akapit 3 | „**Specjalizuję się** w pracy z niemowlętami. …sama jestem mamą wiem…” | jeśli to nie formalna specjalizacja: „W pracy zajmuję się głównie niemowlętami.”; przecinek: „mamą, wiem” |
 | Akapit 4 | „…aby móc **jak najlepiej** otoczyć indywidualną opieką…”, „dziećmi autystycznymi**,** i z zaburzeniami” | „…aby otoczyć indywidualną opieką…”, bez przecinka przed „i” |
 
+### `/katarzyna-loranc` (punkt 52)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| **Nazwisko** | na stronie „Katarzyna Gruszecki”, a adres `/katarzyna-loranc`, plik zdjęcia `katarzyna-loranc-sm.webp`, tytuł strony z „Loranc”? | potwierdzić aktualne nazwisko. Jeśli „Gruszecki”: tytuł i opis meta z nowym nazwiskiem; adres może zostać (SEO) albo nowy `/katarzyna-gruszecki` z przekierowaniem 301 ze starego (decyzja) |
+| Wstęp | „…skupiam się na **bezpiecznym** wprowadzaniu ruchu…” | może zostać (opis podejścia) |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -313,7 +320,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 49. `/kaja-smolenska-ozog`
 - [x] 50. `/kamila-tomaszkiewicz`
 - [x] 51. `/katarzyna-gaweda`
-- [ ] 52. `/katarzyna-loranc`
+- [x] 52. `/katarzyna-loranc`
 - [ ] 53. `/michal-handzlik`
 - [ ] 54. `/michal-matuszak`
 - [ ] 55. `/sabina-szober`
