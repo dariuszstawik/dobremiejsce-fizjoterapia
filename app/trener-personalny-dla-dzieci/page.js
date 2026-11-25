@@ -3,18 +3,19 @@ import { client } from "@/lib/contentful/client";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
 import { notFound } from "next/navigation";
 
+const DESCRIPTION =
+  "Trener personalny dla dzieci w Katowicach – zajęcia ruchowe dopasowane do wieku i możliwości dziecka. Dobre Miejsce, ul. Waltera-Jankego 48/1, tel. 577 611 464.";
+
 export const metadata = {
   title: "Trener personalny dla dzieci i młodzieży Katowice | Dobre Miejsce",
-  description:
-    "Zajęcia z trenerem personalnym to znacznie więcej niż ćwiczenia. To kompleksowe wsparcie rozwoju fizycznego, które przekłada się na codzienne funkcjonowanie dziecka – w szkole, na boisku i w domu.",
+  description: DESCRIPTION,
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
     title: "Trener personalny dla dzieci i młodzieży Katowice | Dobre Miejsce",
-    description:
-      "Zajęcia z trenerem personalnym to znacznie więcej niż ćwiczenia. To kompleksowe wsparcie rozwoju fizycznego, które przekłada się na codzienne funkcjonowanie dziecka – w szkole, na boisku i w domu.",
+    description: DESCRIPTION,
     url: "https://dobremiejsce-fizjoterapia.pl/trener-personalny-dla-dzieci",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
