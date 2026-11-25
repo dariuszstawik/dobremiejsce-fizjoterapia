@@ -160,6 +160,17 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Nazwa placówki | „Centrum Intensywnej Terapii Olinek w Warszawie” | sprawdzić nazwę (jak w punkcie 35) |
 | Literówki | „słabo wzroczności”, „Guzetta”, „HINE (HAMMERSMITH INFANT NEUROLOGICAL EXAMINATION)”, „GTS - Stopa” | „słabowzroczności”, „Guzzetta”, „HINE (Hammersmith Infant Neurological Examination)”, półpauza |
 
+### `/aleksandra-deninger` (punkt 43)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice” | „Fizjoterapeutka dziecięca – Katowice” |
+| Akapit 2 | „Dzięki temu mam **szerokie doświadczenie** w pracy…” | „Pracowałam zarówno z niemowlętami, jak i starszymi dziećmi z…” |
+| Akapit 5 | „Moim kolejnym kierunkiem rozwoju… **W planach zawodowych mam** rozszerzenie warsztatu o fizjoterapię kobiet w ciąży…” | plany, a nie oferowana usługa – do rozważenia usunięcie albo przeniesienie, gdy usługa będzie dostępna |
+| Akapit 6 | „…**rzetelna wiedza koi troski** i pozwala skupić się na radości z rodzicielstwa.” | do rozważenia (styl reklamowy); „Chętnie odpowiadam na pytania rodziców.” |
+| Kwalifikacje | brak listy kwalifikacji (inne profile ją mają); „Ukończyłam **liczne** szkolenia…” | dodać listę kursów z latami, zamiast ogólnika |
+| Myślnik | „całość - jego sposób” | półpauza |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -224,7 +235,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 40. `/zespol`
 - [x] 41. Wspólny komponent profilu specjalisty + `/kamila-wlodarczyk`
 - [x] 42. `/martyna-cesarczyk`
-- [ ] 43. `/aleksandra-deninger`
+- [x] 43. `/aleksandra-deninger`
 - [ ] 44. `/aleksandra-fraczek`
 - [ ] 45. `/anna-plaszczyk`
 - [ ] 46. `/ewelina-roszkowska`
