@@ -318,6 +318,19 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Alt zdjęcia | „Dobre Miejsce” | „Gabinet Dobre Miejsce: fotel w poczekalni i fizjoterapeutka z niemowlęciem” |
 | E-maile | prywatne adresy Gmail założycielek | do decyzji – ewentualnie jeden adres gabinetu |
 
+### `/polityka-prywatnosci` (punkt 60)
+
+Treść prawna – zmiany powinien zatwierdzić gabinet (ewentualnie prawnik / IOD).
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| **Zakres – usługi zewnętrzne** | opisane tylko Google Analytics i baner cookies | strona ładuje też: **Google Tag Manager**, **CookieYes** (baner zgód), **Elfsight** (widżet opinii Google – na każdej stronie), po kliknięciu **film z Facebooka** i **mapę Google** (O nas, Kontakt), linki do **Booksy** (rezerwacja – dane podaje się już w Booksy). Uzupełnić listę odbiorców danych i cookies |
+| Podstawa prawna i okres przechowywania | brak | dodać podstawę (art. 6 ust. 1 lit. a RODO – zgoda na cookies analityczne) i okres przechowywania danych w GA |
+| Kontakt w sprawie danych | brak adresu do realizacji praw | dodać e-mail / telefon do kontaktu w sprawie danych osobowych |
+| Prawa | brak prawa do usunięcia danych i cofnięcia zgody | dopisać „prawo do usunięcia danych”, „prawo do cofnięcia zgody w dowolnym momencie” |
+| Opis meta | „Dbamy o Twoją prywatność…” | „Polityka prywatności strony Dobre Miejsce – fizjoterapia dzieci: administrator danych, pliki cookies, Google Analytics, Twoje prawa.” |
+| Adres administratora | „ul. Gen. Zygmunta Waltera Jankego 48/1” | „Waltera-Jankego” (z łącznikiem) |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -402,7 +415,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 57. `/cennik` (wyszukiwarka i dane z `pricelistData.js` bez zmian logiki)
 - [x] 58. `/informacje-dla-pacjenta`
 - [x] 59. `/kontakt`
-- [ ] 60. `/polityka-prywatnosci`
+- [x] 60. `/polityka-prywatnosci`
 - [ ] 61. `/regulamin-podmiotu-leczniczego`
 - [ ] 62. `/maintenance`
 - [ ] 63. Sprzątanie: nieużywane komponenty, obrazy i klasy starego wyglądu (lista do akceptacji przed usunięciem)
