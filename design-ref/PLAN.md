@@ -42,8 +42,27 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Pakiet `reactjs-popup` nie jest już używany (usunięty `simple-popup`) – do odinstalowania w punkcie 63, za zgodą.
 - [x] Wpis „Kiedy warto zgłosić się z niemowlakiem do osteopaty?” istnieje w Contentful (ze zdjęciem `niemowlak.webp`) – punkt z `ZMIANY-TRESCI.md` załatwiony.
 - [ ] O nas → „Kompleksowe podejście”: oprócz kwestii z `ZMIANY-TRESCI.md` także „prowadzona w przyjaznej, pełnej ciepła atmosferze” (ocena własnej pracy?) – do decyzji klienta. Opis meta O nas zmieniony na faktograficzny (stary: „najlepszą możliwą opiekę”).
-- [ ] Teksty banerów „Umów wizytę” wpisane w kodzie podstron (np. rehabilitacja wcześniaków: „profesjonalną opiekę”, „wieloletnim doświadczeniu”, „najlepszy możliwy sposób”; HINE: „klucz do skutecznej terapii”) – do poprawy w punktach 31–38 (w kodzie) i do raportu w punkcie 30 (Contentful: `bannerTitle`, `bannerBody`).
+- [ ] Teksty banerów „Umów wizytę” wpisane w kodzie podstron (np. rehabilitacja wcześniaków: „profesjonalną opiekę”, „wieloletnim doświadczeniu”, „najlepszy możliwy sposób”; HINE: „klucz do skutecznej terapii”) – w punktach 31–33 poprawione w kodzie, od 34 propozycje w sekcji „Rekomendacje zmian treści” i do raportu w punkcie 30 (Contentful: `bannerTitle`, `bannerBody`).
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
+
+## Rekomendacje zmian treści (do decyzji – niewprowadzone)
+
+Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko zmiany techniczne: typografia, HTML, metadane techniczne). Propozycje zmian (zasady KIF, literówki, merytoryka) zbieramy tutaj i wprowadzamy później, po akceptacji – osobnym krokiem. Punkty 31–33 (rehabilitacja noworodków, wcześniaków, HINE) mają już zaakceptowane, wprowadzone poprawki. Treści z Contentful – osobno w [`RAPORT-CONTENTFUL.md`](RAPORT-CONTENTFUL.md).
+
+### `/diagnostyka-metoda-prechtla` (punkt 34)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Tytuł strony (`title`, og) | „Diagnostyka metodą Prechtla Katowice**\|** Dobre Miejsce” | „…Katowice \| Dobre Miejsce” (brak spacji) |
+| Opis meta | „**Specjalistyczna** diagnostyka… **Wczesne wykrywanie** zaburzeń rozwojowych u wcześniaków i noworodków.” | „Diagnostyka metodą Prechtla w Katowicach – ocena ruchów globalnych u wcześniaków i niemowląt do 5. miesiąca życia, omówienie wyników z rodzicami. Dobre Miejsce, tel. 577 611 464.” |
+| H1 | „…w Katowicach - wczesne wsparcie…” | półpauza „–” zamiast łącznika |
+| Wstęp | „…to **delikatne i precyzyjne narzędzie**, które pomaga nam w tym zadaniu.” | „…to nieinwazyjna ocena jakości spontanicznych ruchów niemowlęcia.” |
+| Baner | „**Nie czekaj** – zadbaj o rozwój swojego maluszka już dziś. …zyskaj pewność, że rozwój Twojego dziecka jest **pod najlepszą opieką**.” | „Jeśli masz pytania dotyczące rozwoju ruchowego Twojego niemowlęcia, umów się na badanie metodą Prechtla. Po badaniu omówimy z Tobą wyniki i ewentualne dalsze kroki.” |
+| Czym jest | „To **specjalistyczne** badanie… Jest **szczególnie cenne** dla:” | „To badanie, które polega na obserwacji… Wykonuje się je szczególnie u:” |
+| Sekcja „Dlaczego warto wykonać badanie?” | „jest **całkowicie bezpieczna** i nieinwazyjna”, „pozwala wcześnie **wykryć**…”, „umożliwia **szybkie** rozpoczęcie odpowiedniej terapii” | nagłówek „Co daje badanie?”; „jest nieinwazyjna – polega na obserwacji dziecka”, „pozwala wcześnie zauważyć…”, „w razie potrzeby pozwala wcześnie rozpocząć terapię” |
+| Obserwacja | „Przyglądamy się **dokładnie**…” | „Przyglądamy się…” |
+| Ostatnia sekcja | „…: **profesjonalne wsparcie**” – „certyfikowani **specjaliści z wieloletnim doświadczeniem**… Rozumiemy, jak ważna jest wczesna diagnostyka, dlatego…” | „Kto przeprowadza badanie?” – „badanie przeprowadzają certyfikowani fizjoterapeuci, którzy na co dzień pracują z najmłodszymi pacjentami. Dbamy o spokojną atmosferę podczas badania.” |
+| **Merytoryka** – „Kiedy wykonujemy badanie?” | „Ruchy globalne pojawiają się… między 9 a 12 tygodniem życia i utrzymują się do około 46-49 tygodnia.” | **do sprawdzenia przez fizjoterapeutkę**: prawdopodobnie pomieszane rachunki wieku – ruchy wiercące (fidgety) pojawiają się ok. 6.–9. tyg. po terminie porodu (= 46.–49. tydz. wieku postmenstruacyjnego) i trwają do ok. 20. tyg. po terminie (zgodne z „do 5 miesiąca życia” wyżej). |
 
 ## Punkty planu
 
@@ -97,7 +116,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [x] 31. `/rehabilitacja-noworodkow`
 - [x] 32. `/rehabilitacja-wczesniakow`
 - [x] 33. `/diagnostyka-hine`
-- [ ] 34. `/diagnostyka-metoda-prechtla`
+- [x] 34. `/diagnostyka-metoda-prechtla`
 - [ ] 35. `/terapia-si-w-katowicach`
 - [ ] 36. `/terapia-wad-postawy-u-dzieci`
 - [ ] 37. `/terapia-oddechowa`
