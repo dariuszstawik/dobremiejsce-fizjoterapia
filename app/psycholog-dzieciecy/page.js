@@ -2,10 +2,12 @@ import PageTemplate from "@/app/components/page-template";
 import { client } from "@/lib/contentful/client";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
 
+const DESCRIPTION =
+  "Psycholog dziecięcy w Katowicach – Kamila Tomaszkiewicz. Diagnoza i terapia psychologiczna dzieci w Dobrym Miejscu, ul. Waltera-Jankego 48/1, tel. 577 611 464.";
+
 export const metadata = {
   title: "Psycholog dziecięcy Katowice | Dobre Miejsce",
-  description:
-    "Szukasz wsparcia dla dziecka? Psycholog Kamila Tomaszkiewicz oferuje profesjonalną terapię i diagnozę. Ponad 7 lat doświadczenia. Umów wizytę i pomóż swojemu dziecku!",
+  description: DESCRIPTION,
   robots: {
     index: true,
     follow: true,
@@ -13,8 +15,7 @@ export const metadata = {
 
   openGraph: {
     title: "Psycholog dziecięcy Katowice | Dobre Miejsce",
-    description:
-      "Szukasz wsparcia dla dziecka? Psycholog Kamila Tomaszkiewicz oferuje profesjonalną terapię i diagnozę. Ponad 7 lat doświadczenia. Umów wizytę i pomóż swojemu dziecku!",
+    description: DESCRIPTION,
     url: "https://dobremiejsce-fizjoterapia.pl/psycholog-dzieciecy",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
@@ -44,16 +45,12 @@ export default async function PsychologDzieciecy() {
   return (
     <>
       <PageTemplate
-        // isBlog
         title={content.fields.title}
         lead={content.fields.lead}
         img={`https:${
           content.fields.image ? content.fields.image.fields.file.url : ""
-        }`} //content.fields.image ? content.fields.image.fields.file.url : ""}
-        // alt={
-        //   content.fields.image ? content.fields.image.fields.description : ""
-        // }
-        alt=""
+        }`}
+        alt={content.fields.image?.fields?.description || ""}
         bannerTitle={content.fields.bannerTitle || ""}
         bannerBody={documentToReactComponents(content.fields.bannerBody) || ""}
       >
