@@ -1,8 +1,9 @@
 import Link from "next/link";
 import cx from "./cx";
 
+// Poniżej 360px (powiększenie 400%, WCAG 1.4.10) długi napis może przejść do drugiej linii.
 const BASE =
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-semibold no-underline transition-colors duration-200";
+  "inline-flex max-w-full items-center justify-center gap-2 whitespace-nowrap rounded-full font-semibold no-underline transition-colors duration-200 max-[359px]:whitespace-normal max-[359px]:text-center max-[359px]:leading-snug";
 
 const VARIANTS = {
   // Główny: wypełniony #C9431A, cień
@@ -13,8 +14,8 @@ const VARIANTS = {
 };
 
 const SIZES = {
-  md: "h-12 px-[26px] text-base", // 48px
-  lg: "h-[52px] px-7 text-[17px]", // 52px
+  md: "min-h-12 px-[26px] py-2 text-base", // 48px
+  lg: "min-h-[52px] px-7 py-2 text-[17px]", // 52px
 };
 
 function isExternal(href) {

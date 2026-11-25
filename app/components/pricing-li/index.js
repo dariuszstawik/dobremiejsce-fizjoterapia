@@ -1,10 +1,12 @@
 // Pozycja listy: nazwa, opis (czas trwania) i cena w pigułce albo link do pobrania pliku.
 // Używana w cenniku (/cennik) i w dokumentach (/informacje-dla-pacjenta).
-export default function PricingLi({ title, description, price, download, href }) {
+// headingLevel – poziom nagłówka pozycji (domyślnie H3 pod nagłówkiem kategorii H2)
+export default function PricingLi({ title, description, price, download, href, headingLevel = 3 }) {
+  const Heading = `h${headingLevel}`;
   return (
     <li className="flex items-center justify-between gap-4 py-4">
       <div className="min-w-0">
-        <h3 className="font-semibold leading-snug text-ink">{title}</h3>
+        <Heading className="font-semibold leading-snug text-ink">{title}</Heading>
         {description && <p className="mt-0.5 text-sm text-ink-muted">{description}</p>}
       </div>
 

@@ -27,6 +27,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - Usługi i grupy wiekowe ze strony głównej – dane w kodzie (`app/data/`); blog i aktualności – z Contentful.
 
 - Statyczne kopie wpisów `/blog/witamy-na-blogu2` i `/blog/zaburzenia-napiecia-miesniowego-u-niemowlakow2` usunięte; przekierowania 301 na wersje z Contentful w `next.config.mjs` (punkt 39). Kolejne przekierowania dopisujemy tam.
+- Przegląd dostępności (punkt 64): własne testy w przeglądarce (axe-core z CDN zablokowany) na 18 stronach × 2 szerokości – kontrast WCAG, alt, nazwy linków/przycisków, kolejność nagłówków, duplikaty id, aria-controls, landmarki, lang, link „Przejdź do treści”, cele dotykowe; test klawiatury (Tab, menu mobilne: pułapka fokusu i Escape, FAQ: Enter i aria-expanded); reflow 320 px (WCAG 1.4.10). Poprawione: aria-controls menu mobilnego, H1→H3 w /informacje-dla-pacjenta, cele dotykowe na /kontakt i przy filmie FB, przewijanie poziome przy 320 px (długi e-mail, przycisk Booksy). Poza zakresem testów: widżety zewnętrzne (Elfsight, CookieYes) i kontrast tekstu na zdjęciach/gradientach (sprawdzony wzrokowo).
 
 ## Otwarte kwestie
 
@@ -443,7 +444,7 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 
 ### I. Kontrola
 
-- [ ] 64. Dostępność (klawiatura, kontrast, aria) i widok mobilny – poprawki
+- [x] 64. Dostępność (klawiatura, kontrast, aria) i widok mobilny – poprawki
 - [ ] 65. Lighthouse (strona główna, O nas, przykładowa usługa, blog) – poprawki
 
 ## Weryfikacja

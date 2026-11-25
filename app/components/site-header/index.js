@@ -119,7 +119,8 @@ export default function SiteHeader() {
           onClick={() => setMenuOpen(true)}
           aria-label="Otwórz menu"
           aria-expanded={menuOpen}
-          aria-controls="menu-mobile"
+          // menu jest w portalu i istnieje w DOM tylko po otwarciu
+          aria-controls={menuOpen ? "menu-mobile" : undefined}
           className="ml-auto flex h-11 w-11 items-center justify-center text-ink nav:hidden"
         >
           <IconMenu2 size={24} stroke={1.75} aria-hidden="true" />

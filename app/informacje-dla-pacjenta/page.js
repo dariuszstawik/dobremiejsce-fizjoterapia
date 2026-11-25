@@ -44,11 +44,13 @@ export default function InformacjeDlaPacjenta() {
               <PricingLi
                 title="Wyciąg z regulaminu organizacyjnego"
                 download="pobierz"
+                headingLevel={2}
                 href="/regulamin-wyciag.pdf"
               />
               <PricingLi
                 title=" Informacja o prawach pacjenta"
                 download="pobierz"
+                headingLevel={2}
                 href="/informacja-prawa-pacjenta.pdf"
               />
             </ul>

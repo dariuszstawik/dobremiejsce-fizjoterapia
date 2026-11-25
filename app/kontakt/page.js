@@ -56,14 +56,16 @@ function ContactBlock({ title, icon: Icon, children }) {
   );
 }
 
+// -my-2.5 py-2.5: większy obszar dotyku (min. 44px) bez zmiany układu
 const LINK = "font-semibold text-ink hover:text-accent hover:underline";
+const LINK_TAP = `${LINK} -my-2.5 inline-block max-w-full break-all py-2.5`;
 
 export default function Kontakt() {
   return (
     <>
       <section className="bg-white">
         <Container className="grid items-center gap-[clamp(40px,6vw,88px)] pb-section pt-[clamp(32px,4.5vw,56px)] md2:grid-cols-[1fr_minmax(0,420px)]">
-          <div className="flex flex-col items-start">
+          <div className="flex min-w-0 flex-col items-start">
             <Eyebrow>Dobre Miejsce fizjoterapia dzieci</Eyebrow>
             <h1 className="mt-2 text-h1-sub text-ink-heading">Kontakt</h1>
 
@@ -72,17 +74,17 @@ export default function Kontakt() {
                 40-612 Katowice ul. Gen. Zygmunta Waltera Jankego 48/1
               </ContactBlock>
               <ContactBlock title="Telefon" icon={IconPhone}>
-                <a href={CONTACT.phoneHref} className={LINK}>
+                <a href={CONTACT.phoneHref} className={LINK_TAP}>
                   {CONTACT.phone}
                 </a>
               </ContactBlock>
               <ContactBlock title="Kamila Włodarczyk" icon={IconMail}>
-                <a href="mailto:kamilawlodarczyk.med@gmail.com" className={LINK}>
+                <a href="mailto:kamilawlodarczyk.med@gmail.com" className={LINK_TAP}>
                   kamilawlodarczyk.med@gmail.com
                 </a>
               </ContactBlock>
               <ContactBlock title="Martyna Cesarczyk" icon={IconMail}>
-                <a href="mailto:cesarczykmartyna@gmail.com" className={LINK}>
+                <a href="mailto:cesarczykmartyna@gmail.com" className={LINK_TAP}>
                   cesarczykmartyna@gmail.com
                 </a>
               </ContactBlock>

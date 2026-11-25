@@ -37,7 +37,7 @@ export default function FacebookVideo({ src, url, title = "Film o Dobrym Miejscu
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-[13px] text-white underline underline-offset-2 hover:text-blush"
+            className="inline-flex min-h-11 items-center gap-1.5 text-[13px] text-white underline underline-offset-2 hover:text-blush"
           >
             <IconBrandFacebook size={16} stroke={1.75} aria-hidden="true" />
             Zobacz na Facebooku
