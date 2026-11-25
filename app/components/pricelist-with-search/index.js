@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { IconChevronDown, IconSearch, IconX } from "@tabler/icons-react";
 import PricingLi from "../pricing-li";
 
 // "Zoga" -> "zoga", "Terapia oddechowa" -> bez ogonków, żeby
@@ -11,7 +12,7 @@ const normalize = (text) =>
     .toLowerCase()
     .replaceAll("ł", "l") // ł nie rozkłada się przez NFD
     .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "");
+    .replace(/[̀-ͯ]/g, "");
 
 export default function PricelistWithSearch({ sections }) {
   const [query, setQuery] = useState("");
@@ -63,25 +64,17 @@ export default function PricelistWithSearch({ sections }) {
   return (
     <>
       {/* Pole wyszukiwania */}
-      <div className="mb-6">
+      <div className="mb-4">
         <label htmlFor="pricelist-search" className="sr-only">
           Szukaj usługi w cenniku
         </label>
         <div className="relative">
-          <svg
-            className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-orange-600/60"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
+          <IconSearch
+            size={20}
+            stroke={1.75}
             aria-hidden="true"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"
-            />
-          </svg>
+            className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-brand"
+          />
 
           <input
             id="pricelist-search"
@@ -89,7 +82,8 @@ export default function PricelistWithSearch({ sections }) {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Szukaj usługi, np. SI, oddechowa, wkładki..."
-            className="w-full rounded-2xl border border-orange/20 bg-white py-3 pl-12 pr-11 text-sm text-orange-900 shadow-sm outline-none transition-colors placeholder:text-orange-900/40 focus:border-orange focus:ring-2 focus:ring-orange/20"
+            // obrys #9A8F86 – kontrast 3.2:1 z białym (WCAG 1.4.11 dla pól formularza)
+            className="h-12 w-full rounded-full border-[1.5px] border-[#9A8F86] bg-white pl-12 pr-12 text-base text-ink transition-colors placeholder:text-ink-muted hover:border-accent focus:border-accent [&::-webkit-search-cancel-button]:hidden"
           />
 
           {query && (
@@ -97,30 +91,14 @@ export default function PricelistWithSearch({ sections }) {
               type="button"
               onClick={() => setQuery("")}
               aria-label="Wyczyść wyszukiwanie"
-              className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1 text-orange-600 transition-colors hover:bg-orange/10"
+              className="absolute right-1.5 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full text-link transition-colors hover:bg-blush"
             >
-              <svg
-                className="h-4 w-4"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                aria-hidden="true"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2.5}
-                  d="M6 18L18 6M6 6l12 12"
-                />
-              </svg>
+              <IconX size={18} stroke={2} aria-hidden="true" />
             </button>
           )}
         </div>
 
-        <p
-          aria-live="polite"
-          className="mt-2 min-h-[1.25rem] px-1 text-xs text-orange-900/70"
-        >
+        <p aria-live="polite" className="mt-2 min-h-[1.25rem] px-4 text-sm text-ink-muted">
           {query &&
             (resultCount > 0
               ? `Znaleziono ${resultCount} ${
@@ -135,44 +113,33 @@ export default function PricelistWithSearch({ sections }) {
       </div>
 
       {/* Lista kategorii */}
-      <div className="mb-12 mt-4 flex flex-col gap-3">
+      <div className="flex flex-col gap-3">
         {filtered.map((section) => (
           <details
             key={section.category}
             open={openCategories.has(section.category)}
-            className="group select-none overflow-hidden rounded-2xl border border-orange/10 bg-white shadow-sm transition-all duration-200 hover:border-orange/20 hover:shadow-md open:border-orange/20 open:shadow-md"
+            className="group overflow-hidden rounded-card bg-cream"
           >
             <summary
               onClick={(e) => {
                 e.preventDefault();
                 toggleCategory(section.category);
               }}
-              className="flex cursor-pointer list-none items-center justify-between bg-white p-4 transition-colors duration-200 hover:bg-orange/5 group-open:bg-orange/5 sm:p-5 [&::-webkit-details-marker]:hidden"
+              className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 transition-colors hover:bg-blush sm:px-6 [&::-webkit-details-marker]:hidden"
             >
-              <span className="text-sm font-bold uppercase tracking-wide text-orange-900">
+              <h2 className="text-[17px] font-semibold leading-snug text-ink">
                 {section.category}
+              </h2>
+              <span
+                aria-hidden="true"
+                className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-white text-link transition-transform duration-300 group-open:rotate-180"
+              >
+                <IconChevronDown size={20} stroke={2} />
               </span>
-
-              <div className="rounded-full bg-orange/5 p-1 transition-colors group-hover:bg-orange/10 group-open:bg-orange/10">
-                <svg
-                  className="h-5 w-5 text-orange-600 transition-transform duration-300 group-open:rotate-180"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  aria-hidden="true"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2.5}
-                    d="M19 9l-7 7-7-7"
-                  />
-                </svg>
-              </div>
             </summary>
 
-            <div className="border-t border-orange/5 bg-white px-4 pb-4 sm:px-6 sm:pb-6">
-              <ul className="m-0 flex list-none flex-col divide-y divide-orange/10 p-0">
+            <div className="px-5 pb-2 sm:px-6">
+              <ul className="m-0 flex list-none flex-col divide-y divide-line-cream border-t border-line-cream p-0">
                 {section.items.map((item, i) => (
                   <PricingLi
                     key={i}
@@ -187,14 +154,14 @@ export default function PricelistWithSearch({ sections }) {
         ))}
 
         {filtered.length === 0 && (
-          <div className="rounded-2xl border border-orange/20 bg-peach/60 p-6 text-center text-sm text-orange-900">
-            <p className="font-semibold">Nie znaleźliśmy takiej usługi.</p>
-            <p className="mt-1 text-orange-900/80">
+          <div className="rounded-card bg-blush p-6 text-center text-ink-body">
+            <p className="font-semibold text-ink">Nie znaleźliśmy takiej usługi.</p>
+            <p className="mt-1">
               Spróbuj innego słowa lub{" "}
               <button
                 type="button"
                 onClick={() => setQuery("")}
-                className="font-semibold text-orange-700 underline decoration-orange/40 underline-offset-4"
+                className="font-semibold text-link underline decoration-underline decoration-2 underline-offset-[3px] hover:text-link-hover"
               >
                 zobacz cały cennik
               </button>

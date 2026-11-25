@@ -283,6 +283,18 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Akapit 3 | „Studiowałem **Fizjoterapię**…”, „…mogę **jak najlepiej** wspierać swoich pacjentów” | „fizjoterapię”, „…mogę wspierać swoich pacjentów” |
 | Kwalifikacje | „nadzoru–od tlenoterapii” | „nadzoru – od tlenoterapii” |
 
+### `/cennik` (punkt 57)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| **Marka** | „Wykonanie wkładek korekcyjnych **IGLI**” | „Wykonanie wkładek korekcyjnych” (zasada z `CLAUDE.md`; wyszukiwanie „wkładki” dalej zadziała) |
+| Nazwy kategorii | „Fizjoterapia dzieci małe Kamila i Martyna”, „…dzieci mniejsze”, „…dzieci większe”, „Terapia Osteopatyczna Michał M.” / „Michał H.” | np. „Fizjoterapia niemowląt – Kamila Włodarczyk, Martyna Cesarczyk”, „Fizjoterapia niemowląt i małych dzieci”, „Fizjoterapia dzieci starszych”; pełne nazwiska osteopatów |
+| Kategoria | „Trening personalny dla dzieci i dorosłych” (pozycje: kobiety w ciąży, po porodzie, dzieci) | „Trening personalny” |
+| Psycholog | kategoria „Psycholog dziecięcy” | decyzja jak w punktach 27 i 50 |
+| Literówki / zapis | „I wizyta pilna( 0 - 3 m.ż.)”, „( 0 - 1 r.ż. )”, „od  1 roku” (podwójna spacja), „45min”, „Zoga”, „(dzieci od 0-1r.ż.)”, „Diagnoza logopedyczna/ pierwsza wizyta (Dzieci…”, „tel. 607230876” | „I wizyta pilna (0–3 m.ż.)”, „(0–1 r.ż.)”, „od 1 roku”, „45 min”, „ZOGA”, „(dzieci 0–1 r.ż.)”, „Diagnoza logopedyczna / pierwsza wizyta (dzieci…”, „tel. 607 230 876” |
+| Dokumentacja | „Wystawienie specjalistycznej opinii” bez czasu trwania | ok – ewentualnie dopisać, czego dotyczy opinia |
+| Nagłówek | etykieta „Dobre Miejsce – fizjoterapia dzieci” nad „Cennik usług*” | ok; ewentualnie data aktualizacji cennika („Ceny od 1 września 2026 r.”) |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -364,7 +376,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### H. Pozostałe strony
 
-- [ ] 57. `/cennik` (wyszukiwarka i dane z `pricelistData.js` bez zmian logiki)
+- [x] 57. `/cennik` (wyszukiwarka i dane z `pricelistData.js` bez zmian logiki)
 - [ ] 58. `/informacje-dla-pacjenta`
 - [ ] 59. `/kontakt`
 - [ ] 60. `/polityka-prywatnosci`
