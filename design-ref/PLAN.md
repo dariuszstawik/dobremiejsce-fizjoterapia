@@ -96,7 +96,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 
 - [x] 31. `/rehabilitacja-noworodkow`
 - [x] 32. `/rehabilitacja-wczesniakow`
-- [ ] 33. `/diagnostyka-hine`
+- [x] 33. `/diagnostyka-hine`
 - [ ] 34. `/diagnostyka-metoda-prechtla`
 - [ ] 35. `/terapia-si-w-katowicach`
 - [ ] 36. `/terapia-wad-postawy-u-dzieci`

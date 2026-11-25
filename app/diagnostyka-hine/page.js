@@ -1,18 +1,19 @@
 import PageTemplate from "../components/page-template";
 
+const DESCRIPTION =
+  "Diagnostyka HINE w Katowicach – badanie neurologiczne niemowląt w wieku 2–24 miesięcy, ocena rozwoju psychomotorycznego i omówienie wyników z rodzicami. Dobre Miejsce, tel. 577 611 464.";
+
 export const metadata = {
-  title: "Diagnostyka Hine Katowice | Dobre Miejsce",
-  description:
-    "Precyzyjna diagnoza rozwoju psychomotorycznego niemowląt metodą HINE. Katowice – fizjoterapia dziecięca.",
+  title: "Diagnostyka HINE Katowice | Dobre Miejsce",
+  description: DESCRIPTION,
   robots: {
     index: true,
     follow: true,
   },
 
   openGraph: {
-    title: "Diagnostyka Hine Katowice | Dobre Miejsce",
-    description:
-      "Precyzyjna diagnoza rozwoju psychomotorycznego niemowląt metodą HINE. Katowice – fizjoterapia dziecięca.",
+    title: "Diagnostyka HINE Katowice | Dobre Miejsce",
+    description: DESCRIPTION,
     url: "https://dobremiejsce-fizjoterapia.pl/diagnostyka-hine",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
@@ -30,253 +31,87 @@ export const metadata = {
 
 export default function DiagnostykaHINE() {
   return (
-    <>
-      <PageTemplate
-        title={
-          <>
-            Diagnostyka HINE Katowice - wczesne wsparcie w&nbsp;rozwoju Twojego
-            dziecka
-          </>
-        }
-        lead="Zastanawiasz się, czy rozwój Twojego maluszka przebiega prawidłowo? Test HINE (Hammersmith Infant Neurological Examination) to precyzyjne narzędzie diagnostyczne, które pomaga nam ocenić rozwój psychomotoryczny niemowląt i wcześnie wykryć ewentualne trudności."
-        // img="/dobremiejsce008.jpg"
-        img="/dm4-1.webp"
-        alt="Diagnostyka HINE w Katowicach"
-        bannerBody="Nie czekaj - wczesna diagnostyka to klucz do skutecznej terapii. Umów się na badanie HINE w Katowicach i zyskaj pewność, że rozwój Twojego dziecka jest pod najlepszą kontrolą. W Dobrym Miejscu każde badanie przeprowadzamy z najwyższą starannością, w przyjaznej atmosferze i z pełnym wsparciem dla rodziców."
-      >
-        {
-          <>
-            <div className="max-w-4xl mx-auto">
-              <h2 className="mb-3 mt-6 text-3xl font-bold text-gray">
-                Czym jest test HINE?
-              </h2>
-              <div className="text-md lg:text-lg mb-6">
-                To specjalistyczne, nieinwazyjne badanie neurologiczne, które:
-                <ul
-                  className="mt-4 list-outside gap-32 p-0 pl-12"
-                  style={{ listStyleImage: 'url("/checkmark-sm.png")' }}
-                >
-                  <li className="my-2 pl-4 lg:my-2">
-                    <p className="relative -top-2">
-                      jest przeznaczone dla dzieci w wieku 2-24 miesięcy
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      pozwala dokładnie ocenić rozwój psychomotoryczny
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      umożliwia wczesne wykrycie nieprawidłowości
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      jest bezpieczne i przyjazne dla dziecka
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      daje podstawę do zaplanowania skutecznej terapii
-                    </p>
-                  </li>
-                </ul>
-              </div>
+    <PageTemplate
+      title={
+        <>
+          Diagnostyka HINE Katowice – wczesne wsparcie w&nbsp;rozwoju Twojego
+          dziecka
+        </>
+      }
+      lead="Zastanawiasz się, czy rozwój Twojego maluszka przebiega prawidłowo? Test HINE (Hammersmith Infant Neurological Examination) to standaryzowane badanie neurologiczne niemowląt. Służy do oceny rozwoju psychomotorycznego i pozwala wcześnie zauważyć ewentualne nieprawidłowości."
+      img="/dm4-1.webp"
+      alt="Diagnostyka HINE w Katowicach"
+      bannerBody="Jeśli masz pytania dotyczące rozwoju Twojego niemowlęcia, umów się na badanie HINE. Po badaniu omówimy z Tobą wyniki i ewentualne dalsze kroki."
+    >
+      <h2>Czym jest test HINE?</h2>
+      <p>To nieinwazyjne badanie neurologiczne, które:</p>
+      <ul>
+        <li>jest przeznaczone dla dzieci w wieku 2–24 miesięcy,</li>
+        <li>służy do oceny rozwoju psychomotorycznego,</li>
+        <li>pozwala wcześnie zauważyć nieprawidłowości,</li>
+        <li>polega na obserwacji i delikatnym badaniu dziecka,</li>
+        <li>daje podstawę do zaplanowania terapii.</li>
+      </ul>
 
-              <h2 className="mb-3 mt-6 text-3xl font-bold text-gray">
-                Dlaczego warto wykonać test HINE?
-              </h2>
-              <div className="text-md lg:text-lg mb-6">
-                Test HINE wyróżnia się:
-                <ul
-                  className="mt-4 list-outside gap-32 p-0 pl-12"
-                  style={{ listStyleImage: 'url("/checkmark-sm.png")' }}
-                >
-                  <li className="my-2 pl-4 lg:my-2">
-                    <p className="relative -top-2">
-                      wysoką czułością w diagnozowaniu mózgowego porażenia
-                      dziecięcego
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      możliwością różnicowania zaburzeń rozwojowych
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      precyzyjną oceną postępów rozwoju
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      zdolnością do przewidywania możliwych ścieżek rozwojowych
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      wsparciem w planowaniu ukierunkowanej terapii
-                    </p>
-                  </li>
-                </ul>
-              </div>
+      <h2>Co wyróżnia test HINE?</h2>
+      <p>Test HINE:</p>
+      <ul>
+        <li>
+          ma wysoką czułość we wczesnym rozpoznawaniu ryzyka mózgowego
+          porażenia dziecięcego,
+        </li>
+        <li>pozwala różnicować zaburzenia rozwojowe,</li>
+        <li>umożliwia porównanie wyników w kolejnych badaniach,</li>
+        <li>pomaga przewidywać możliwe ścieżki rozwojowe,</li>
+        <li>wspiera planowanie ukierunkowanej terapii.</li>
+      </ul>
 
-              <h2 className="mb-3 mt-6 text-3xl font-bold text-gray">
-                Jak przebiega badanie?
-              </h2>
-              <div className="text-md lg:text-lg mb-6">
-                Podczas diagnostyki HINE oceniamy:
-                <ul
-                  className="mt-4 list-outside gap-32 p-0 pl-12"
-                  style={{ listStyleImage: 'url("/checkmark-sm.png")' }}
-                >
-                  <li className="my-2 pl-4 lg:my-2">
-                    <p className="relative -top-2">napięcie mięśniowe</p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">wzorce ruchowe</p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">reakcje posturalne</p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">odruchy neurologiczne</p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">rozwój motoryczny</p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      zachowanie i stan świadomości dziecka
-                    </p>
-                  </li>
-                </ul>
-              </div>
+      <h2>Jak przebiega badanie?</h2>
+      <p>Podczas diagnostyki HINE oceniamy:</p>
+      <ul>
+        <li>napięcie mięśniowe,</li>
+        <li>wzorce ruchowe,</li>
+        <li>reakcje posturalne,</li>
+        <li>odruchy neurologiczne,</li>
+        <li>rozwój motoryczny,</li>
+        <li>zachowanie i stan świadomości dziecka.</li>
+      </ul>
 
-              <h2 className="mb-3 mt-6 text-3xl font-bold text-gray">
-                Co po badaniu?
-              </h2>
-              <div className="text-md lg:text-lg mb-6">
-                Na podstawie wyników testu HINE:
-                <ul
-                  className="mt-4 list-outside gap-32 p-0 pl-12"
-                  style={{ listStyleImage: 'url("/checkmark-sm.png")' }}
-                >
-                  <li className="my-2 pl-4 lg:my-2">
-                    <p className="relative -top-2">
-                      przedstawiamy szczegółową ocenę rozwoju dziecka
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      określamy mocne i słabe strony w rozwoju
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      tworzymy indywidualny plan terapii
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      ustalamy konkretne cele terapeutyczne
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      planujemy harmonogram kolejnych kontroli
-                    </p>
-                  </li>
-                </ul>
-              </div>
+      <h2>Co po badaniu?</h2>
+      <p>Na podstawie wyników testu HINE:</p>
+      <ul>
+        <li>przedstawiamy szczegółową ocenę rozwoju dziecka,</li>
+        <li>określamy mocne i słabe strony w rozwoju,</li>
+        <li>tworzymy indywidualny plan terapii,</li>
+        <li>ustalamy konkretne cele terapeutyczne,</li>
+        <li>planujemy harmonogram kolejnych kontroli.</li>
+      </ul>
 
-              <h2 className="mb-3 mt-6 text-3xl font-bold text-gray">
-                Wsparcie dla rodziców
-              </h2>
-              <div className="text-md lg:text-lg mb-6">
-                W Dobrym Miejscu:
-                <ul
-                  className="mt-4 list-outside gap-32 p-0 pl-12"
-                  style={{ listStyleImage: 'url("/checkmark-sm.png")' }}
-                >
-                  <li className="my-2 pl-4 lg:my-2">
-                    <p className="relative -top-2">
-                      dokładnie omawiamy wyniki badania
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      wyjaśniamy znaczenie poszczególnych obserwacji
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      odpowiadamy na wszystkie pytania
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      instruujemy, jak wspierać rozwój dziecka w domu
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      zapewniamy stały kontakt i możliwość konsultacji
-                    </p>
-                  </li>
-                </ul>
-              </div>
+      <h2>Wsparcie dla rodziców</h2>
+      <p>Po badaniu:</p>
+      <ul>
+        <li>omawiamy wyniki badania,</li>
+        <li>wyjaśniamy znaczenie poszczególnych obserwacji,</li>
+        <li>odpowiadamy na pytania,</li>
+        <li>pokazujemy, jak wspierać rozwój dziecka w domu,</li>
+        <li>umawiamy kolejne konsultacje, jeśli są potrzebne.</li>
+      </ul>
 
-              <h2 className="mb-3 mt-6 text-3xl font-bold text-gray">
-                Diagnostyka HINE Katowice: kiedy warto wykonać test?
-              </h2>
-              <div className="text-md lg:text-lg mb-6">
-                Badanie zalecamy szczególnie w przypadku:
-                <ul
-                  className="mt-4 list-outside gap-32 p-0 pl-12"
-                  style={{ listStyleImage: 'url("/checkmark-sm.png")' }}
-                >
-                  <li className="my-2 pl-4 lg:my-2">
-                    <p className="relative -top-2">wcześniactwa</p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      komplikacji okołoporodowych
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      niepokojących objawów w rozwoju
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      potrzeby profilaktycznej kontroli rozwoju
-                    </p>
-                  </li>
-                  <li className="mb-2 pl-4 lg:mb-2">
-                    <p className="relative -top-2">
-                      występowania czynników ryzyka rozwojowego
-                    </p>
-                  </li>
-                </ul>
-              </div>
+      <h2>Diagnostyka HINE Katowice: kiedy warto wykonać test?</h2>
+      <p>Badanie warto rozważyć szczególnie w przypadku:</p>
+      <ul>
+        <li>wcześniactwa,</li>
+        <li>komplikacji okołoporodowych,</li>
+        <li>niepokojących objawów w rozwoju,</li>
+        <li>potrzeby profilaktycznej kontroli rozwoju,</li>
+        <li>występowania czynników ryzyka rozwojowego.</li>
+      </ul>
 
-              <h2 className="mb-3 mt-6 text-3xl font-bold text-gray">
-                Doświadczony zespół
-              </h2>
-              <div className="text-md lg:text-lg mb-6">
-                W Dobrym Miejscu w Katowicach diagnostykę HINE przeprowadzają
-                certyfikowane fizjoterapeutki z wieloletnim doświadczeniem w
-                pracy z najmłodszymi pacjentami. Nasze doświadczenie kliniczne
-                pozwala na precyzyjną interpretację wyników i zaplanowanie
-                skutecznej terapii.
-              </div>
-            </div>
-          </>
-        }
-      </PageTemplate>
-    </>
+      <h2>Kto przeprowadza badanie?</h2>
+      <p>
+        W Dobrym Miejscu diagnostykę HINE przeprowadzają certyfikowane
+        fizjoterapeutki, które na co dzień pracują z najmłodszymi pacjentami.
+      </p>
+    </PageTemplate>
   );
 }
