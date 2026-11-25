@@ -263,6 +263,16 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Wstęp | „Absolwent Flanders International College of **Osteophaty**, **specjalista z wieloletnim doświadczeniem**.” | „Absolwent Flanders International College of Osteopathy.” (literówka + ocena) |
 | Zakończenie | „Zapraszam na **kompleksową** diagnostykę osteopatyczną…” | „Zapraszam na diagnostykę osteopatyczną…” |
 
+### `/sabina-szober` (punkt 55)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Wstęp | „Neurologopeda **z wieloletnim doświadczeniem** w zakresie prowadzenia terapii…” | „Neurologopedka. Prowadziła terapię neurologopedyczną w oddziale klinicznym neurologii, laryngologii…” |
+| Akapit 2 | „**Nauczyciel** akademicki…” | „Nauczycielka akademicka…” |
+| Lista – literówki | „**spectrum** autyzmu”, „**Alzhaimer**” | „spektrum autyzmu”, „Alzheimer” |
+| Lista – powtórzenie | ostatni punkt laryngologiczny zawiera doklejony fragment z wcześniejszego punktu: „…porażeń więzadeł głosowych) **neurologicznych (udary, urazy mózgowe, powikłania pooperacyjne OUN) u dzieci i dorosłych – afazje, dyzartrie**” | usunąć doklejony fragment |
+| Rejestracja | logo Logmed ładowane z serwera logmedporadnie.pl; osobny telefon i Booksy | logo skopiować do `public/` (gdyby zmienili adres, zniknie); ustalić, czy rejestracja do neurologopedów ma być spójna (zob. otwarte kwestie) |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -339,7 +349,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 52. `/katarzyna-loranc`
 - [x] 53. `/michal-handzlik`
 - [x] 54. `/michal-matuszak`
-- [ ] 55. `/sabina-szober`
+- [x] 55. `/sabina-szober`
 - [ ] 56. `/sebastian-niemczyk`
 
 ### H. Pozostałe strony
