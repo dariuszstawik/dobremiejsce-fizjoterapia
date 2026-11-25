@@ -110,6 +110,23 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 | Terapia | „Terapia **zawsze** jest dostosowana…” | „Terapię dostosowujemy do potrzeb dziecka…” |
 | Rodzice | „**dokładnie** tłumaczymy”, „na **wszystkie** pytania” | „tłumaczymy przebieg terapii”, „odpowiadamy na pytania i wątpliwości” |
 
+### `/wkladki-ortopedyczne-igli-junior` (punkt 38)
+
+Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw marek („wkładki ortopedyczne”). Adres URL zostaje (SEO/Google Ads); zmienić można tytuł, H1, treść i nazwę obrazu w opisie. Strona w obecnej formie ma charakter reklamy produktu – do decyzji, czy ją przepisać na opis usługi „dobór wkładek ortopedycznych”.
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Tytuł strony / H1 | „Wkładki ortopedyczne **IGLI Junior** Katowice” | „Wkładki ortopedyczne dla dzieci – Katowice” |
+| Opis meta i wstęp | „Wkładki ortopedyczne IGLI Junior to **innowacyjne rozwiązanie**, które wspiera naturalne kształtowanie się stóp i **pomaga korygować ich wady**.” | „Dobór wkładek ortopedycznych dla dzieci w Katowicach – ocena stóp, analiza chodu, badanie na podoskopie. Dobre Miejsce, tel. 577 611 464.” (meta); wstęp: „Wkładki ortopedyczne dobieramy po ocenie budowy stóp i chodu dziecka.” |
+| Baner, alt zdjęcia | „wkładki **IGLI Junior**” | „wkładki ortopedyczne” |
+| Sekcja „Co wyróżnia wkładki IGLI Junior?” | „Wykonane z **wysokiej jakości** włókna węglowego… **zaawansowane technologicznie** rozwiązanie”, „**niezwykle** lekkie i wytrzymałe”, „zapewnia **optymalny** komfort” | usunąć sekcję albo „Z czego są wykonane wkładki?” – „Wkładki są wykonane z włókna węglowego: są lekkie i cienkie.” |
+| Nagłówek | „Kiedy warto rozważyć wkładki IGLI Junior?” | „Kiedy warto rozważyć wkładki ortopedyczne?” |
+| Dobór | „…przeprowadzamy **dokładną** diagnostykę…”, „pomiary niezbędne do **idealnego** dopasowania” | „…przeprowadzamy diagnostykę…”, „pomiary potrzebne do dopasowania wkładek” |
+| Sekcja „Korzyści stosowania wkładek IGLI Junior” | „Prawidłowo dobrane wkładki **zapewniają**: … **optymalne** prowadzenie pięty, **lepszą** kontrolę postawy…” | „Do czego służą wkładki?” – „Zadaniem wkładek jest: stabilizacja stopy w bucie, prowadzenie pięty, wsparcie kontroli postawy ciała.” |
+| Nagłówek + wstęp | „**Skuteczna terapia** to proces” – „**Najlepsze efekty** osiągniemy łącząc: noszenie wkładek **IGLI Junior**…” | „Wkładki to element terapii” – „Wkładki stosujemy razem z: …noszeniem wkładek ortopedycznych…” |
+| Nagłówek + lista | „**Profesjonalne** wsparcie” – „Przeprowadzi **dokładną** diagnostykę” (wielkie litery na początku punktów) | „Jak wygląda współpraca?” – „przeprowadzi diagnostykę”, małe litery jak w innych listach |
+| Zakończenie | „**Wybierz najlepsze** dla swojego dziecka” – „Wkładki IGLI Junior to **inwestycja w zdrowy rozwój**… **najnowszej technologii**… możemy **skutecznie** wspierać…” | usunąć sekcję |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -166,7 +183,7 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 - [x] 35. `/terapia-si-w-katowicach`
 - [x] 36. `/terapia-wad-postawy-u-dzieci`
 - [x] 37. `/terapia-oddechowa`
-- [ ] 38. `/wkladki-ortopedyczne-igli-junior` (URL bez zmian, w treści „wkładki ortopedyczne”)
+- [x] 38. `/wkladki-ortopedyczne-igli-junior` (URL bez zmian, w treści „wkładki ortopedyczne”)
 - [ ] 39. `/blog/witamy-na-blogu2` i `/blog/zaburzenia-napiecia-miesniowego-u-niemowlakow2`
 
 ### G. Zespół
