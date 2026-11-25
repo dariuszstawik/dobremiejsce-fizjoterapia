@@ -129,6 +129,17 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Nagłówek + lista | „**Profesjonalne** wsparcie” – „Przeprowadzi **dokładną** diagnostykę” (wielkie litery na początku punktów) | „Jak wygląda współpraca?” – „przeprowadzi diagnostykę”, małe litery jak w innych listach |
 | Zakończenie | „**Wybierz najlepsze** dla swojego dziecka” – „Wkładki IGLI Junior to **inwestycja w zdrowy rozwój**… **najnowszej technologii**… możemy **skutecznie** wspierać…” | usunąć sekcję |
 
+### `/zespol` (punkt 40)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Opis meta | brak (strona dziedziczy ogólny opis z layoutu); dodany tylko tytuł „Nasz zespół \| Dobre Miejsce” | „Zespół Dobrego Miejsca w Katowicach: fizjoterapeutki i fizjoterapeuci dziecięcy, osteopaci, neurologopedki, logopedka, terapeuta SI, psycholog i trenerka personalna.” |
+| Wstęp | „…zespół specjalistów, którzy łączą wiedzę, doświadczenie i **ogromne serce** do pracy z najmłodszymi. Każdy z nas ma swoją **specjalizację**, ale wspólnie dążymy do jednego celu: wspierać rozwój dziecka w bezpiecznej, **pełnej ciepła** atmosferze, w której **ruch staje się źródłem zdrowia i radości**.” | „W Dobrym Miejscu pracują fizjoterapeuci dziecięcy, osteopaci, neurologopedki, logopedka, terapeuta integracji sensorycznej, psycholog i trenerka personalna. Każda osoba zajmuje się innym obszarem pracy z dziećmi, a w razie potrzeby konsultujemy się ze sobą.” („specjalizacja” – tylko przy formalnej) |
+| Role | „Fizjoterapeuta dziecięcy” przy kobietach (8 osób) | „Fizjoterapeutka dziecięca” |
+| Role | „D.O. **Dyplomowany** osteopata, fizjoterapeuta” | „Osteopata D.O., fizjoterapeuta” (wielka litera w środku zbędna) |
+| Katarzyna Gruszecki | nazwisko na liście vs adres `/katarzyna-loranc` i plik zdjęcia `katarzyna-loranc-sm.webp` | potwierdzić nazwisko (zob. punkt 52) |
+| Psycholog | Kamila Tomaszkiewicz na liście | strona główna wg makiety nie wspomina psychologa – do decyzji, czy zostaje (zob. `RAPORT-CONTENTFUL.md`, 1.5) |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -190,7 +201,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### G. Zespół
 
-- [ ] 40. `/zespol`
+- [x] 40. `/zespol`
 - [ ] 41. Wspólny komponent profilu specjalisty + `/kamila-wlodarczyk`
 - [ ] 42. `/martyna-cesarczyk`
 - [ ] 43. `/aleksandra-deninger`
