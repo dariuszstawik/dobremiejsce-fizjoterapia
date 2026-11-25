@@ -26,6 +26,8 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - Opis meta strony: „Dobre Miejsce w Katowicach: fizjoterapia niemowląt i dzieci, osteopatia, neurologopedia, integracja sensoryczna. ul. Waltera-Jankego 48/1, tel. 577 611 464.”
 - Usługi i grupy wiekowe ze strony głównej – dane w kodzie (`app/data/`); blog i aktualności – z Contentful.
 
+- Statyczne kopie wpisów `/blog/witamy-na-blogu2` i `/blog/zaburzenia-napiecia-miesniowego-u-niemowlakow2` usunięte; przekierowania 301 na wersje z Contentful w `next.config.mjs` (punkt 39). Kolejne przekierowania dopisujemy tam.
+
 ## Otwarte kwestie
 
 - [ ] **Skolioza (FITS)** i **Logopeda** (menu „Oferta”) nie mają własnych podstron – tymczasowo prowadzą do „Wad postawy” i „Neurologopedy”. To samo w pigułkach grup wiekowych na stronie głównej: „Terapia skolioz FITS” → wady postawy, „Logopedia” → neurologopeda, a „Fizjoterapia” u Malucha (1–3 lata) → fizjoterapia niemowląt (`app/data/home.js`).
@@ -184,7 +186,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 36. `/terapia-wad-postawy-u-dzieci`
 - [x] 37. `/terapia-oddechowa`
 - [x] 38. `/wkladki-ortopedyczne-igli-junior` (URL bez zmian, w treści „wkładki ortopedyczne”)
-- [ ] 39. `/blog/witamy-na-blogu2` i `/blog/zaburzenia-napiecia-miesniowego-u-niemowlakow2`
+- [x] 39. `/blog/witamy-na-blogu2` i `/blog/zaburzenia-napiecia-miesniowego-u-niemowlakow2` – usunięte (kopie 1:1 wpisów z Contentful), przekierowania 301 w `next.config.mjs`
 
 ### G. Zespół
 
