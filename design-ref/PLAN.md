@@ -208,6 +208,14 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Wstęp – efekt | „…aby uzyskać **jak najlepsze efekty** terapeutyczne… nie tylko **skuteczny**, ale też ciekawy…” | „W pracy łączę różne metody fizjoterapeutyczne. Każdy plan terapii przygotowuję indywidualnie, tak aby był ciekawy i motywujący.” |
 | Literówki | „aspergerem”, „zespółem Downa”, „lubie”, „podróżę górskie”, „fantazy”, „kierunek - Fizjoterapia” | „zespołem Aspergera”, „zespołem Downa”, „lubię”, „podróże górskie”, „fantasy”, „kierunek: fizjoterapia” |
 
+### `/julianna-gwozdz` (punkt 48)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice” | „Fizjoterapeutka dziecięca – Katowice” |
+| Wstęp | „Posiadam **10 letnie** doświadczenie…” | „10-letnie” |
+| Akapit 2 | „…każdą terapię planuję w oparciu o **najnowsze standardy** wiedzy medycznej…” | do rozważenia: „…w oparciu o aktualne standardy wiedzy medycznej…” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -277,7 +285,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 45. `/anna-plaszczyk`
 - [x] 46. `/ewelina-roszkowska`
 - [x] 47. `/jakub-smistek`
-- [ ] 48. `/julianna-gwozdz`
+- [x] 48. `/julianna-gwozdz`
 - [ ] 49. `/kaja-smolenska-ozog`
 - [ ] 50. `/kamila-tomaszkiewicz`
 - [ ] 51. `/katarzyna-gaweda`
