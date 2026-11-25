@@ -224,6 +224,13 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Wstęp | „…w Poradni Logopedycznej w **Górnośląskim Centrum Zdrowia**, poradniach rehabilitacyjnych oraz **licznych** placówkach…” | sprawdzić pełną nazwę (Górnośląskie Centrum Zdrowia Dziecka?); „…oraz w placówkach szkolno-przedszkolnych.” |
 | Wstęp | „Jestem logopedą, neurologopedą oraz pedagogiem.” | „Jestem logopedką, neurologopedką i pedagożką.” (do decyzji) |
 
+### `/kamila-tomaszkiewicz` (punkt 50)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Cała strona | profil psychologa | strona główna wg makiety nie wspomina psychologa – do decyzji, czy profil zostaje (zob. `RAPORT-CONTENTFUL.md`, 1.5) |
+| Akapit 2 | „…**nie skupianie** się tylko na trudnościach… dbać o jakość życia swoją i swoich bliskich **:)**” | „nieskupianie się”, bez emotikony |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -295,7 +302,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 47. `/jakub-smistek`
 - [x] 48. `/julianna-gwozdz`
 - [x] 49. `/kaja-smolenska-ozog`
-- [ ] 50. `/kamila-tomaszkiewicz`
+- [x] 50. `/kamila-tomaszkiewicz`
 - [ ] 51. `/katarzyna-gaweda`
 - [ ] 52. `/katarzyna-loranc`
 - [ ] 53. `/michal-handzlik`
