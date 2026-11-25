@@ -216,6 +216,14 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Wstęp | „Posiadam **10 letnie** doświadczenie…” | „10-letnie” |
 | Akapit 2 | „…każdą terapię planuję w oparciu o **najnowsze standardy** wiedzy medycznej…” | do rozważenia: „…w oparciu o aktualne standardy wiedzy medycznej…” |
 
+### `/kaja-smolenska-ozog` (punkt 49)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1) | „Neurologopeda Katowice” | „Neurologopedka – Katowice” (do decyzji – forma zawodu) |
+| Wstęp | „…w Poradni Logopedycznej w **Górnośląskim Centrum Zdrowia**, poradniach rehabilitacyjnych oraz **licznych** placówkach…” | sprawdzić pełną nazwę (Górnośląskie Centrum Zdrowia Dziecka?); „…oraz w placówkach szkolno-przedszkolnych.” |
+| Wstęp | „Jestem logopedą, neurologopedą oraz pedagogiem.” | „Jestem logopedką, neurologopedką i pedagożką.” (do decyzji) |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -286,7 +294,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 46. `/ewelina-roszkowska`
 - [x] 47. `/jakub-smistek`
 - [x] 48. `/julianna-gwozdz`
-- [ ] 49. `/kaja-smolenska-ozog`
+- [x] 49. `/kaja-smolenska-ozog`
 - [ ] 50. `/kamila-tomaszkiewicz`
 - [ ] 51. `/katarzyna-gaweda`
 - [ ] 52. `/katarzyna-loranc`
