@@ -181,6 +181,17 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Akapit 2 | „Pacjenta” (wielka litera) | „pacjenta” |
 | Zdjęcie | plik `logopeda-sm.webp` (ogólna nazwa) | sprawdzić, czy to zdjęcie Aleksandry Frączek (na liście zespołu to samo) |
 
+### `/anna-plaszczyk` (punkt 45)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice” | „Fizjoterapeutka dziecięca – Katowice” |
+| Wstęp | „Jestem fizjoterapeutką **specjalizującą się** w terapii wad postawy, skolioz…” | jeśli to nie formalna specjalizacja: „Jestem fizjoterapeutką, w pracy zajmuję się głównie terapią wad postawy i skolioz…” |
+| Akapit 2 | „…**bezpieczne i naukowo sprawdzone** metody – łączę **nowoczesną** kinezyterapię…” | „W pracy łączę kinezyterapię z wiedzą z zakresu neurologii oraz ortopedii dziecięcej.” |
+| Lista | „Stosuję **skuteczne i uznane** metody: …” | „Metody: W terapii skolioz i wad postawy pracuję metodą FITS…” |
+| Zakończenie | „Mój cel to… **uśmiechnięte dziecko, które jest sprawne** i ma pewność siebie w ruchu.” | do rozważenia (obietnica efektu) |
+| Interpunkcja | „metody - łączę”, „całe ciało - od stóp”, wielka litera po dwukropku („globalnie: Szukam”) | półpauzy, mała litera po dwukropku |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -247,7 +258,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 42. `/martyna-cesarczyk`
 - [x] 43. `/aleksandra-deninger`
 - [x] 44. `/aleksandra-fraczek`
-- [ ] 45. `/anna-plaszczyk`
+- [x] 45. `/anna-plaszczyk`
 - [ ] 46. `/ewelina-roszkowska`
 - [ ] 47. `/jakub-smistek`
 - [ ] 48. `/julianna-gwozdz`
