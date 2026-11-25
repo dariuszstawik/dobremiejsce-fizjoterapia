@@ -97,6 +97,19 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 | Profilaktyka | „**Zachęcamy do regularnych wizyt kontrolnych**, nawet jeśli nie zauważasz niepokojących objawów.” | do rozważenia (zachęta do korzystania z usług) – np. „Wizyta kontrolna jest możliwa także wtedy, gdy nie zauważasz niepokojących objawów.” |
 | Myślniki | „siedzącej - przed”, „które - wcześnie wykryte i leczone -” | półpauza „–” |
 
+### `/terapia-oddechowa` (punkt 37)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Opis meta i wstęp (ten sam tekst) | „…W Dobrym Miejscu w Katowicach **pomagamy najmłodszym pacjentom oddychać swobodniej i rozwijać się harmonijnie**.” | „…W Dobrym Miejscu w Katowicach prowadzimy terapię oddechową noworodków, niemowląt i małych dzieci.” Opis meta skrócić do ok. 160 znaków, np. „Terapia oddechowa noworodków, niemowląt i małych dzieci w Katowicach – ocena oddychania, techniki manualne, metoda AFE. Dobre Miejsce, tel. 577 611 464.” |
+| Baner | „**Nie czekaj, aż problem się pogłębi** — umów się na konsultację oddechową i **zadbaj o spokojny, swobodny oddech** swojego dziecka.” | „Jeśli masz pytania dotyczące oddychania Twojego dziecka, umów się na konsultację oddechową.” |
+| Kamila Włodarczyk | „fizjoterapeutka pediatryczna **z wieloletnim doświadczeniem** w pracy z noworodkami…” | „fizjoterapeutka pediatryczna, pracuje z noworodkami i niemowlętami, również w warunkach szpitalnych – m.in. w GCZD.” |
+| Metoda AFE | „…– **nowoczesne i skuteczne** podejście, które:” + lista efektów („poprawia wentylację płuc”, „reguluje rytm oddechowy”, „zwiększa komfort dziecka i wspomaga jego rozwój psychoruchowy”) | „…– technikę, której celem jest:” + lista celów („wspomaganie oczyszczania dróg oddechowych z wydzieliny”, „poprawa wentylacji płuc”, „regulacja rytmu oddechowego”, „wspieranie prawidłowego toru oddechowego”) |
+| Nagłówek | „Jak pomagamy?” | „Kto prowadzi terapię i jakie metody stosuje?” |
+| Wczesna terapia | „Wczesna interwencja: **poprawia** jakość oddechu i snu, **zapobiega częstym infekcjom** dróg oddechowych, wspiera rozwój…, **zmniejsza ryzyko powikłań i hospitalizacji**.” | obietnice efektów leczenia – **do weryfikacji przez fizjoterapeutkę**; propozycja: „Układ oddechowy najmłodszych dzieci jest bardzo wrażliwy. Wczesna konsultacja pozwala ocenić sposób oddychania dziecka i w razie potrzeby rozpocząć terapię.” (lista do usunięcia) |
+| Terapia | „Terapia **zawsze** jest dostosowana…” | „Terapię dostosowujemy do potrzeb dziecka…” |
+| Rodzice | „**dokładnie** tłumaczymy”, „na **wszystkie** pytania” | „tłumaczymy przebieg terapii”, „odpowiadamy na pytania i wątpliwości” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -152,7 +165,7 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 - [x] 34. `/diagnostyka-metoda-prechtla`
 - [x] 35. `/terapia-si-w-katowicach`
 - [x] 36. `/terapia-wad-postawy-u-dzieci`
-- [ ] 37. `/terapia-oddechowa`
+- [x] 37. `/terapia-oddechowa`
 - [ ] 38. `/wkladki-ortopedyczne-igli-junior` (URL bez zmian, w treści „wkładki ortopedyczne”)
 - [ ] 39. `/blog/witamy-na-blogu2` i `/blog/zaburzenia-napiecia-miesniowego-u-niemowlakow2`
 
