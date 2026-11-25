@@ -310,7 +310,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 | Gdzie | Jest | Propozycja |
 |---|---|---|
-| **Opis meta – błędny adres** | „…Umów wizytę - **ul. Ceglana 66**, tel. 577 611 464.” (og: „tel. **lub** 577 611 464”) | **pilne – stary adres w wynikach Google:** „Kontakt z gabinetem fizjoterapii dziecięcej Dobre Miejsce w Katowicach: ul. Waltera-Jankego 48/1, tel. 577 611 464, rezerwacja online w Booksy.” |
+| **Opis meta – błędny adres** | „…Umów wizytę - **ul. Ceglana 66**, tel. 577 611 464.” (og: „tel. **lub** 577 611 464”) | ✅ **wprowadzone (zgoda 25.11.2026)** – stary adres był w wynikach Google: „Kontakt z gabinetem fizjoterapii dziecięcej Dobre Miejsce w Katowicach: ul. Waltera-Jankego 48/1, tel. 577 611 464, rezerwacja online w Booksy.” |
 | Adres | „40-612 Katowice ul. Gen. Zygmunta Waltera Jankego 48/1” | „ul. Gen. Zygmunta Waltera-Jankego 48/1, 40-612 Katowice” (kolejność i łącznik w nazwisku jak w stopce i na O nas) |
 | Zmiana adresu | brak informacji | jak na O nas: „Zmieniliśmy adres. Gabinet działa teraz pod nowym adresem w Katowicach.” |
 | Godziny otwarcia | brak | dodać (ten sam placeholder co na O nas, `ZMIANY-TRESCI.md`) |

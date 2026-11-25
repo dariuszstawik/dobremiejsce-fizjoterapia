@@ -10,10 +10,12 @@ import MapFacade from "../components/about/MapFacade";
 import { ButtonLink, Container, Eyebrow, Section } from "../components/ui";
 import { CONTACT } from "../data/site";
 
+const DESCRIPTION =
+  "Kontakt z gabinetem fizjoterapii dziecięcej Dobre Miejsce w Katowicach: ul. Waltera-Jankego 48/1, tel. 577 611 464, rezerwacja online w Booksy.";
+
 export const metadata = {
   title: "Kontakt | Dobre Miejsce",
-  description:
-    "Skontaktuj się z gabinetem fizjoterapii dziecięcej Dobre Miejsce w Katowicach. Umów wizytę - ul. Ceglana 66, tel. 577 611 464.",
+  description: DESCRIPTION,
   robots: {
     index: true,
     follow: true,
@@ -21,8 +23,7 @@ export const metadata = {
 
   openGraph: {
     title: "Kontakt | Dobre Miejsce",
-    description:
-      "Skontaktuj się z gabinetem fizjoterapii dziecięcej Dobre Miejsce w Katowicach. Umów wizytę - ul. Ceglana 66, tel. lub 577 611 464.",
+    description: DESCRIPTION,
     url: "https://dobremiejsce-fizjoterapia.pl/kontakt",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
