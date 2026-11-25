@@ -81,6 +81,22 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 | Zakończenie | „Wierzymy, że za każdym dzieckiem stoi ogromny potencjał – a naszym zadaniem jest pomóc mu go odkryć. Umów wizytę u Martyny lub Jakuba **już dziś!**” | usunąć pierwsze zdanie; link: „Umów wizytę u Martyny lub Jakuba” |
 | Myślniki | „przeciwnie - zbyt mocno”, „Martyna Cesarczyk - fizjoterapeutka” | półpauza „–” |
 
+### `/terapia-wad-postawy-u-dzieci` (punkt 36)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Opis meta | „**Profesjonalna** terapia wad postawy u dzieci w Katowicach – ćwiczenia korekcyjne, wkładki ortopedyczne” | „Terapia wad postawy u dzieci w Katowicach – ocena postawy i stóp, ćwiczenia korekcyjne, wkładki ortopedyczne. Dobre Miejsce, tel. 577 611 464.” |
+| Wstęp | „…wady postawy, które – wcześnie wykryte i leczone – **można skutecznie skorygować**.” | „…wady postawy. Warto je skonsultować z fizjoterapeutą możliwie wcześnie.” |
+| Baner | „**Nie czekaj, aż wady postawy się pogłębią.** … W Dobrym Miejscu **łączymy profesjonalizm** z przyjazną atmosferą, **dzięki czemu dzieci chętnie uczestniczą** w zajęciach.” | „Umów się na wizytę diagnostyczną, podczas której ocenimy postawę Twojego dziecka i zaproponujemy plan terapii. Ćwiczenia prowadzimy w formie dopasowanej do wieku dziecka.” |
+| Nagłówek | „**Kompleksowa** diagnostyka wad postawy” | „Diagnostyka wad postawy” |
+| Nagłówek | „Rehabilitacja wad postawy Katowice - jak pomagamy?” | „Rehabilitacja wad postawy Katowice – jak wygląda terapia?” |
+| Program | „Nasz program terapeutyczny jest **zawsze** dostosowany…” | „Program terapii dostosowujemy do potrzeb dziecka; może obejmować:” |
+| Diagnostyka | „ocenę stóp przy użyciu **specjalistycznego** podoskopu”, „**specjalistyczne** testy funkcjonalne” | „ocenę stóp na podoskopie”, „testy funkcjonalne” |
+| Stopy – **marka i literówka** | „dobór indywidualnie dopasowanych **wkładk** ortopedycznych **IGLI Junior**,” (przecinek na końcu listy) | „dobór indywidualnie dopasowanych wkładek ortopedycznych” (bez marki, zgodnie z `CLAUDE.md`; adres linku bez zmian) |
+| Profilaktyka | „Wczesne wykrycie problemów z postawą pozwala na **szybką interwencję i lepsze efekty terapii**.” | „Wczesne wykrycie problemów z postawą pozwala wcześniej rozpocząć ćwiczenia.” |
+| Profilaktyka | „**Zachęcamy do regularnych wizyt kontrolnych**, nawet jeśli nie zauważasz niepokojących objawów.” | do rozważenia (zachęta do korzystania z usług) – np. „Wizyta kontrolna jest możliwa także wtedy, gdy nie zauważasz niepokojących objawów.” |
+| Myślniki | „siedzącej - przed”, „które - wcześnie wykryte i leczone -” | półpauza „–” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -135,7 +151,7 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 - [x] 33. `/diagnostyka-hine`
 - [x] 34. `/diagnostyka-metoda-prechtla`
 - [x] 35. `/terapia-si-w-katowicach`
-- [ ] 36. `/terapia-wad-postawy-u-dzieci`
+- [x] 36. `/terapia-wad-postawy-u-dzieci`
 - [ ] 37. `/terapia-oddechowa`
 - [ ] 38. `/wkladki-ortopedyczne-igli-junior` (URL bez zmian, w treści „wkładki ortopedyczne”)
 - [ ] 39. `/blog/witamy-na-blogu2` i `/blog/zaburzenia-napiecia-miesniowego-u-niemowlakow2`
