@@ -94,7 +94,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 
 ### F. Usługi z treścią w kodzie
 
-- [ ] 31. `/rehabilitacja-noworodkow`
+- [x] 31. `/rehabilitacja-noworodkow`
 - [ ] 32. `/rehabilitacja-wczesniakow`
 - [ ] 33. `/diagnostyka-hine`
 - [ ] 34. `/diagnostyka-metoda-prechtla`
