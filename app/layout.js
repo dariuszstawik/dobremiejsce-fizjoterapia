@@ -98,10 +98,11 @@ export default function RootLayout({ children }) {
         <Footer />
         <MobileCtaBar />
 
-        {/* 4. Elfsight */}
+        {/* 4. Elfsight – widżety opinii (wizualne), ładowane po załadowaniu strony,
+            żeby nie blokowały wątku głównego (punkt 65) */}
         <Script
           src="https://elfsightcdn.com/platform.js"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
 
         {/* GoogleAnalytics USUNIĘTY STĄD. 

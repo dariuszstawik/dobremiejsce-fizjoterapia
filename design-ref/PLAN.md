@@ -28,6 +28,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 
 - Statyczne kopie wpisów `/blog/witamy-na-blogu2` i `/blog/zaburzenia-napiecia-miesniowego-u-niemowlakow2` usunięte; przekierowania 301 na wersje z Contentful w `next.config.mjs` (punkt 39). Kolejne przekierowania dopisujemy tam.
 - Przegląd dostępności (punkt 64): własne testy w przeglądarce (axe-core z CDN zablokowany) na 18 stronach × 2 szerokości – kontrast WCAG, alt, nazwy linków/przycisków, kolejność nagłówków, duplikaty id, aria-controls, landmarki, lang, link „Przejdź do treści”, cele dotykowe; test klawiatury (Tab, menu mobilne: pułapka fokusu i Escape, FAQ: Enter i aria-expanded); reflow 320 px (WCAG 1.4.10). Poprawione: aria-controls menu mobilnego, H1→H3 w /informacje-dla-pacjenta, cele dotykowe na /kontakt i przy filmie FB, przewijanie poziome przy 320 px (długi e-mail, przycisk Booksy). Poza zakresem testów: widżety zewnętrzne (Elfsight, CookieYes) i kontrast tekstu na zdjęciach/gradientach (sprawdzony wzrokowo).
+- Wydajność (punkt 65): pomiar własnym skryptem CDP jak Lighthouse mobile (CPU 4×, wolne 4G, 412×823; Lighthouse nie był zainstalowany) na stronie głównej, O nas, usłudze, liście bloga i wpisie. LCP 1,2–1,8 s, CLS 0, FCP 1,0–1,6 s – dobre. TBT ok. 0,8 s – w ok. 85% od skryptów zewnętrznych (bez nich 127 ms): GTM 515 KB, Elfsight 466 KB, CookieYes 34 KB; nasz JS 144 KB. Zmiana: Elfsight ładowany `lazyOnload` (mediana TBT bez większej zmiany, ale zniknęły skoki do 1,2–1,6 s). GTM i CookieYes bez zmian (zgody i pomiar Google Ads).
 
 ## Otwarte kwestie
 
@@ -48,6 +49,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] O nas → „Kompleksowe podejście”: oprócz kwestii z `ZMIANY-TRESCI.md` także „prowadzona w przyjaznej, pełnej ciepła atmosferze” (ocena własnej pracy?) – do decyzji klienta. Opis meta O nas zmieniony na faktograficzny (stary: „najlepszą możliwą opiekę”).
 - [ ] Teksty banerów „Umów wizytę” wpisane w kodzie podstron (np. rehabilitacja wcześniaków: „profesjonalną opiekę”, „wieloletnim doświadczeniu”, „najlepszy możliwy sposób”; HINE: „klucz do skutecznej terapii”) – w punktach 31–33 poprawione w kodzie, od 34 propozycje w sekcji „Rekomendacje zmian treści” i do raportu w punkcie 30 (Contentful: `bannerTitle`, `bannerBody`).
 - [ ] `public/sitemap.xml` jest statyczny i nieaktualny (brak m.in. aktualności, większości wpisów bloga, części profili i usług: neurologopeda, kobiety w ciąży; zawiera tylko 1 wpis bloga). Propozycja: `app/sitemap.js` generowany z listy stron i wpisów z Contentful (nowe zapytanie – za zgodą).
+- [ ] **Wydajność – GTM**: kontener GTM-M5WPTT5M waży 515 KB i jest głównym źródłem blokowania strony na telefonach (TBT). Do przejrzenia w panelu GTM: nieużywane tagi, zduplikowane piksele, tagi uruchamiane na „All Pages” zamiast na konkretnych zdarzeniach. Po publikacji sprawdzić prawdziwym Lighthouse / PageSpeed Insights na domenie produkcyjnej (localhost nie odzwierciedla CDN i kompresji Vercela).
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
 
 ## Rekomendacje zmian treści (do decyzji – niewprowadzone)
@@ -445,7 +447,7 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 ### I. Kontrola
 
 - [x] 64. Dostępność (klawiatura, kontrast, aria) i widok mobilny – poprawki
-- [ ] 65. Lighthouse (strona główna, O nas, przykładowa usługa, blog) – poprawki
+- [x] 65. Lighthouse (strona główna, O nas, przykładowa usługa, blog) – poprawki
 
 ## Weryfikacja
 
