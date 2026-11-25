@@ -171,6 +171,16 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Kwalifikacje | brak listy kwalifikacji (inne profile ją mają); „Ukończyłam **liczne** szkolenia…” | dodać listę kursów z latami, zamiast ogólnika |
 | Myślnik | „całość - jego sposób” | półpauza |
 
+### `/aleksandra-fraczek` (punkt 44)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1), tytuł strony | „Logopeda Katowice” | „Logopedka – Katowice” (do decyzji – forma zawodu) |
+| Wstęp | „…na Uniwersytecie **Jagielloński** w Krakowie, gdzie zdobyłam **rzetelne** przygotowanie…” | „…na Uniwersytecie Jagiellońskim w Krakowie, gdzie zdobyłam przygotowanie…” (literówka + ocena) |
+| Akapit 2 | „W swojej pracy **łączę profesjonalizm z empatią**… Tworzę bezpieczną, wspierającą przestrzeń, w której **terapia przebiega skutecznie** i w przyjaznej atmosferze.” | „W pracy zwracam uwagę na potrzeby pacjenta i staram się, by terapia przebiegała w przyjaznej atmosferze.” |
+| Akapit 2 | „Pacjenta” (wielka litera) | „pacjenta” |
+| Zdjęcie | plik `logopeda-sm.webp` (ogólna nazwa) | sprawdzić, czy to zdjęcie Aleksandry Frączek (na liście zespołu to samo) |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -236,7 +246,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 41. Wspólny komponent profilu specjalisty + `/kamila-wlodarczyk`
 - [x] 42. `/martyna-cesarczyk`
 - [x] 43. `/aleksandra-deninger`
-- [ ] 44. `/aleksandra-fraczek`
+- [x] 44. `/aleksandra-fraczek`
 - [ ] 45. `/anna-plaszczyk`
 - [ ] 46. `/ewelina-roszkowska`
 - [ ] 47. `/jakub-smistek`
