@@ -200,6 +200,14 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Wstęp | „…a moją **zawodową pasją** jest wspieranie prawidłowego rozwoju ruchowego najmłodszych.” | „…W pracy zajmuję się wspieraniem rozwoju ruchowego dzieci.” |
 | Literówka | „terapii wad postawy- pomagam” | „terapii wad postawy – pracuję z dziećmi i młodzieżą ze skoliozami…” |
 
+### `/jakub-smistek` (punkt 47)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Wstęp – osoba | „Na co dzień **pracuje**… Każdy plan terapii **przygotowuje**…” (3. osoba obok „łączę”) | „pracuję”, „przygotowuję” |
+| Wstęp – efekt | „…aby uzyskać **jak najlepsze efekty** terapeutyczne… nie tylko **skuteczny**, ale też ciekawy…” | „W pracy łączę różne metody fizjoterapeutyczne. Każdy plan terapii przygotowuję indywidualnie, tak aby był ciekawy i motywujący.” |
+| Literówki | „aspergerem”, „zespółem Downa”, „lubie”, „podróżę górskie”, „fantazy”, „kierunek - Fizjoterapia” | „zespołem Aspergera”, „zespołem Downa”, „lubię”, „podróże górskie”, „fantasy”, „kierunek: fizjoterapia” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -268,7 +276,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 44. `/aleksandra-fraczek`
 - [x] 45. `/anna-plaszczyk`
 - [x] 46. `/ewelina-roszkowska`
-- [ ] 47. `/jakub-smistek`
+- [x] 47. `/jakub-smistek`
 - [ ] 48. `/julianna-gwozdz`
 - [ ] 49. `/kaja-smolenska-ozog`
 - [ ] 50. `/kamila-tomaszkiewicz`

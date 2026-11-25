@@ -8,12 +8,14 @@ import { CONTACT } from "@/app/data/site";
 // Nagłówek: zdjęcie, imię i nazwisko z rolą (H1), e-mail, „Umów wizytę”.
 // Treść: wstęp (pierwszy akapit), dalsze akapity (children, typografia .prose-dm)
 // i lista kwalifikacji w kremowej karcie.
+// booking – własna ramka rejestracji zamiast przycisku „Umów wizytę” (np. inny telefon).
 export default function SpecialistProfile({
   name,
   role,
   photo,
   email,
   phone,
+  booking,
   intro,
   children,
   qualifications,
@@ -91,15 +93,17 @@ export default function SpecialistProfile({
                 </ul>
               )}
 
-              <ButtonLink href={CONTACT.bookingUrl} className="mt-6 !px-6">
-                Umów wizytę
-              </ButtonLink>
+              {booking ?? (
+                <ButtonLink href={CONTACT.bookingUrl} className="mt-6 !px-6">
+                  Umów wizytę
+                </ButtonLink>
+              )}
             </div>
           </header>
 
           <div className="mt-[clamp(40px,5vw,64px)]">
             {intro && (
-              <p className="mb-6 text-[clamp(17px,1.1vw,19px)] font-medium leading-[1.6] text-ink-lead text-pretty">
+              <p className="mb-6 text-[clamp(17px,1.1vw,19px)] font-medium leading-[1.6] text-ink-lead text-pretty [&_a:hover]:text-link-hover [&_a]:font-semibold [&_a]:text-link [&_a]:underline [&_a]:decoration-underline [&_a]:decoration-2 [&_a]:underline-offset-[3px]">
                 {intro}
               </p>
             )}
