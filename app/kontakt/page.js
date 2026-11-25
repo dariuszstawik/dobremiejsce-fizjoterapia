@@ -1,5 +1,14 @@
-import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
-import ParagraphWithImageOnTheRight from "../components/paragraph-with-image-on-the-right";
+import Image from "next/image";
+import {
+  IconBrandFacebook,
+  IconBrandInstagram,
+  IconMail,
+  IconMapPin,
+  IconPhone,
+} from "@tabler/icons-react";
+import MapFacade from "../components/about/MapFacade";
+import { ButtonLink, Container, Eyebrow, Section } from "../components/ui";
+import { CONTACT } from "../data/site";
 
 export const metadata = {
   title: "Kontakt | Dobre Miejsce",
@@ -29,107 +38,105 @@ export const metadata = {
   },
 };
 
+// mapa Google jak na starej stronie – ładowana dopiero po kliknięciu (MapFacade)
+const MAP_SRC =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2553.0315665212015!2d18.98675797657391!3d50.21663057154844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4716cec345b1ab97%3A0xb705708247ff707!2sGenera%C5%82a%20Zygmunta%20Waltera-Jankego%2048%2C%2040-612%20Katowice!5e0!3m2!1spl!2spl!4v1771076227782!5m2!1spl!2spl";
+
+// Blok kontaktowy: nagłówek, ikona i treść (link)
+function ContactBlock({ title, icon: Icon, children }) {
+  return (
+    <div>
+      <h2 className="text-lg font-bold text-ink">{title}</h2>
+      <div className="mt-2 flex items-start gap-2.5 text-ink-body">
+        <Icon size={20} stroke={1.75} aria-hidden="true" className="mt-0.5 flex-none text-brand" />
+        <div className="min-w-0 break-words">{children}</div>
+      </div>
+    </div>
+  );
+}
+
+const LINK = "font-semibold text-ink hover:text-accent hover:underline";
+
 export default function Kontakt() {
   return (
     <>
+      <section className="bg-white">
+        <Container className="grid items-center gap-[clamp(40px,6vw,88px)] pb-section pt-[clamp(32px,4.5vw,56px)] md2:grid-cols-[1fr_minmax(0,420px)]">
+          <div className="flex flex-col items-start">
+            <Eyebrow>Dobre Miejsce fizjoterapia dzieci</Eyebrow>
+            <h1 className="mt-2 text-h1-sub text-ink-heading">Kontakt</h1>
 
-      <section className="relative py-24 mt-12 md:pt-40 md:pb-24 container mx-auto px-8 sm:max-w-xl md:max-w-full md:px-24 lg:max-w-screen-xl lg:px-8">
-        <ParagraphWithImageOnTheRight
-          title="Kontakt"
-          subtitle="Dobre Miejsce fizjoterapia dzieci"
-          img="/kontakt-new.png"
-          alt="Dobre Miejsce"
-          buttonLink="https://dobremiejscefizjoterapiadzieci.booksy.com/"
-          buttonTitle="Umów wizytę w serwisie Booksy"
-          isLeft
-        >
-          <div className="flex flex-col gap-2 mb-4">
-            <h3 className="mb-3 mt-6 text-2xl font-bold text-gray">Adres</h3>
-            <div className="flex gap-2">
-              <MapPin className="text-orange w-5" /> 40-612 Katowice ul. Gen.
-              Zygmunta Waltera Jankego 48/1
+            <div className="mt-8 grid w-full gap-x-10 gap-y-7 sm:grid-cols-2">
+              <ContactBlock title="Adres" icon={IconMapPin}>
+                40-612 Katowice ul. Gen. Zygmunta Waltera Jankego 48/1
+              </ContactBlock>
+              <ContactBlock title="Telefon" icon={IconPhone}>
+                <a href={CONTACT.phoneHref} className={LINK}>
+                  {CONTACT.phone}
+                </a>
+              </ContactBlock>
+              <ContactBlock title="Kamila Włodarczyk" icon={IconMail}>
+                <a href="mailto:kamilawlodarczyk.med@gmail.com" className={LINK}>
+                  kamilawlodarczyk.med@gmail.com
+                </a>
+              </ContactBlock>
+              <ContactBlock title="Martyna Cesarczyk" icon={IconMail}>
+                <a href="mailto:cesarczykmartyna@gmail.com" className={LINK}>
+                  cesarczykmartyna@gmail.com
+                </a>
+              </ContactBlock>
             </div>
 
-            {/* <div className="flex flex-col gap-2 mb-4"> */}
-            <h3 className="mb-3 mt-6 text-2xl font-bold text-gray">Telefon</h3>
-            <div className="flex gap-2">
-              <Phone className="text-orange w-4" />
-              <a href="tel:+48577611464">577 611 464</a>
-            </div>
+            <h2 className="mt-8 text-lg font-bold text-ink">Media społecznościowe</h2>
+            <ul className="mt-2 flex flex-col gap-1">
+              <li>
+                <a
+                  href="https://www.facebook.com/fizjoterapiadzieci.dobremiejsce/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`flex min-h-11 items-center gap-2.5 ${LINK}`}
+                >
+                  <IconBrandFacebook size={22} stroke={1.75} aria-hidden="true" className="text-brand" />
+                  Znajdź nas na Facebooku
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/dobre_miejsce_fizjoterapia/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`flex min-h-11 items-center gap-2.5 ${LINK}`}
+                >
+                  <IconBrandInstagram size={22} stroke={1.75} aria-hidden="true" className="text-brand" />
+                  Obserwuj nas na Instagramie
+                </a>
+              </li>
+            </ul>
+
+            <ButtonLink href={CONTACT.bookingUrl} size="lg" className="mt-8">
+              Umów wizytę w serwisie Booksy
+            </ButtonLink>
           </div>
-          {/* </div> */}
-          <div className="flex flex-col gap-2 mb-4">
-            <h3 className="mb-3 mt-6 basis-2/5 text-2xl font-bold text-gray">
-              Kamila Włodarczyk
-            </h3>
-            <div className="flex gap-2">
-              <Mail className="text-orange w-5" />
-              <a href="mailto:kamilawlodarczyk.med@gmail.com">
-                kamilawlodarczyk.med@gmail.com
-              </a>
-            </div>
-            {/* <div className="flex gap-2">
-              <Phone className="text-orange w-4" />
-              <a href="tel:+48 539 937 132">539 937 132</a>
-            </div> */}
-            <h3 className="mb-3 mt-6 basis-2/5 text-2xl font-bold text-gray">
-              Martyna Cesarczyk
-            </h3>
 
-            <div className="flex gap-2">
-              <Mail className="text-orange w-5" />
-              <a href="mailto:cesarczykmartyna@gmail.com">
-                {" "}
-                cesarczykmartyna@gmail.com
-              </a>
-            </div>
-            {/* <div className="flex gap-2">
-              <Phone className="text-orange w-4" />
-              <a href="tel:+48 577 611 464">577 611 464</a>
-            </div> */}
-          </div>
-          <h3 className="mb-3 mt-6 basis-2/5 text-2xl font-bold text-gray">
-            Media społecznościowe{" "}
-          </h3>
-          <div className="flex flex-col gap-4 mb-8">
-            <div>
-              <a
-                href="https://www.facebook.com/fizjoterapiadzieci.dobremiejsce/"
-                target="_blank"
-                className="flex gap-2"
-              >
-                <Facebook className="text-orange w-10 h-5" />
-                Znajdź nas na Facebooku
-              </a>
-            </div>
-            <div>
-              <a
-                href="https://www.instagram.com/dobre_miejsce_fizjoterapia/"
-                target="_blank"
-                className="flex gap-2"
-              >
-                <Instagram className="text-orange w-10 h-5" />
-                Obserwuj nas na Instagramie
-              </a>
-            </div>
-          </div>
-        </ParagraphWithImageOnTheRight>
-        <div className="my-10">
-          <h3 className="mb-6 mt-6 text-2xl font-bold text-gray">
-            Jak nas znaleźć
-          </h3>
-
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2553.0315665212015!2d18.98675797657391!3d50.21663057154844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4716cec345b1ab97%3A0xb705708247ff707!2sGenera%C5%82a%20Zygmunta%20Waltera-Jankego%2048%2C%2040-612%20Katowice!5e0!3m2!1spl!2spl!4v1771076227782!5m2!1spl!2spl"
-            width="100%"
-            height="450"
-            style={{ border: 0 }}
-            allowFullScreen=""
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          ></iframe>
-        </div>
+          <Image
+            src="/kontakt-new.png"
+            alt="Dobre Miejsce"
+            width={640}
+            height={820}
+            priority
+            sizes="(min-width: 760px) 420px, calc(100vw - 48px)"
+            // obraz to gotowy kolaż zdjęć w kształtach na przezroczystym tle
+            className="mx-auto h-auto w-full max-w-[380px]"
+          />
+        </Container>
       </section>
+
+      <Section tone="cream" aria-labelledby="dojazd-tytul">
+        <h2 id="dojazd-tytul" className="mb-8 text-h2-sm text-ink">
+          Jak nas znaleźć
+        </h2>
+        <MapFacade src={MAP_SRC} address={CONTACT.address} />
+      </Section>
     </>
   );
 }

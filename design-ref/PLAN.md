@@ -306,6 +306,18 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Tytuł pozycji | „ Informacja o prawach pacjenta” (spacja na początku) | bez spacji |
 | Przyciski | „pobierz” | ewentualnie „pobierz PDF” (czytnik ekranu dostaje już pełną nazwę pliku) |
 
+### `/kontakt` (punkt 59)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| **Opis meta – błędny adres** | „…Umów wizytę - **ul. Ceglana 66**, tel. 577 611 464.” (og: „tel. **lub** 577 611 464”) | **pilne – stary adres w wynikach Google:** „Kontakt z gabinetem fizjoterapii dziecięcej Dobre Miejsce w Katowicach: ul. Waltera-Jankego 48/1, tel. 577 611 464, rezerwacja online w Booksy.” |
+| Adres | „40-612 Katowice ul. Gen. Zygmunta Waltera Jankego 48/1” | „ul. Gen. Zygmunta Waltera-Jankego 48/1, 40-612 Katowice” (kolejność i łącznik w nazwisku jak w stopce i na O nas) |
+| Zmiana adresu | brak informacji | jak na O nas: „Zmieniliśmy adres. Gabinet działa teraz pod nowym adresem w Katowicach.” |
+| Godziny otwarcia | brak | dodać (ten sam placeholder co na O nas, `ZMIANY-TRESCI.md`) |
+| Etykieta nad H1 | „Dobre Miejsce fizjoterapia dzieci” | „Dobre Miejsce – fizjoterapia dzieci” (jak na innych stronach) |
+| Alt zdjęcia | „Dobre Miejsce” | „Gabinet Dobre Miejsce: fotel w poczekalni i fizjoterapeutka z niemowlęciem” |
+| E-maile | prywatne adresy Gmail założycielek | do decyzji – ewentualnie jeden adres gabinetu |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -389,7 +401,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 - [x] 57. `/cennik` (wyszukiwarka i dane z `pricelistData.js` bez zmian logiki)
 - [x] 58. `/informacje-dla-pacjenta`
-- [ ] 59. `/kontakt`
+- [x] 59. `/kontakt`
 - [ ] 60. `/polityka-prywatnosci`
 - [ ] 61. `/regulamin-podmiotu-leczniczego`
 - [ ] 62. `/maintenance`
