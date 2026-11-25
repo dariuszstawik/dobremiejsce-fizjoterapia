@@ -32,7 +32,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 
 - [ ] **Skolioza (FITS)** i **Logopeda** (menu „Oferta”) nie mają własnych podstron – tymczasowo prowadzą do „Wad postawy” i „Neurologopedy”. To samo w pigułkach grup wiekowych na stronie głównej: „Terapia skolioz FITS” → wady postawy, „Logopedia” → neurologopeda, a „Fizjoterapia” u Malucha (1–3 lata) → fizjoterapia niemowląt (`app/data/home.js`).
 - [ ] Menu „Oferta” wg makiety nie zawiera **treningu dla kobiet w ciąży** ani **psychologa** – podstrony istnieją, ale nie ma do nich linku z menu. Dodać trening do grupy „Ruch i trening”?
-- [ ] Ostrzeżenia Next 16: `images.domains` → `images.remotePatterns`, `middleware.js` → `proxy.js` – osobny commit, za zgodą.
+- [ ] Ostrzeżenia Next 16: `images.domains` → `images.remotePatterns`, `middleware.js` → `proxy.js` – osobny commit, za zgodą. (Punkt 62: w middleware zmieniony tylko wygląd HTML trybu serwisowego – logika bez zmian, przetestowane: 503 + Retry-After.)
 - [ ] `npm audit`: 15 podatności w zależnościach (m.in. `next`, `postcss`) – osobny krok z aktualizacją, najlepiej przed publikacją.
 - [ ] CookieYes zgłasza błąd na `localhost` (baner przypisany do domeny produkcyjnej) – sprawdzić na podglądzie Vercel.
 - [ ] Strona `/regulamin-podmiotu-leczniczego` nie ma linku nigdzie na stronie (ani w starej stopce, ani w makiecie) – dodać do stopki obok „Informacji dla pacjenta”?
@@ -343,6 +343,14 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 | Dostępność strony | brak linku do regulaminu na stronie | link w stopce lub na `/informacje-dla-pacjenta` (otwarte kwestie) |
 | Opis meta | brak (dodany tylko tytuł „Regulamin organizacyjny | Dobre Miejsce”) | „Regulamin organizacyjny podmiotu leczniczego Dobre Miejsce Fizjoterapia Dzieci sp. z o.o. w Katowicach.” |
 
+### `/maintenance` i tryb serwisowy w `middleware.js` (punkt 62)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Telefon | strona `/maintenance`: „Tel. 577611464”, middleware: „Tel. 577 611 464” | ujednolicić: „Tel. 577 611 464” |
+| Tekst | „Strona w budowie” | przy krótkiej przerwie technicznej trafniej: „Przerwa techniczna – strona wróci za chwilę.” (do decyzji) |
+| Rezerwacja | brak linku | dodać link do Booksy, żeby w czasie przerwy dało się umówić wizytę |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -429,7 +437,7 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 - [x] 59. `/kontakt`
 - [x] 60. `/polityka-prywatnosci`
 - [x] 61. `/regulamin-podmiotu-leczniczego`
-- [ ] 62. `/maintenance`
+- [x] 62. `/maintenance`
 - [ ] 63. Sprzątanie: nieużywane komponenty, obrazy i klasy starego wyglądu (lista do akceptacji przed usunięciem)
 
 ### I. Kontrola
