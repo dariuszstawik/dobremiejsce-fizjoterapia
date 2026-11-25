@@ -273,6 +273,16 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Lista – powtórzenie | ostatni punkt laryngologiczny zawiera doklejony fragment z wcześniejszego punktu: „…porażeń więzadeł głosowych) **neurologicznych (udary, urazy mózgowe, powikłania pooperacyjne OUN) u dzieci i dorosłych – afazje, dyzartrie**” | usunąć doklejony fragment |
 | Rejestracja | logo Logmed ładowane z serwera logmedporadnie.pl; osobny telefon i Booksy | logo skopiować do `public/` (gdyby zmienili adres, zniknie); ustalić, czy rejestracja do neurologopedów ma być spójna (zob. otwarte kwestie) |
 
+### `/sebastian-niemczyk` (punkt 56)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Rola (H1) | „Fizjoterapeuta dziecięcy Katowice” | może zostać |
+| Wstęp | „…moja **prawdziwa pasja** to Oddział Chirurgii Urazowo-Ortopedycznej – miejsce, w którym mogę **pomagać pacjentom wracać do pełnej sprawności, czasem dosłownie stawiając ich z powrotem na nogi**.” | „…najbardziej interesuje mnie praca na Oddziale Chirurgii Urazowo-Ortopedycznej, z pacjentami po urazach i operacjach.” |
+| Akapit 2 | „…terapia… była bezpieczna, mniej stresująca i **efektywna**.” | „…była bezpieczna i mniej stresująca.” |
+| Akapit 3 | „Studiowałem **Fizjoterapię**…”, „…mogę **jak najlepiej** wspierać swoich pacjentów” | „fizjoterapię”, „…mogę wspierać swoich pacjentów” |
+| Kwalifikacje | „nadzoru–od tlenoterapii” | „nadzoru – od tlenoterapii” |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -350,7 +360,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 53. `/michal-handzlik`
 - [x] 54. `/michal-matuszak`
 - [x] 55. `/sabina-szober`
-- [ ] 56. `/sebastian-niemczyk`
+- [x] 56. `/sebastian-niemczyk`
 
 ### H. Pozostałe strony
 
