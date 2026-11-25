@@ -247,6 +247,15 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | **Nazwisko** | na stronie „Katarzyna Gruszecki”, a adres `/katarzyna-loranc`, plik zdjęcia `katarzyna-loranc-sm.webp`, tytuł strony z „Loranc”? | potwierdzić aktualne nazwisko. Jeśli „Gruszecki”: tytuł i opis meta z nowym nazwiskiem; adres może zostać (SEO) albo nowy `/katarzyna-gruszecki` z przekierowaniem 301 ze starego (decyzja) |
 | Wstęp | „…skupiam się na **bezpiecznym** wprowadzaniu ruchu…” | może zostać (opis podejścia) |
 
+### `/michal-handzlik` (punkt 53)
+
+| Gdzie | Jest | Propozycja |
+|---|---|---|
+| Wstęp | „…**pomagam** osobom dorosłym, dzieciom oraz niemowlętom **w łagodzeniu bólu, poprawie funkcjonowania ciała i odzyskaniu komfortu**…” | „…pracuję z dorosłymi, dziećmi i niemowlętami.” (bez obietnicy efektu) |
+| Rola | „Dyplomowany osteopata, fizjoterapeuta” | „Osteopata D.O., fizjoterapeuta” |
+| Akapit 3 | „…kieruję się **holistycznym** spojrzeniem na organizm…” | może zostać (opis podejścia) |
+| Kwalifikacje – literówki | „Integracja strukturalna… mięśniowo-powięziowe**”** – Kurs”, „Mobilizacji / Masażu / Terapii…” (dopełniacz bez „Kurs”), „Wilieme” | usunąć cudzysłów, „Mobilizacja… / Masaż… / Terapia…”, sprawdzić pisownię nazwiska prowadzącej |
+
 ## Punkty planu
 
 ### A. Fundamenty
@@ -321,7 +330,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 - [x] 50. `/kamila-tomaszkiewicz`
 - [x] 51. `/katarzyna-gaweda`
 - [x] 52. `/katarzyna-loranc`
-- [ ] 53. `/michal-handzlik`
+- [x] 53. `/michal-handzlik`
 - [ ] 54. `/michal-matuszak`
 - [ ] 55. `/sabina-szober`
 - [ ] 56. `/sebastian-niemczyk`
