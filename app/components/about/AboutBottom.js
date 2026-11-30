@@ -96,7 +96,8 @@ export function AboutRegistration() {
         alt="Poczekalnia gabinetu z kanapą"
         width={1600}
         height={1068}
-        sizes="(min-width: 900px) 460px, calc(100vw - 48px)"
+        // zdjęcie 3:2 w kwadratowej ramce – wyświetlane ok. 1,5× szerzej niż ramka
+        sizes="(min-width: 900px) 690px, calc((100vw - 48px) * 1.5)"
         className="aspect-square w-full max-w-[460px] justify-self-center object-cover object-[45%_60%]"
         style={{ borderRadius: "52% 48% 62% 38% / 40% 54% 46% 60%" }}
       />

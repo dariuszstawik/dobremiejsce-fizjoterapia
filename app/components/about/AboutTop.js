@@ -85,7 +85,8 @@ export function AboutHistory() {
         alt="Dwie fizjoterapeutki Dobrego Miejsca przed budynkiem gabinetu"
         width={1600}
         height={1068}
-        sizes="(min-width: 900px) 420px, calc(100vw - 48px)"
+        // zdjęcie 3:2 w ramce 4:5 – wyświetlane ok. 1,9× szerzej niż ramka (inaczej jest rozmyte)
+        sizes="(min-width: 900px) 790px, calc((100vw - 48px) * 1.9)"
         className="aspect-[4/5] w-full max-w-[420px] justify-self-center object-cover object-[43%_50%]"
         style={{ borderRadius: "46% 54% 42% 58% / 40% 44% 56% 60%" }}
       />
@@ -185,7 +186,8 @@ export function AboutCare() {
             alt={p.alt}
             width={p.width}
             height={p.height}
-            sizes="(min-width: 900px) 360px, calc(100vw - 48px)"
+            // zdjęcia 3:2 w kwadratowej ramce – wyświetlane ok. 1,5× szerzej niż ramka
+            sizes="(min-width: 900px) 540px, calc((100vw - 48px) * 1.5)"
             className="aspect-square w-full object-cover"
             style={{ objectPosition: p.pos, borderRadius: p.radius }}
           />

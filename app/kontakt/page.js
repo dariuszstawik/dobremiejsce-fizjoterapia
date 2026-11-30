@@ -126,7 +126,8 @@ export default function Kontakt() {
             width={1600}
             height={1068}
             priority
-            sizes="(min-width: 760px) 420px, calc(100vw - 48px)"
+            // zdjęcie 3:2 w kwadratowej ramce – wyświetlane ok. 1,5× szerzej niż ramka
+            sizes="(min-width: 760px) 630px, calc((100vw - 48px) * 1.5)"
             // kadr kwadratowy: drzwi wejściowe i tablica z nazwami firm
             className="mx-auto aspect-square w-full max-w-[420px] object-cover object-[45%_50%]"
             style={{ borderRadius: "48% 52% 44% 56% / 38% 42% 58% 62%" }}

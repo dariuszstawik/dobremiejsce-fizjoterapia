@@ -51,6 +51,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] `public/sitemap.xml` jest statyczny i nieaktualny (brak m.in. aktualności, większości wpisów bloga, części profili i usług: neurologopeda, kobiety w ciąży; zawiera tylko 1 wpis bloga). Propozycja: `app/sitemap.js` generowany z listy stron i wpisów z Contentful (nowe zapytanie – za zgodą).
 - [ ] **Wydajność – GTM**: kontener GTM-M5WPTT5M waży 515 KB i jest głównym źródłem blokowania strony na telefonach (TBT). Do przejrzenia w panelu GTM: nieużywane tagi, zduplikowane piksele, tagi uruchamiane na „All Pages” zamiast na konkretnych zdarzeniach. Po publikacji sprawdzić prawdziwym Lighthouse / PageSpeed Insights na domenie produkcyjnej (localhost nie odzwierciedla CDN i kompresji Vercela).
 - [ ] Mapa Google na `/kontakt` wczytuje się od razu (punkt 68, decyzja) – Google może zapisać cookies przed zgodą. Do sprawdzenia w CookieYes (blokowanie iframe Google Maps do czasu zgody) albo powrót do przycisku „Pokaż mapę” jak na O nas.
+- [ ] Zdjęcie w hero na stronie głównej (`hero-img.webp`) ma tylko 624×636 px (tak samo w makiecie) – na dużych ekranach jest powiększane ok. 1,3× (na ekranach retina więcej) i lekko nieostre. Propozycja: ten sam kadr w 1300 px (`design-ref/assets/baby.jpg`) z kształtem nadanym przez CSS albo nowy eksport wyciętego kształtu w ok. 1600 px.
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
 
 ## Rekomendacje zmian treści (do decyzji – niewprowadzone)
@@ -463,6 +464,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 69. `/o-nas`: intro – _DSC6472; „Jak zmieniło się Dobre Miejsce” – zdjęcie _DSC6557 zamiast filmu z Facebooka (film ma charakter reklamowy); „Opieka od pierwszych dni życia” – _DSC6427 (1/3) i _DSC6453 (3/3); „Rejestracja” – _DSC6577 (poczekalnia)
 - [x] 70. Strona główna: karta „Niemowlę” – _DSC6515 (zamiast powtórzonego zdjęcia z hero), karta „Przedszkolak i uczeń” – _DSC6451
 - [x] 71. `/terapia-si-w-katowicach`: zdjęcie _DSC6451 zamiast zbliżenia dłoni; usunięcie zastąpionych starych plików z `public/`
+- [x] 72. Ostrość zdjęć: atrybut `sizes` uwzględnia przycięcie poziomych zdjęć 3:2 w ramkach kwadratowych/pionowych (wcześniej przeglądarka pobierała za mały plik i powiększała go do 1,9× – „Jak zmieniło się Dobre Miejsce”, „Rejestracja”, „Opieka”, Kontakt, karty grup wiekowych). Sprawdzone: każdy obraz pobierany w rozmiarze ≥ wyświetlanego.
 
 ## Weryfikacja
 

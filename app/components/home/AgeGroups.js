@@ -30,7 +30,8 @@ export default function AgeGroups() {
                 alt={group.alt}
                 width={group.width}
                 height={group.height}
-                sizes="(min-width: 760px) 440px, calc(100vw - 48px)"
+                // zdjęcia 3:2 w ramce 1,3:1 – wyświetlane ok. 1,15× szerzej niż ramka
+                sizes="(min-width: 760px) 510px, calc((100vw - 48px) * 1.15)"
                 className="aspect-[1.3] w-full object-cover"
                 style={{ objectPosition: group.pos, borderRadius: group.radius }}
               />
