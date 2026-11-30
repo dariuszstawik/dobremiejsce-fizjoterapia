@@ -92,12 +92,12 @@ export function AboutRegistration() {
       containerClassName="grid grid-cols-[repeat(auto-fit,minmax(min(100%,400px),1fr))] items-center gap-[clamp(40px,6vw,88px)]"
     >
       <Image
-        src="/about/dobremiejsce001.jpg"
-        alt="Uśmiechnięta dziewczynka bawiąca się w gabinecie"
-        width={1200}
-        height={1797}
+        src="/about/poczekalnia.webp"
+        alt="Poczekalnia gabinetu z kanapą"
+        width={1600}
+        height={1068}
         sizes="(min-width: 900px) 460px, calc(100vw - 48px)"
-        className="aspect-square w-full max-w-[460px] justify-self-center object-cover object-[30%_35%]"
+        className="aspect-square w-full max-w-[460px] justify-self-center object-cover object-[45%_60%]"
         style={{ borderRadius: "52% 48% 62% 38% / 40% 54% 46% 60%" }}
       />
       <div className="flex max-w-[540px] flex-col gap-4">

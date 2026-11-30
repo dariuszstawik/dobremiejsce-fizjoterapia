@@ -13,7 +13,6 @@ import {
   SectionHeading,
   cx,
 } from "@/app/components/ui";
-import FacebookVideo from "./FacebookVideo";
 
 // Strona O nas wg makiety o-nas-v2 – sekcje 1–5.
 
@@ -30,14 +29,14 @@ export function AboutIntro() {
           Umów wizytę
         </ButtonLink>
         <Image
-          src="/about/team-child.jpg"
-          alt="Założycielki Dobrego Miejsca podczas zajęć z małym dzieckiem"
-          width={1200}
-          height={801}
+          src="/about/zajecia-z-dziecmi.webp"
+          alt="Dwie fizjoterapeutki podczas zajęć z niemowlęciem i małymi dziećmi w sali terapii"
+          width={1600}
+          height={1068}
           priority
           fetchPriority="high"
           sizes="(min-width: 1160px) 1112px, calc(100vw - 48px)"
-          className="mt-[clamp(32px,3.5vw,44px)] aspect-[2.3] w-full rounded-card object-cover object-[50%_40%]"
+          className="mt-[clamp(32px,3.5vw,44px)] aspect-[2.3] w-full rounded-card object-cover object-[50%_6%]"
         />
       </Container>
     </section>
@@ -59,7 +58,8 @@ function HistoryTile({ label, value, text, highlighted }) {
   );
 }
 
-// 2. „Jak zmieniło się Dobre Miejsce” – tekst, kafelki „Na początku” / „Dziś”, film (kremowe)
+// 2. „Jak zmieniło się Dobre Miejsce” – tekst, kafelki „Na początku” / „Dziś”, zdjęcie (kremowe)
+//    (wcześniej film z Facebooka – zastąpiony zdjęciem, bo miał charakter reklamowy; punkt 69)
 export function AboutHistory() {
   return (
     <Section
@@ -80,7 +80,15 @@ export function AboutHistory() {
           <HistoryTile {...HISTORY.now} highlighted />
         </div>
       </div>
-      <FacebookVideo src={HISTORY.videoSrc} url={HISTORY.videoUrl} />
+      <Image
+        src="/about/przed-gabinetem.webp"
+        alt="Dwie fizjoterapeutki Dobrego Miejsca przed budynkiem gabinetu"
+        width={1600}
+        height={1068}
+        sizes="(min-width: 900px) 420px, calc(100vw - 48px)"
+        className="aspect-[4/5] w-full max-w-[420px] justify-self-center object-cover object-[43%_50%]"
+        style={{ borderRadius: "46% 54% 42% 58% / 40% 44% 56% 60%" }}
+      />
     </Section>
   );
 }

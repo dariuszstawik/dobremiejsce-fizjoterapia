@@ -17,20 +17,16 @@ export const HISTORY = {
     value: `${TEAM_SIZE} specjalistów`,
     text: "Fizjoterapia, neurologopedia i logopedia, integracja sensoryczna, osteopatia, psycholog i trening. Dla dzieci od pierwszych dni życia po nastolatków, a także dla dorosłych.",
   },
-  // Film z Facebooka – ładowany dopiero po kliknięciu (fasada, bez cookies Facebooka wcześniej)
-  videoSrc:
-    "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1081272764346283%2F&show_text=false&width=267&t=0",
-  videoUrl: "https://www.facebook.com/reel/1081272764346283/",
 };
 
 // „Opieka od pierwszych dni życia” – 3 zdjęcia gabinetu
 export const CARE_PHOTOS = [
   {
-    src: "/about/interior.jpg",
-    width: 958,
-    height: 1300,
-    alt: "Wnętrze gabinetu",
-    pos: "50% 50%",
+    src: "/about/sala-terapii.webp",
+    width: 1600,
+    height: 1068,
+    alt: "Sala terapii z matą, lustrem i zabawkami",
+    pos: "40% 50%",
     radius: "52% 48% 62% 38% / 40% 54% 46% 60%",
   },
   {
@@ -42,11 +38,11 @@ export const CARE_PHOTOS = [
     radius: "40% 60% 46% 54% / 56% 40% 60% 44%",
   },
   {
-    src: "/about/si.jpg",
-    width: 1170,
-    height: 1170,
-    alt: "Dziecko podczas zabawy sensorycznej",
-    pos: "50% 50%",
+    src: "/about/sala-si.webp",
+    width: 1600,
+    height: 1068,
+    alt: "Sala integracji sensorycznej ze ścianką wspinaczkową i trampoliną",
+    pos: "65% 50%",
     radius: "58% 42% 54% 46% / 48% 56% 44% 52%",
   },
 ];
