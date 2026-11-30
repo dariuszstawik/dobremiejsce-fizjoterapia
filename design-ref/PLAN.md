@@ -46,7 +46,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [x] Plik `app/pricelistData.js` – usunięty w punkcie 63.
 - [ ] Pakiety `lucide-react`, `react-awesome-reveal`, `@next/third-parties` i `reactjs-popup` nie są już używane – w punkcie 63 **zostawione** (decyzja: bez odinstalowania na razie). Poprzednia notatka: pakiet `reactjs-popup` nie jest już używany (usunięty `simple-popup`) – do odinstalowania w punkcie 63, za zgodą.
 - [x] Wpis „Kiedy warto zgłosić się z niemowlakiem do osteopaty?” istnieje w Contentful (ze zdjęciem `niemowlak.webp`) – punkt z `ZMIANY-TRESCI.md` załatwiony.
-- [ ] O nas → „Kompleksowe podejście”: oprócz kwestii z `ZMIANY-TRESCI.md` także „prowadzona w przyjaznej, pełnej ciepła atmosferze” (ocena własnej pracy?) – do decyzji klienta. Opis meta O nas zmieniony na faktograficzny (stary: „najlepszą możliwą opiekę”).
+- [x] O nas → „Kompleksowe podejście”: decyzje z 30.11.2026 wprowadzone w punkcie 66; „przyjazna, pełna ciepła atmosfera” i „Wspieramy prawidłowy rozwój postawy ciała” – zostają (decyzja). Opis meta O nas zmieniony na faktograficzny (stary: „najlepszą możliwą opiekę”).
 - [ ] Teksty banerów „Umów wizytę” wpisane w kodzie podstron (np. rehabilitacja wcześniaków: „profesjonalną opiekę”, „wieloletnim doświadczeniu”, „najlepszy możliwy sposób”; HINE: „klucz do skutecznej terapii”) – w punktach 31–33 poprawione w kodzie, od 34 propozycje w sekcji „Rekomendacje zmian treści” i do raportu w punkcie 30 (Contentful: `bannerTitle`, `bannerBody`).
 - [ ] `public/sitemap.xml` jest statyczny i nieaktualny (brak m.in. aktualności, większości wpisów bloga, części profili i usług: neurologopeda, kobiety w ciąży; zawiera tylko 1 wpis bloga). Propozycja: `app/sitemap.js` generowany z listy stron i wpisów z Contentful (nowe zapytanie – za zgodą).
 - [ ] **Wydajność – GTM**: kontener GTM-M5WPTT5M waży 515 KB i jest głównym źródłem blokowania strony na telefonach (TBT). Do przejrzenia w panelu GTM: nieużywane tagi, zduplikowane piksele, tagi uruchamiane na „All Pages” zamiast na konkretnych zdarzeniach. Po publikacji sprawdzić prawdziwym Lighthouse / PageSpeed Insights na domenie produkcyjnej (localhost nie odzwierciedla CDN i kompresji Vercela).
@@ -448,6 +448,10 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 
 - [x] 64. Dostępność (klawiatura, kontrast, aria) i widok mobilny – poprawki
 - [x] 65. Lighthouse (strona główna, O nas, przykładowa usługa, blog) – poprawki
+
+### J. Poprawki treści (po akceptacji)
+
+- [x] 66. O nas – treść wg zasad KIF: nagłówek „Czym się zajmujemy” (zamiast „Kompleksowe podejście”), „prowadzimy terapię” (zamiast „oferujemy kompleksową opiekę terapeutyczną”), „dla starszych dzieci i nastolatków prowadzimy fizjoterapię…”, nowy wstęp „Jak pracujemy” (bez „mały pacjent ma ostatnie zdanie”), wstęp „Nasz zespół” bez „dbają o rozwój Twojego dziecka” (tylko O nas – strona główna do decyzji, `ZMIANY-TRESCI.md`). Bez zmian (decyzja): „Wspieramy prawidłowy rozwój postawy ciała…”, „przyjazna, pełna ciepła atmosfera”.
 
 ## Weryfikacja
 

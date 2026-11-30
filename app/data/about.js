@@ -98,6 +98,9 @@ export const ABOUT_FOUNDER_TEXTS = {
   },
 };
 
+// Wstęp do „Nasz zespół” na O nas (na stronie głównej zostaje domyślny z TeamTeaser)
+export const ABOUT_TEAM_INTRO = `Dobre Miejsce założyły fizjoterapeutki dziecięce Kamila Włodarczyk i Martyna Cesarczyk. Dziś tworzy je ${TEAM_SIZE} specjalistów różnych dziedzin, którzy konsultują ze sobą terapię.`;
+
 export const ABOUT_TEAM_OTHERS =
   "fizjoterapeutki, neurologopedki, logopedka, osteopaci, terapeuta SI, psycholog i trenerka.";
 

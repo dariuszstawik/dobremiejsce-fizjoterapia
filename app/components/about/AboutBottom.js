@@ -11,6 +11,7 @@ import { CONTACT } from "@/app/data/site";
 import { FOUNDERS } from "@/app/data/home";
 import {
   ABOUT_FOUNDER_TEXTS,
+  ABOUT_TEAM_INTRO,
   ABOUT_TEAM_OTHERS,
   CARE_LIST,
   DIRECTIONS_URL,
@@ -77,6 +78,7 @@ export function AboutTeam() {
       title="Nasz zespół"
       founders={founders}
       othersText={ABOUT_TEAM_OTHERS}
+      intro={ABOUT_TEAM_INTRO}
     />
   );
 }

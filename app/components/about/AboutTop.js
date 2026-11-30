@@ -97,7 +97,7 @@ function TextLink({ href, children }) {
   );
 }
 
-// 3. „Kompleksowe podejście” – zdjęcie + 3 akapity z linkami do usług (białe)
+// 3. „Czym się zajmujemy” – zdjęcie + 3 akapity z linkami do usług (białe)
 export function AboutApproach() {
   return (
     <Section
@@ -118,11 +118,11 @@ export function AboutApproach() {
         <SectionHeading
           id="podejscie-tytul"
           eyebrow="Dobre Miejsce"
-          title="Kompleksowe podejście"
+          title="Czym się zajmujemy"
           align="left"
         />
         <p className="text-pretty">
-          W Dobrym Miejscu oferujemy kompleksową opiekę terapeutyczną dla dzieci od pierwszych dni
+          W Dobrym Miejscu prowadzimy terapię dzieci od pierwszych dni
           życia aż po wiek nastoletni. W pracy zajmujemy się głównie{" "}
           <TextLink href="/rehabilitacja-wczesniakow">rehabilitacją wcześniaków</TextLink> i{" "}
           <TextLink href="/rehabilitacja-noworodkow">
@@ -140,8 +140,8 @@ export function AboutApproach() {
           <TextLink href="/terapia-wad-postawy-u-dzieci">terapię wad postawy</TextLink>,{" "}
           <TextLink href="/terapia-wad-postawy-u-dzieci">terapię skolioz FITS</TextLink> i{" "}
           <TextLink href="/wkladki-ortopedyczne-igli-junior">dobór wkładek ortopedycznych</TextLink>
-          , a starszym dzieciom i nastolatkom pomagamy w{" "}
-          <TextLink href="/terapia-ortopedyczna">fizjoterapii ortopedycznej i sportowej</TextLink>.
+          , a dla starszych dzieci i nastolatków prowadzimy{" "}
+          <TextLink href="/terapia-ortopedyczna">fizjoterapię ortopedyczną i sportową</TextLink>.
         </p>
         <p className="text-pretty">
           W zespole są też <TextLink href="/neurologopeda-katowice">neurologopedki</TextLink> i{" "}
@@ -201,7 +201,7 @@ export function AboutValues() {
         id="wartosci-tytul"
         eyebrow="Dobre Miejsce w Katowicach"
         title="Jak pracujemy"
-        intro="Terapia prowadzona w formie zabawy, w tempie dostosowanym do dziecka. Diagnozujemy i ustalamy plan terapii, ale to mały pacjent ma ostatnie zdanie."
+        intro="Diagnozujemy i ustalamy plan terapii tak, by była dostosowana do konkretnego dziecka. Tam, gdzie to możliwe, dołączamy elementy zabawy."
         introClassName="max-w-[600px]"
         className="mb-12"
       />
