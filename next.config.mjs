@@ -6,6 +6,12 @@ const nextConfig = {
   // Stałe przekierowania 301 (zmiany adresów w ramach redesignu – CLAUDE.md, zasada 3)
   async redirects() {
     return [
+      // profil usunięty w punkcie 67 planu (osoba nie pracuje już w zespole)
+      {
+        source: "/aleksandra-deninger",
+        destination: "/zespol",
+        statusCode: 301,
+      },
       // statyczne kopie wpisów z Contentful usunięte w punkcie 39 planu
       {
         source: "/blog/witamy-na-blogu2",

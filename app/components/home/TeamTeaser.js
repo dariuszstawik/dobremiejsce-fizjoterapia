@@ -8,7 +8,7 @@ const OTHERS = TEAM_SIZE - FOUNDERS.length;
 const DEFAULT_OTHERS_TEXT =
   "fizjoterapeutki, neurologopedki, logopedka, osteopaci, terapeuta SI i trenerka.";
 
-// „Poznaj nasz zespół” – karty założycielek i pasek „+14 kolejnych specjalistów”.
+// „Poznaj nasz zespół” – karty założycielek i pasek „+13 kolejnych specjalistów”.
 // Używana na stronie głównej i na O nas (inne nagłówki, notki założycielek i lista specjalistów).
 export default function TeamTeaser({
   eyebrow = "Zespół",

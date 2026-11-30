@@ -33,7 +33,7 @@ Teksty w makietach są już po korekcie (zgodność z zasadami reklamy w zawodzi
 - Strona główna, Oferta → „Diagnostyka rozwoju”: „Wcześnie wykrywamy trudności rozwojowe…” (sugeruje efekt; propozycja: „Ocena rozwoju niemowląt metodami HINE i Prechtla.”).
 - Strona główna, wstęp do Zespołu: „…którzy wspólnie dbają o rozwój Twojego dziecka”.
 - O nas: kafelki „Indywidualne podejście” i „Rodzina jest dla nas ważna”. (Nagłówek „Kompleksowe podejście”, „kompleksowa opieka”, „mały pacjent ma ostatnie zdanie” i wstęp do zespołu – poprawione w punkcie 66 PLAN.md; „Wspieramy prawidłowy rozwój postawy ciała” – zostaje, decyzja.)
-- O nas nadal wspomina psychologa (kafelek „Dziś – 16 specjalistów”, lista zespołu) – usunięcie dotyczyło tylko strony głównej.
+- O nas nadal wspomina psychologa (kafelek „Dziś – 15 specjalistów”, lista zespołu) – usunięcie dotyczyło tylko strony głównej.
 
 ## Do sprawdzenia w Contentful (tego nie zmienisz w kodzie)
 

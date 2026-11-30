@@ -32,12 +32,6 @@ export const TEAM = [
     href: "/anna-plaszczyk",
   },
   {
-    name: "Aleksandra Deninger",
-    role: "Fizjoterapeuta dziecięcy",
-    photo: "/aleksandra-deninger.webp",
-    href: "/aleksandra-deninger",
-  },
-  {
     name: "Julianna Gwóźdź",
     role: "Fizjoterapeuta dziecięcy",
     photo: "/julianna-gwozdz.webp",

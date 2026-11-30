@@ -17,7 +17,7 @@ export default function Hero() {
         <HeroTitle>Dobre Miejsce dla rozwoju Twojego dziecka</HeroTitle>
 
         <p className="mt-[22px] max-w-[60ch] text-[clamp(17px,1.1vw,20px)] leading-[1.6] text-ink-lead text-pretty">
-          Fizjoterapia, neurologopedia, integracja sensoryczna i osteopatia – 16 specjalistów pod
+          Fizjoterapia, neurologopedia, integracja sensoryczna i osteopatia – 15 specjalistów pod
           jednym dachem. Pomagamy od pierwszych dni życia aż po wiek nastoletni.
         </p>
 

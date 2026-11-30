@@ -165,7 +165,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Nazwa placówki | „Centrum Intensywnej Terapii Olinek w Warszawie” | sprawdzić nazwę (jak w punkcie 35) |
 | Literówki | „słabo wzroczności”, „Guzetta”, „HINE (HAMMERSMITH INFANT NEUROLOGICAL EXAMINATION)”, „GTS - Stopa” | „słabowzroczności”, „Guzzetta”, „HINE (Hammersmith Infant Neurological Examination)”, półpauza |
 
-### `/aleksandra-deninger` (punkt 43)
+### `/aleksandra-deninger` (punkt 43) – nieaktualne, profil usunięty w punkcie 67
 
 | Gdzie | Jest | Propozycja |
 |---|---|---|
@@ -452,6 +452,7 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 ### J. Poprawki treści (po akceptacji)
 
 - [x] 66. O nas – treść wg zasad KIF: nagłówek „Czym się zajmujemy” (zamiast „Kompleksowe podejście”), „prowadzimy terapię” (zamiast „oferujemy kompleksową opiekę terapeutyczną”), „dla starszych dzieci i nastolatków prowadzimy fizjoterapię…”, nowy wstęp „Jak pracujemy” (bez „mały pacjent ma ostatnie zdanie”), wstęp „Nasz zespół” bez „dbają o rozwój Twojego dziecka” (tylko O nas – strona główna do decyzji, `ZMIANY-TRESCI.md`). Bez zmian (decyzja): „Wspieramy prawidłowy rozwój postawy ciała…”, „przyjazna, pełna ciepła atmosfera”.
+- [x] 67. Zespół: usunięta Aleksandra Deninger (lista w `app/data/team.js`, podstrona `/aleksandra-deninger`, zdjęcie) – przekierowanie 301 na `/zespol` w `next.config.mjs`. Liczba specjalistów 16 → 15 (`TEAM_SIZE`, tekst w `Hero.js`; „+13 kolejnych” liczy się samo).
 
 ## Weryfikacja
 

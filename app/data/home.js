@@ -123,7 +123,7 @@ export const FOUNDERS = [
 ];
 
 // Liczba specjalistów – do potwierdzenia (ZMIANY-TRESCI.md)
-export const TEAM_SIZE = 16;
+export const TEAM_SIZE = 15;
 
 // „Jak umówić pierwszą wizytę?” – kroki.
 export const FIRST_VISIT_STEPS = [
