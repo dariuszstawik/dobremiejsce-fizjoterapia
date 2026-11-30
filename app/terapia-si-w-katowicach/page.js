@@ -20,9 +20,9 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://dobremiejsce-fizjoterapia.pl/dm2.webp",
-        width: 2000,
-        height: 2667,
+        url: "https://dobremiejsce-fizjoterapia.pl/home/sala-ruchowa.webp",
+        width: 1600,
+        height: 1068,
         alt: "Fizjoterapia dzieci",
       },
     ],
@@ -39,8 +39,8 @@ export default function TerapiaSIWKatowicach() {
         </>
       }
       lead="Czy Twoje dziecko wydaje się nadmiernie wrażliwe na dźwięki, nie lubi określonych faktur ubrań lub ma trudności z utrzymaniem równowagi? Może to być związane z zaburzeniami integracji sensorycznej. W Dobrym Miejscu w Katowicach pomagamy dzieciom lepiej rozumieć i przetwarzać bodźce z otaczającego świata."
-      img="/dm2.webp"
-      alt="Terapia SI w Katowicach"
+      img="/home/sala-ruchowa.webp"
+      alt="Fizjoterapeuta z dzieckiem podczas ćwiczeń na równoważni w sali ruchowej"
       bannerTitle="Integracja sensoryczna Katowice"
       bannerBody="Zapraszamy do kontaktu i umówienia diagnozy SI w naszym gabinecie w Katowicach. Wspólnie zadbamy o harmonijny rozwój Twojego dziecka."
     >
