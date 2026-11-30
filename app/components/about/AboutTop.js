@@ -29,14 +29,14 @@ export function AboutIntro() {
           Umów wizytę
         </ButtonLink>
         <Image
-          src="/about/zajecia-z-dziecmi.webp"
-          alt="Dwie fizjoterapeutki podczas zajęć z niemowlęciem i małymi dziećmi w sali terapii"
-          width={1600}
-          height={1068}
+          src="/about/team-child.jpg"
+          alt="Założycielki Dobrego Miejsca podczas zajęć z małym dzieckiem"
+          width={1200}
+          height={801}
           priority
           fetchPriority="high"
           sizes="(min-width: 1160px) 1112px, calc(100vw - 48px)"
-          className="mt-[clamp(32px,3.5vw,44px)] aspect-[2.3] w-full rounded-card object-cover object-[50%_6%]"
+          className="mt-[clamp(32px,3.5vw,44px)] aspect-[2.3] w-full rounded-card object-cover object-[50%_40%]"
         />
       </Container>
     </section>

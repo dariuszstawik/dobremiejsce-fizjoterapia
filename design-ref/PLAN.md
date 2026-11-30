@@ -465,6 +465,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 70. Strona główna: karta „Niemowlę” – _DSC6515 (zamiast powtórzonego zdjęcia z hero), karta „Przedszkolak i uczeń” – _DSC6451
 - [x] 71. `/terapia-si-w-katowicach`: zdjęcie _DSC6451 zamiast zbliżenia dłoni; usunięcie zastąpionych starych plików z `public/`
 - [x] 72. Ostrość zdjęć: atrybut `sizes` uwzględnia przycięcie poziomych zdjęć 3:2 w ramkach kwadratowych/pionowych (wcześniej przeglądarka pobierała za mały plik i powiększała go do 1,9× – „Jak zmieniło się Dobre Miejsce”, „Rejestracja”, „Opieka”, Kontakt, karty grup wiekowych). Sprawdzone: każdy obraz pobierany w rozmiarze ≥ wyświetlanego.
+- [x] 73. O nas – intro: przywrócone poprzednie zdjęcie (`team-child.jpg`, założycielki z dzieckiem) zamiast _DSC6472 – decyzja: robiło lepsze wrażenie. Usunięty nieużywany `zajecia-z-dziecmi.webp`.
 
 ## Weryfikacja
 
