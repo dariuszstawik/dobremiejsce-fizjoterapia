@@ -6,7 +6,6 @@ import {
   IconMapPin,
   IconPhone,
 } from "@tabler/icons-react";
-import MapFacade from "../components/about/MapFacade";
 import { ButtonLink, Container, Eyebrow, Section } from "../components/ui";
 import { CONTACT } from "../data/site";
 
@@ -39,7 +38,7 @@ export const metadata = {
   },
 };
 
-// mapa Google jak na starej stronie – ładowana dopiero po kliknięciu (MapFacade)
+// mapa Google jak na starej stronie – wyświetlana od razu (decyzja: punkt 68)
 const MAP_SRC =
   "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2553.0315665212015!2d18.98675797657391!3d50.21663057154844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4716cec345b1ab97%3A0xb705708247ff707!2sGenera%C5%82a%20Zygmunta%20Waltera-Jankego%2048%2C%2040-612%20Katowice!5e0!3m2!1spl!2spl!4v1771076227782!5m2!1spl!2spl";
 
@@ -122,14 +121,15 @@ export default function Kontakt() {
           </div>
 
           <Image
-            src="/kontakt-new.png"
-            alt="Dobre Miejsce"
-            width={640}
-            height={820}
+            src="/kontakt-wejscie.webp"
+            alt="Wejście do budynku przy ul. Waltera-Jankego 48 z tablicą Dobrego Miejsca"
+            width={1600}
+            height={1068}
             priority
             sizes="(min-width: 760px) 420px, calc(100vw - 48px)"
-            // obraz to gotowy kolaż zdjęć w kształtach na przezroczystym tle
-            className="mx-auto h-auto w-full max-w-[380px]"
+            // kadr kwadratowy: drzwi wejściowe i tablica z nazwami firm
+            className="mx-auto aspect-square w-full max-w-[420px] object-cover object-[45%_50%]"
+            style={{ borderRadius: "48% 52% 44% 56% / 38% 42% 58% 62%" }}
           />
         </Container>
       </section>
@@ -138,7 +138,14 @@ export default function Kontakt() {
         <h2 id="dojazd-tytul" className="mb-8 text-h2-sm text-ink">
           Jak nas znaleźć
         </h2>
-        <MapFacade src={MAP_SRC} address={CONTACT.address} />
+        <iframe
+          title="Mapa dojazdu do Dobrego Miejsca – ul. Waltera-Jankego 48/1, Katowice"
+          src={MAP_SRC}
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
+          className="block h-[clamp(320px,45vw,450px)] w-full rounded-[24px] border-0 bg-[#FFE0C2]"
+        />
       </Section>
     </>
   );

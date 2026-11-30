@@ -50,6 +50,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Teksty banerów „Umów wizytę” wpisane w kodzie podstron (np. rehabilitacja wcześniaków: „profesjonalną opiekę”, „wieloletnim doświadczeniu”, „najlepszy możliwy sposób”; HINE: „klucz do skutecznej terapii”) – w punktach 31–33 poprawione w kodzie, od 34 propozycje w sekcji „Rekomendacje zmian treści” i do raportu w punkcie 30 (Contentful: `bannerTitle`, `bannerBody`).
 - [ ] `public/sitemap.xml` jest statyczny i nieaktualny (brak m.in. aktualności, większości wpisów bloga, części profili i usług: neurologopeda, kobiety w ciąży; zawiera tylko 1 wpis bloga). Propozycja: `app/sitemap.js` generowany z listy stron i wpisów z Contentful (nowe zapytanie – za zgodą).
 - [ ] **Wydajność – GTM**: kontener GTM-M5WPTT5M waży 515 KB i jest głównym źródłem blokowania strony na telefonach (TBT). Do przejrzenia w panelu GTM: nieużywane tagi, zduplikowane piksele, tagi uruchamiane na „All Pages” zamiast na konkretnych zdarzeniach. Po publikacji sprawdzić prawdziwym Lighthouse / PageSpeed Insights na domenie produkcyjnej (localhost nie odzwierciedla CDN i kompresji Vercela).
+- [ ] Mapa Google na `/kontakt` wczytuje się od razu (punkt 68, decyzja) – Google może zapisać cookies przed zgodą. Do sprawdzenia w CookieYes (blokowanie iframe Google Maps do czasu zgody) albo powrót do przycisku „Pokaż mapę” jak na O nas.
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
 
 ## Rekomendacje zmian treści (do decyzji – niewprowadzone)
@@ -453,6 +454,15 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 
 - [x] 66. O nas – treść wg zasad KIF: nagłówek „Czym się zajmujemy” (zamiast „Kompleksowe podejście”), „prowadzimy terapię” (zamiast „oferujemy kompleksową opiekę terapeutyczną”), „dla starszych dzieci i nastolatków prowadzimy fizjoterapię…”, nowy wstęp „Jak pracujemy” (bez „mały pacjent ma ostatnie zdanie”), wstęp „Nasz zespół” bez „dbają o rozwój Twojego dziecka” (tylko O nas – strona główna do decyzji, `ZMIANY-TRESCI.md`). Bez zmian (decyzja): „Wspieramy prawidłowy rozwój postawy ciała…”, „przyjazna, pełna ciepła atmosfera”.
 - [x] 67. Zespół: usunięta Aleksandra Deninger (lista w `app/data/team.js`, podstrona `/aleksandra-deninger`, zdjęcie) – przekierowanie 301 na `/zespol` w `next.config.mjs`. Liczba specjalistów 16 → 15 (`TEAM_SIZE`, tekst w `Hero.js`; „+13 kolejnych” liczy się samo).
+
+### K. Nowe zdjęcia gabinetu (`design-ref/assets/nowe-foto/`, decyzja 01.12.2026)
+
+Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane do WebP 1600 px (`public/`). Do potwierdzenia przez gabinet: pisemne zgody rodziców na publikację wizerunku dzieci (_DSC6472, _DSC6515, _DSC6451) i imiona osób na zdjęciach (do opisów alt).
+
+- [x] 68. `/kontakt`: zdjęcie wejścia do budynku (_DSC6543) zamiast kolażu ze starego gabinetu; „Jak nas znaleźć” – mapa Google wyświetlana od razu (iframe) zamiast przycisku „Pokaż mapę”
+- [ ] 69. `/o-nas`: intro – _DSC6472; „Jak zmieniło się Dobre Miejsce” – zdjęcie _DSC6557 zamiast filmu z Facebooka (film ma charakter reklamowy); „Opieka od pierwszych dni życia” – _DSC6427 (1/3) i _DSC6453 (3/3); „Rejestracja” – _DSC6577 (poczekalnia)
+- [ ] 70. Strona główna: karta „Niemowlę” – _DSC6515 (zamiast powtórzonego zdjęcia z hero), karta „Przedszkolak i uczeń” – _DSC6451
+- [ ] 71. `/terapia-si-w-katowicach`: zdjęcie _DSC6451 zamiast zbliżenia dłoni; usunięcie zastąpionych starych plików z `public/`
 
 ## Weryfikacja
 
