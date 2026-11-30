@@ -461,7 +461,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 
 - [x] 68. `/kontakt`: zdjęcie wejścia do budynku (_DSC6543) zamiast kolażu ze starego gabinetu; „Jak nas znaleźć” – mapa Google wyświetlana od razu (iframe) zamiast przycisku „Pokaż mapę”
 - [x] 69. `/o-nas`: intro – _DSC6472; „Jak zmieniło się Dobre Miejsce” – zdjęcie _DSC6557 zamiast filmu z Facebooka (film ma charakter reklamowy); „Opieka od pierwszych dni życia” – _DSC6427 (1/3) i _DSC6453 (3/3); „Rejestracja” – _DSC6577 (poczekalnia)
-- [ ] 70. Strona główna: karta „Niemowlę” – _DSC6515 (zamiast powtórzonego zdjęcia z hero), karta „Przedszkolak i uczeń” – _DSC6451
+- [x] 70. Strona główna: karta „Niemowlę” – _DSC6515 (zamiast powtórzonego zdjęcia z hero), karta „Przedszkolak i uczeń” – _DSC6451
 - [ ] 71. `/terapia-si-w-katowicach`: zdjęcie _DSC6451 zamiast zbliżenia dłoni; usunięcie zastąpionych starych plików z `public/`
 
 ## Weryfikacja
