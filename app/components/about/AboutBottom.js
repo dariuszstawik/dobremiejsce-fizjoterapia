@@ -1,7 +1,6 @@
 import Image from "next/image";
 import {
   IconCheck,
-  IconClock,
   IconInfoCircle,
   IconMapPin,
   IconPhone,
@@ -16,7 +15,6 @@ import {
   CARE_LIST,
   DIRECTIONS_URL,
   MAP_EMBED_SRC,
-  OPENING_HOURS,
 } from "@/app/data/about";
 import { ButtonLink, Container, Section, SectionHeading } from "@/app/components/ui";
 import TeamTeaser from "@/app/components/home/TeamTeaser";
@@ -219,9 +217,6 @@ export function AboutContact() {
               <a href={CONTACT.phoneHref} className="text-ink hover:text-accent hover:underline">
                 {CONTACT.phone}
               </a>
-            </ContactItem>
-            <ContactItem icon={IconClock} label="Godziny otwarcia">
-              {OPENING_HOURS}
             </ContactItem>
           </dl>
           <div className="mt-1 flex flex-wrap gap-x-4 gap-y-3">

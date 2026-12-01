@@ -319,7 +319,7 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | **Opis meta – błędny adres** | „…Umów wizytę - **ul. Ceglana 66**, tel. 577 611 464.” (og: „tel. **lub** 577 611 464”) | ✅ **wprowadzone (zgoda 25.11.2026)** – stary adres był w wynikach Google: „Kontakt z gabinetem fizjoterapii dziecięcej Dobre Miejsce w Katowicach: ul. Waltera-Jankego 48/1, tel. 577 611 464, rezerwacja online w Booksy.” |
 | Adres | „40-612 Katowice ul. Gen. Zygmunta Waltera Jankego 48/1” | „ul. Gen. Zygmunta Waltera-Jankego 48/1, 40-612 Katowice” (kolejność i łącznik w nazwisku jak w stopce i na O nas) |
 | Zmiana adresu | brak informacji | jak na O nas: „Zmieniliśmy adres. Gabinet działa teraz pod nowym adresem w Katowicach.” |
-| Godziny otwarcia | brak | dodać (ten sam placeholder co na O nas, `ZMIANY-TRESCI.md`) |
+| Godziny otwarcia | brak | nie dodajemy – godziny usunięte też z O nas (punkt 81) |
 | Etykieta nad H1 | „Dobre Miejsce fizjoterapia dzieci” | „Dobre Miejsce – fizjoterapia dzieci” (jak na innych stronach) |
 | Alt zdjęcia | „Dobre Miejsce” | „Gabinet Dobre Miejsce: fotel w poczekalni i fizjoterapeutka z niemowlęciem” |
 | E-maile | prywatne adresy Gmail założycielek | do decyzji – ewentualnie jeden adres gabinetu |
@@ -345,7 +345,7 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 |---|---|---|
 | **Kompletność** | „§8–§15. Zasady, odwołania, jakość, dokumentacja, monitoring – Kolejne paragrafy regulują m.in. …” (streszczenie zamiast treści paragrafów) | wkleić pełną treść §8–§15 z obowiązującego regulaminu (regulamin organizacyjny musi być udostępniony w całości) |
 | **Załącznik nr 1 – cennik** | dwie pozycje z ceną „—” | wpisać aktualne ceny albo odesłać do `/cennik` („Aktualny cennik: dobremiejsce-fizjoterapia.pl/cennik”) |
-| Godziny | §7: „poniedziałek–sobota, 8:00–20:00” | jeśli aktualne – użyć tych godzin w placeholderze `[Godziny otwarcia]` na O nas i na stronie Kontakt |
+| Godziny | §7: „poniedziałek–sobota, 8:00–20:00” | godziny nie są pokazywane na O nas ani na Kontakcie (punkt 81) – w regulaminie do aktualizacji, jeśli się zmieniły |
 | Dostępność strony | brak linku do regulaminu na stronie | link w stopce lub na `/informacje-dla-pacjenta` (otwarte kwestie) |
 | Opis meta | brak (dodany tylko tytuł „Regulamin organizacyjny | Dobre Miejsce”) | „Regulamin organizacyjny podmiotu leczniczego Dobre Miejsce Fizjoterapia Dzieci sp. z o.o. w Katowicach.” |
 
@@ -470,6 +470,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 75. Strony usług (Oferta, `page-template`): szerszy tytuł (do 1000 px zamiast 24 znaków) i wstęp (do 960 px, czcionka do 21 px) – jak na starej stronie. Wpisy bloga i aktualności bez zmian.
 - [x] 76. `/kontakt`: dane kontaktowe w jednej kolumnie (adres e-mail nie łamie się w środku słowa), etykiety jak na O nas (małe, szare), wartości i linki bez pogrubienia (linki z delikatnym podkreśleniem). Długi e-mail łamie się tylko, gdy nie mieści się w ekranie.
 - [x] 80. Wpisy bloga i aktualności: szeroki tytuł i wstęp jak w usługach (punkt 75) – w `page-template` wąska kolumna już tylko dla `/zespol`. Szeroki tytuł z `text-pretty` zamiast `text-balance` (pełna pierwsza linia jak na starej stronie, bez sieroty) – dotyczy też usług.
+- [x] 81. O nas – „Jak do nas trafić”: usunięta pozycja „Godziny otwarcia” (placeholder) wraz ze stałą `OPENING_HOURS` – decyzja.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

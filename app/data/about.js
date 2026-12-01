@@ -101,7 +101,6 @@ export const ABOUT_TEAM_OTHERS =
   "fizjoterapeutki, neurologopedki, logopedka, osteopaci, terapeuta SI, psycholog i trenerka.";
 
 // „Jak do nas trafić”
-export const OPENING_HOURS = "[Godziny otwarcia]"; // placeholder – do uzupełnienia (ZMIANY-TRESCI.md)
 export const MAP_EMBED_SRC =
   "https://maps.google.com/maps?q=Waltera-Jankego%2048%2C%2040-612%20Katowice&z=16&output=embed";
 export const DIRECTIONS_URL =
