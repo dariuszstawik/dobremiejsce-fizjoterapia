@@ -51,18 +51,19 @@ export default function PageTemplate({
 
         <header className="flex flex-col items-start">
           <Eyebrow>{eyebrow}</Eyebrow>
-          {/* Usługi (Oferta): szeroki tytuł i wstęp jak na starej stronie; wpisy – węższa kolumna */}
+          {/* Usługi, blog i aktualności: szeroki tytuł i wstęp jak na starej stronie; /zespol – węższa kolumna */}
           <h1
-            className={`mt-2 text-h1-sub text-ink-heading text-balance ${isService ? "max-w-[1000px]" : "max-w-[24ch]"}`}
+            // szeroki tytuł: text-pretty (pełne linie jak na starej stronie, bez sieroty); text-balance dzieliłby go na dwie równe połowy
+            className={`mt-2 text-h1-sub text-ink-heading ${isTeamPage ? "max-w-[24ch] text-balance" : "max-w-[1000px] text-pretty"}`}
           >
             {title}
           </h1>
           {lead && (
             <p
               className={`mt-[18px] leading-[1.6] text-ink-lead text-pretty ${
-                isService
-                  ? "max-w-[960px] text-[clamp(18px,1.3vw,21px)]"
-                  : "max-w-[68ch] text-[clamp(17px,1.1vw,19px)]"
+                isTeamPage
+                  ? "max-w-[68ch] text-[clamp(17px,1.1vw,19px)]"
+                  : "max-w-[960px] text-[clamp(18px,1.3vw,21px)]"
               }`}
             >
               {lead}
