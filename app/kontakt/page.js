@@ -42,22 +42,25 @@ export const metadata = {
 const MAP_SRC =
   "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2553.0315665212015!2d18.98675797657391!3d50.21663057154844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4716cec345b1ab97%3A0xb705708247ff707!2sGenera%C5%82a%20Zygmunta%20Waltera-Jankego%2048%2C%2040-612%20Katowice!5e0!3m2!1spl!2spl!4v1771076227782!5m2!1spl!2spl";
 
-// Blok kontaktowy: nagłówek, ikona i treść (link)
-function ContactBlock({ title, icon: Icon, children }) {
+// Pozycja danych kontaktowych: ikona, etykieta (mała, szara) i wartość – jak w „Jak do nas trafić” na O nas
+function ContactItem({ label, icon: Icon, children }) {
   return (
-    <div>
-      <h2 className="text-lg font-bold text-ink">{title}</h2>
-      <div className="mt-2 flex items-start gap-2.5 text-ink-body">
-        <Icon size={20} stroke={1.75} aria-hidden="true" className="mt-0.5 flex-none text-brand" />
-        <div className="min-w-0 break-words">{children}</div>
+    <div className="flex items-start gap-3.5">
+      {Icon && (
+        <Icon size={22} stroke={1.75} aria-hidden="true" className="mt-0.5 flex-none text-brand" />
+      )}
+      <div className="min-w-0">
+        <dt className="text-sm text-ink-muted">{label}</dt>
+        <dd className="mt-0.5 text-[17px] leading-[1.45] text-ink">{children}</dd>
       </div>
     </div>
   );
 }
 
-// -my-2.5 py-2.5: większy obszar dotyku (min. 44px) bez zmiany układu
-const LINK = "font-semibold text-ink hover:text-accent hover:underline";
-const LINK_TAP = `${LINK} -my-2.5 inline-block max-w-full break-all py-2.5`;
+// Link bez pogrubienia, z podkreśleniem; -my-2.5 py-2.5 – większy obszar dotyku (min. 44px).
+// [overflow-wrap:anywhere] – długi e-mail łamie się tylko, gdy naprawdę się nie mieści (ekran 320px).
+const LINK =
+  "-my-2.5 inline-block max-w-full py-2.5 text-ink underline decoration-underline decoration-2 underline-offset-[3px] [overflow-wrap:anywhere] hover:text-link-hover";
 
 export default function Kontakt() {
   return (
@@ -68,35 +71,35 @@ export default function Kontakt() {
             <Eyebrow>Dobre Miejsce fizjoterapia dzieci</Eyebrow>
             <h1 className="mt-2 text-h1-sub text-ink-heading">Kontakt</h1>
 
-            <div className="mt-8 grid w-full gap-x-10 gap-y-7 sm:grid-cols-2">
-              <ContactBlock title="Adres" icon={IconMapPin}>
+            <dl className="mt-8 flex w-full flex-col gap-5">
+              <ContactItem label="Adres" icon={IconMapPin}>
                 40-612 Katowice ul. Gen. Zygmunta Waltera Jankego 48/1
-              </ContactBlock>
-              <ContactBlock title="Telefon" icon={IconPhone}>
-                <a href={CONTACT.phoneHref} className={LINK_TAP}>
+              </ContactItem>
+              <ContactItem label="Telefon" icon={IconPhone}>
+                <a href={CONTACT.phoneHref} className={LINK}>
                   {CONTACT.phone}
                 </a>
-              </ContactBlock>
-              <ContactBlock title="Kamila Włodarczyk" icon={IconMail}>
-                <a href="mailto:kamilawlodarczyk.med@gmail.com" className={LINK_TAP}>
+              </ContactItem>
+              <ContactItem label="Kamila Włodarczyk" icon={IconMail}>
+                <a href="mailto:kamilawlodarczyk.med@gmail.com" className={LINK}>
                   kamilawlodarczyk.med@gmail.com
                 </a>
-              </ContactBlock>
-              <ContactBlock title="Martyna Cesarczyk" icon={IconMail}>
-                <a href="mailto:cesarczykmartyna@gmail.com" className={LINK_TAP}>
+              </ContactItem>
+              <ContactItem label="Martyna Cesarczyk" icon={IconMail}>
+                <a href="mailto:cesarczykmartyna@gmail.com" className={LINK}>
                   cesarczykmartyna@gmail.com
                 </a>
-              </ContactBlock>
-            </div>
+              </ContactItem>
+            </dl>
 
-            <h2 className="mt-8 text-lg font-bold text-ink">Media społecznościowe</h2>
-            <ul className="mt-2 flex flex-col gap-1">
+            <h2 className="mt-7 text-sm font-normal text-ink-muted">Media społecznościowe</h2>
+            <ul className="mt-1 flex flex-col">
               <li>
                 <a
                   href="https://www.facebook.com/fizjoterapiadzieci.dobremiejsce/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`flex min-h-11 items-center gap-2.5 ${LINK}`}
+                  className="flex min-h-11 items-center gap-3.5 text-[17px] text-ink hover:text-link-hover hover:underline"
                 >
                   <IconBrandFacebook size={22} stroke={1.75} aria-hidden="true" className="text-brand" />
                   Znajdź nas na Facebooku
@@ -107,7 +110,7 @@ export default function Kontakt() {
                   href="https://www.instagram.com/dobre_miejsce_fizjoterapia/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`flex min-h-11 items-center gap-2.5 ${LINK}`}
+                  className="flex min-h-11 items-center gap-3.5 text-[17px] text-ink hover:text-link-hover hover:underline"
                 >
                   <IconBrandInstagram size={22} stroke={1.75} aria-hidden="true" className="text-brand" />
                   Obserwuj nas na Instagramie

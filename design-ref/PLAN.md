@@ -468,6 +468,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 73. O nas – intro: przywrócone poprzednie zdjęcie (`team-child.jpg`, założycielki z dzieckiem) zamiast _DSC6472 – decyzja: robiło lepsze wrażenie. Usunięty nieużywany `zajecia-z-dziecmi.webp`.
 - [x] 74. O nas: „Obejmujemy opieką dzieci” – wycinek z _DSC6451 (810×900, terapeuta z dzieckiem na równoważni) zamiast `therapy-older.jpg`; „Jak do nas trafić” – mapa Google wyświetlana od razu (iframe) zamiast przycisku „Pokaż mapę”. Usunięte nieużywane `MapFacade.js` i `therapy-older.jpg`.
 - [x] 75. Strony usług (Oferta, `page-template`): szerszy tytuł (do 1000 px zamiast 24 znaków) i wstęp (do 960 px, czcionka do 21 px) – jak na starej stronie. Wpisy bloga i aktualności bez zmian.
+- [x] 76. `/kontakt`: dane kontaktowe w jednej kolumnie (adres e-mail nie łamie się w środku słowa), etykiety jak na O nas (małe, szare), wartości i linki bez pogrubienia (linki z delikatnym podkreśleniem). Długi e-mail łamie się tylko, gdy nie mieści się w ekranie.
 
 ## Weryfikacja
 
