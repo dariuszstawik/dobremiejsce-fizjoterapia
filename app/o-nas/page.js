@@ -8,6 +8,7 @@ import {
 import {
   AboutCareList,
   AboutContact,
+  AboutGalleryTeaser,
   AboutRegistration,
   AboutTeam,
 } from "../components/about/AboutBottom";
@@ -49,7 +50,7 @@ export default function ONas() {
       <AboutApproach />
       <AboutCare />
       <AboutValues />
-
+      <AboutGalleryTeaser />
       <AboutCareList />
       <AboutTeam />
       <AboutRegistration />

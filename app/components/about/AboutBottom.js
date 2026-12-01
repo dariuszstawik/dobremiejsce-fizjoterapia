@@ -21,13 +21,58 @@ import {
 import { ButtonLink, Container, Section, SectionHeading } from "@/app/components/ui";
 import TeamTeaser from "@/app/components/home/TeamTeaser";
 
-// Strona O nas wg makiety o-nas-v2 – sekcje 6–9.
+// Strona O nas wg makiety o-nas-v2 – sekcje 6–9 (+ „Zobacz nasz gabinet” – zapowiedź galerii).
+
+// Zdjęcia w zapowiedzi galerii – inne niż już pokazane na O nas
+const GALLERY_TEASER = [
+  { src: "/galeria/wejscie-do-gabinetu.webp", alt: "Wejście do gabinetu z podświetlanym napisem Dobre Miejsce" },
+  { src: "/galeria/sala-terapii-2.webp", alt: "Sala terapii z regałem, piłką i fotelem przy oknie" },
+  { src: "/galeria/sala-terapii-3.webp", alt: "Sala terapii z fotelami, piłkami i pufą" },
+  { src: "/galeria/gabinet-z-lezanka-1.webp", alt: "Gabinet z leżanką terapeutyczną i stolikiem" },
+];
+
+// 5a. „Zobacz nasz gabinet” – 4 zdjęcia z nowego gabinetu + „Zobacz galerię” (kremowe; rozdziela
+//     dwie białe sekcje „Jak pracujemy” i „Obejmujemy opieką dzieci”)
+export function AboutGalleryTeaser() {
+  return (
+    <Section tone="cream" aria-labelledby="galeria-tytul">
+      <SectionHeading
+        id="galeria-tytul"
+        eyebrow="Galeria"
+        title="Zobacz nasz gabinet"
+        // łącznik niełamliwy (U+2011) – nazwa ulicy nie rozdziela się na telefonie
+        intro="Zdjęcia nowego gabinetu przy ul. Waltera‑Jankego 48/1."
+        className="mb-[clamp(32px,4vw,48px)]"
+      />
+      <ul className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+        {GALLERY_TEASER.map((p) => (
+          <li key={p.src}>
+            <Image
+              src={p.src}
+              alt={p.alt}
+              width={1600}
+              height={1068}
+              sizes="(min-width: 1160px) 270px, (min-width: 1024px) 25vw, calc(50vw - 30px)"
+              className="aspect-[4/3] w-full rounded-card object-cover"
+            />
+          </li>
+        ))}
+      </ul>
+      <div className="mt-[clamp(28px,4vw,40px)] flex justify-center">
+        <ButtonLink href="/galeria" size="lg">
+          Zobacz galerię&nbsp;<span aria-hidden="true">→</span>
+        </ButtonLink>
+      </div>
+    </Section>
+  );
+}
+
 
 // 6. „Obejmujemy opieką dzieci:” – lista z ptaszkami, notka o dorosłych, zdjęcie (białe)
 export function AboutCareList() {
   return (
     <section aria-labelledby="opieka-lista-tytul" className="bg-white">
-      <Container className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,400px),1fr))] items-center gap-[clamp(40px,6vw,88px)] pb-section pt-[clamp(24px,4vw,48px)]">
+      <Container className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,400px),1fr))] items-center gap-[clamp(40px,6vw,88px)] py-section">
         <div className="flex flex-col gap-6">
           <SectionHeading
             id="opieka-lista-tytul"
