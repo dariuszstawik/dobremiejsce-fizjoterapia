@@ -20,7 +20,6 @@ import {
 } from "@/app/data/about";
 import { ButtonLink, Container, Section, SectionHeading } from "@/app/components/ui";
 import TeamTeaser from "@/app/components/home/TeamTeaser";
-import MapFacade from "./MapFacade";
 
 // Strona O nas wg makiety o-nas-v2 – sekcje 6–9.
 
@@ -56,12 +55,13 @@ export function AboutCareList() {
           </p>
         </div>
         <Image
-          src="/about/therapy-older.jpg"
-          alt="Fizjoterapeutka podczas ćwiczeń z dzieckiem"
-          width={975}
-          height={1300}
+          // wycinek z _DSC6451 (810×900, proporcje ramki) – terapeuta z dzieckiem na równoważni
+          src="/about/sala-ruchowa-kadr.webp"
+          alt="Fizjoterapeuta z dzieckiem podczas ćwiczeń na równoważni w sali ruchowej"
+          width={810}
+          height={900}
           sizes="(min-width: 900px) 480px, calc(100vw - 48px)"
-          className="aspect-[.9] w-full max-w-[480px] justify-self-center object-cover object-[50%_40%]"
+          className="aspect-[.9] w-full max-w-[480px] justify-self-center object-cover object-[50%_50%]"
           style={{ borderRadius: "44% 56% 40% 60% / 58% 42% 58% 42%" }}
         />
       </Container>
@@ -189,7 +189,15 @@ export function AboutContact() {
             </ButtonLink>
           </div>
         </div>
-        <MapFacade src={MAP_EMBED_SRC} address={CONTACT.address} />
+        {/* mapa Google wyświetlana od razu (decyzja, punkt 74) */}
+        <iframe
+          title="Mapa dojazdu do Dobrego Miejsca – ul. Waltera-Jankego 48/1, Katowice"
+          src={MAP_EMBED_SRC}
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
+          className="block h-full min-h-[360px] w-full rounded-[24px] border-0 bg-[#FFE0C2]"
+        />
       </Container>
     </section>
   );

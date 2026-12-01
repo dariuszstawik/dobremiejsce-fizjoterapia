@@ -50,7 +50,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Teksty banerów „Umów wizytę” wpisane w kodzie podstron (np. rehabilitacja wcześniaków: „profesjonalną opiekę”, „wieloletnim doświadczeniu”, „najlepszy możliwy sposób”; HINE: „klucz do skutecznej terapii”) – w punktach 31–33 poprawione w kodzie, od 34 propozycje w sekcji „Rekomendacje zmian treści” i do raportu w punkcie 30 (Contentful: `bannerTitle`, `bannerBody`).
 - [ ] `public/sitemap.xml` jest statyczny i nieaktualny (brak m.in. aktualności, większości wpisów bloga, części profili i usług: neurologopeda, kobiety w ciąży; zawiera tylko 1 wpis bloga). Propozycja: `app/sitemap.js` generowany z listy stron i wpisów z Contentful (nowe zapytanie – za zgodą).
 - [ ] **Wydajność – GTM**: kontener GTM-M5WPTT5M waży 515 KB i jest głównym źródłem blokowania strony na telefonach (TBT). Do przejrzenia w panelu GTM: nieużywane tagi, zduplikowane piksele, tagi uruchamiane na „All Pages” zamiast na konkretnych zdarzeniach. Po publikacji sprawdzić prawdziwym Lighthouse / PageSpeed Insights na domenie produkcyjnej (localhost nie odzwierciedla CDN i kompresji Vercela).
-- [ ] Mapa Google na `/kontakt` wczytuje się od razu (punkt 68, decyzja) – Google może zapisać cookies przed zgodą. Do sprawdzenia w CookieYes (blokowanie iframe Google Maps do czasu zgody) albo powrót do przycisku „Pokaż mapę” jak na O nas.
+- [ ] Mapy Google na `/kontakt` i `/o-nas` wczytują się od razu (punkty 68 i 74, decyzja) – Google może zapisać cookies przed zgodą. Do sprawdzenia w CookieYes: blokowanie iframe Google Maps do czasu zgody na cookies (komponent „Pokaż mapę” usunięty w punkcie 74 – w razie potrzeby do odtworzenia z historii Gita).
 - [ ] Zdjęcie w hero na stronie głównej (`hero-img.webp`) ma tylko 624×636 px (tak samo w makiecie) – na dużych ekranach jest powiększane ok. 1,3× (na ekranach retina więcej) i lekko nieostre. Propozycja: ten sam kadr w 1300 px (`design-ref/assets/baby.jpg`) z kształtem nadanym przez CSS albo nowy eksport wyciętego kształtu w ok. 1600 px.
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
 
@@ -466,6 +466,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 71. `/terapia-si-w-katowicach`: zdjęcie _DSC6451 zamiast zbliżenia dłoni; usunięcie zastąpionych starych plików z `public/`
 - [x] 72. Ostrość zdjęć: atrybut `sizes` uwzględnia przycięcie poziomych zdjęć 3:2 w ramkach kwadratowych/pionowych (wcześniej przeglądarka pobierała za mały plik i powiększała go do 1,9× – „Jak zmieniło się Dobre Miejsce”, „Rejestracja”, „Opieka”, Kontakt, karty grup wiekowych). Sprawdzone: każdy obraz pobierany w rozmiarze ≥ wyświetlanego.
 - [x] 73. O nas – intro: przywrócone poprzednie zdjęcie (`team-child.jpg`, założycielki z dzieckiem) zamiast _DSC6472 – decyzja: robiło lepsze wrażenie. Usunięty nieużywany `zajecia-z-dziecmi.webp`.
+- [x] 74. O nas: „Obejmujemy opieką dzieci” – wycinek z _DSC6451 (810×900, terapeuta z dzieckiem na równoważni) zamiast `therapy-older.jpg`; „Jak do nas trafić” – mapa Google wyświetlana od razu (iframe) zamiast przycisku „Pokaż mapę”. Usunięte nieużywane `MapFacade.js` i `therapy-older.jpg`.
 
 ## Weryfikacja
 
