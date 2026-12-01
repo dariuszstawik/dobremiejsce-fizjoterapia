@@ -467,6 +467,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 72. Ostrość zdjęć: atrybut `sizes` uwzględnia przycięcie poziomych zdjęć 3:2 w ramkach kwadratowych/pionowych (wcześniej przeglądarka pobierała za mały plik i powiększała go do 1,9× – „Jak zmieniło się Dobre Miejsce”, „Rejestracja”, „Opieka”, Kontakt, karty grup wiekowych). Sprawdzone: każdy obraz pobierany w rozmiarze ≥ wyświetlanego.
 - [x] 73. O nas – intro: przywrócone poprzednie zdjęcie (`team-child.jpg`, założycielki z dzieckiem) zamiast _DSC6472 – decyzja: robiło lepsze wrażenie. Usunięty nieużywany `zajecia-z-dziecmi.webp`.
 - [x] 74. O nas: „Obejmujemy opieką dzieci” – wycinek z _DSC6451 (810×900, terapeuta z dzieckiem na równoważni) zamiast `therapy-older.jpg`; „Jak do nas trafić” – mapa Google wyświetlana od razu (iframe) zamiast przycisku „Pokaż mapę”. Usunięte nieużywane `MapFacade.js` i `therapy-older.jpg`.
+- [x] 75. Strony usług (Oferta, `page-template`): szerszy tytuł (do 1000 px zamiast 24 znaków) i wstęp (do 960 px, czcionka do 21 px) – jak na starej stronie. Wpisy bloga i aktualności bez zmian.
 
 ## Weryfikacja
 

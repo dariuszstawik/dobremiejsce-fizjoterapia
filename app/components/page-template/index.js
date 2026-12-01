@@ -51,9 +51,20 @@ export default function PageTemplate({
 
         <header className="flex flex-col items-start">
           <Eyebrow>{eyebrow}</Eyebrow>
-          <h1 className="mt-2 max-w-[24ch] text-h1-sub text-ink-heading text-balance">{title}</h1>
+          {/* Usługi (Oferta): szeroki tytuł i wstęp jak na starej stronie; wpisy – węższa kolumna */}
+          <h1
+            className={`mt-2 text-h1-sub text-ink-heading text-balance ${isService ? "max-w-[1000px]" : "max-w-[24ch]"}`}
+          >
+            {title}
+          </h1>
           {lead && (
-            <p className="mt-[18px] max-w-[68ch] text-[clamp(17px,1.1vw,19px)] leading-[1.6] text-ink-lead text-pretty">
+            <p
+              className={`mt-[18px] leading-[1.6] text-ink-lead text-pretty ${
+                isService
+                  ? "max-w-[960px] text-[clamp(18px,1.3vw,21px)]"
+                  : "max-w-[68ch] text-[clamp(17px,1.1vw,19px)]"
+              }`}
+            >
               {lead}
             </p>
           )}
