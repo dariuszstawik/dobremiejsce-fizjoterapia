@@ -4,6 +4,7 @@ import { IconBrandFacebook, IconBrandInstagram, IconPin } from "@tabler/icons-re
 import { CONTACT } from "@/app/data/site";
 
 const LEGAL_LINKS = [
+  { label: "Galeria", href: "/galeria" },
   { label: "Informacje dla pacjenta", href: "/informacje-dla-pacjenta" },
   { label: "Polityka prywatności", href: "/polityka-prywatnosci" },
 ];

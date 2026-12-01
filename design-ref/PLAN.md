@@ -476,7 +476,7 @@ Nowa podstrona `/galeria` ze zdjęciami z sesji w nowym gabinecie. Bez nowej poz
 
 - [x] 77. `/galeria`: 14 zdjęć w 5 grupach (Wejście, Sale terapii, Sala integracji sensorycznej, Poczekalnia, Zespół przy pracy), WebP 1600 px w `public/galeria/`, dane w `app/data/gallery.js`. Podgląd na pełnym ekranie (natywny `<dialog>`): strzałki ←/→, pułapka fokusu, Escape i kliknięcie w tło zamykają, fokus wraca na miniaturę, blokada przewijania.
 - [x] 78. O nas: sekcja „Zobacz nasz gabinet” (kremowa, 4 zdjęcia spoza O nas + „Zobacz galerię”) między „Jak pracujemy” a „Obejmujemy opieką dzieci” – przywraca naprzemienność białych i kremowych sekcji (wcześniej dwie białe obok siebie)
-- [ ] 79. Linki do galerii: stopka, menu mobilne (pod „O nas”), Kontakt (zdanie pod zdjęciem wejścia), `sitemap.xml`
+- [x] 79. Linki do galerii: stopka (pierwsza pozycja), menu mobilne (pod „O nas”; w `MAIN_NAV` z flagą `mobileOnly`, pomijane w pasku na desktopie), Kontakt (link pod zdjęciem wejścia), `public/sitemap.xml`
 
 ## Weryfikacja
 

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import {
   IconBrandFacebook,
   IconBrandInstagram,
@@ -47,11 +48,18 @@ function ContactItem({ label, icon: Icon, children }) {
   return (
     <div className="flex items-start gap-3.5">
       {Icon && (
-        <Icon size={22} stroke={1.75} aria-hidden="true" className="mt-0.5 flex-none text-brand" />
+        <Icon
+          size={22}
+          stroke={1.75}
+          aria-hidden="true"
+          className="mt-0.5 flex-none text-brand"
+        />
       )}
       <div className="min-w-0">
         <dt className="text-sm text-ink-muted">{label}</dt>
-        <dd className="mt-0.5 text-[17px] leading-[1.45] text-ink">{children}</dd>
+        <dd className="mt-0.5 text-[17px] leading-[1.45] text-ink">
+          {children}
+        </dd>
       </div>
     </div>
   );
@@ -81,7 +89,10 @@ export default function Kontakt() {
                 </a>
               </ContactItem>
               <ContactItem label="Kamila Włodarczyk" icon={IconMail}>
-                <a href="mailto:kamilawlodarczyk.med@gmail.com" className={LINK}>
+                <a
+                  href="mailto:kamilawlodarczyk.med@gmail.com"
+                  className={LINK}
+                >
                   kamilawlodarczyk.med@gmail.com
                 </a>
               </ContactItem>
@@ -92,7 +103,9 @@ export default function Kontakt() {
               </ContactItem>
             </dl>
 
-            <h2 className="mt-7 text-sm font-normal text-ink-muted">Media społecznościowe</h2>
+            <h2 className="mt-7 text-sm font-normal text-ink-muted">
+              Media społecznościowe
+            </h2>
             <ul className="mt-1 flex flex-col">
               <li>
                 <a
@@ -101,7 +114,12 @@ export default function Kontakt() {
                   rel="noopener noreferrer"
                   className="flex min-h-11 items-center gap-3.5 text-[17px] text-ink hover:text-link-hover hover:underline"
                 >
-                  <IconBrandFacebook size={22} stroke={1.75} aria-hidden="true" className="text-brand" />
+                  <IconBrandFacebook
+                    size={22}
+                    stroke={1.75}
+                    aria-hidden="true"
+                    className="text-brand"
+                  />
                   Znajdź nas na Facebooku
                 </a>
               </li>
@@ -112,7 +130,12 @@ export default function Kontakt() {
                   rel="noopener noreferrer"
                   className="flex min-h-11 items-center gap-3.5 text-[17px] text-ink hover:text-link-hover hover:underline"
                 >
-                  <IconBrandInstagram size={22} stroke={1.75} aria-hidden="true" className="text-brand" />
+                  <IconBrandInstagram
+                    size={22}
+                    stroke={1.75}
+                    aria-hidden="true"
+                    className="text-brand"
+                  />
                   Obserwuj nas na Instagramie
                 </a>
               </li>
@@ -123,18 +146,29 @@ export default function Kontakt() {
             </ButtonLink>
           </div>
 
-          <Image
-            src="/kontakt-wejscie.webp"
-            alt="Wejście do budynku przy ul. Waltera-Jankego 48 z tablicą Dobrego Miejsca"
-            width={1600}
-            height={1068}
-            priority
-            // zdjęcie 3:2 w kwadratowej ramce – wyświetlane ok. 1,5× szerzej niż ramka
-            sizes="(min-width: 760px) 630px, calc((100vw - 48px) * 1.5)"
-            // kadr kwadratowy: drzwi wejściowe i tablica z nazwami firm
-            className="mx-auto aspect-square w-full max-w-[420px] object-cover object-[45%_50%]"
-            style={{ borderRadius: "48% 52% 44% 56% / 38% 42% 58% 62%" }}
-          />
+          <figure className="mx-auto flex w-full max-w-[420px] flex-col items-center gap-4">
+            <Image
+              src="/kontakt-wejscie.webp"
+              alt="Wejście do budynku przy ul. Waltera-Jankego 48 z tablicą Dobrego Miejsca"
+              width={1600}
+              height={1068}
+              priority
+              // zdjęcie 3:2 w kwadratowej ramce – wyświetlane ok. 1,5× szerzej niż ramka
+              sizes="(min-width: 760px) 630px, calc((100vw - 48px) * 1.5)"
+              // kadr kwadratowy: drzwi wejściowe i tablica z nazwami firm
+              className="mx-auto aspect-square w-full max-w-[420px] object-cover object-[45%_50%]"
+              style={{ borderRadius: "48% 52% 44% 56% / 38% 42% 58% 62%" }}
+            />
+            <figcaption className="text-center text-[15px] text-ink-body">
+              <Link
+                href="/galeria"
+                className="inline-flex min-h-11 items-center font-semibold text-link underline decoration-underline decoration-2 underline-offset-[3px] hover:text-link-hover"
+              >
+                Zobacz, jak wygląda gabinet w środku&nbsp;
+                <span aria-hidden="true">→</span>
+              </Link>
+            </figcaption>
+          </figure>
         </Container>
       </section>
 

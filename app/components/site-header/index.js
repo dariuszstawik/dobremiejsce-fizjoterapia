@@ -97,7 +97,7 @@ export default function SiteHeader() {
           aria-label="Menu główne"
           className="ml-auto hidden items-center gap-[clamp(20px,2.2vw,40px)] text-base font-medium nav:flex"
         >
-          {MAIN_NAV.map((item) =>
+          {MAIN_NAV.filter((item) => !item.mobileOnly).map((item) =>
             item.offer ? (
               <OfferMenu
                 key="oferta"

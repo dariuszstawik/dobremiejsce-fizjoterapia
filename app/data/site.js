@@ -25,6 +25,8 @@ export const ANNOUNCEMENT = {
 export const MAIN_NAV = [
   { label: "Start", href: "/" },
   { label: "O nas", href: "/o-nas" },
+  // tylko w menu mobilnym – w pasku na desktopie byłoby ciasno (PLAN.md, sekcja L)
+  { label: "Galeria", href: "/galeria", mobileOnly: true },
   { label: "Nasz zespół", href: "/zespol" },
   { label: "Oferta", offer: true },
   { label: "Cennik", href: "/cennik" },
