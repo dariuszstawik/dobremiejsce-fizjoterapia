@@ -32,25 +32,64 @@ export const metadata = {
 // Cennik – kategorie i pozycje (dane bez zmian; wyszukiwarka w PricelistWithSearch)
 const pricelistData = [
   {
-    category: "Fizjoterapia dzieci małe Kamila i Martyna",
+    category: "Fizjoterapia dzieci małe Kamila Włodarczyk",
     items: [
       {
         title: "Wizyta diagnostyczna/kontrolna dziecka do 2 r.ż.",
         description: "1h",
-        price: "240 zł",
+        price: "250 zł",
       },
       {
         title: "Terapia",
         description: "45 min",
-        price: "190 zł",
+        price: "200 zł",
       },
       {
         title: "Terapia oddechowa noworodków / niemowląt",
         description: "45 min",
-        price: "190 zł",
+        price: "200 zł",
+      },
+
+      {
+        title: "Pakiet 5 wizyt",
+        description: "45 min",
+        price: "950 zł (zamiast 1000 zł)",
+      },
+      {
+        title: "Pakiet 10 wizyt",
+        description: "45 min",
+        price: "1900 zł (zamiast 2000 zł)",
       },
     ],
   },
+
+  {
+    category: "Fizjoterapia dzieci małe Martyna Cesarczyk",
+    items: [
+      {
+        title: "Wizyta diagnostyczna/kontrolna dziecka do 2 r.ż.",
+        description: "1h",
+        price: "250 zł",
+      },
+      {
+        title: "Terapia",
+        description: "45 min",
+        price: "200 zł",
+      },
+
+      {
+        title: "Pakiet 5 wizyt",
+        description: "45 min",
+        price: "950 zł (zamiast 1000 zł)",
+      },
+      {
+        title: "Pakiet 10 wizyt",
+        description: "45 min",
+        price: "1900 zł (zamiast 2000 zł)",
+      },
+    ],
+  },
+
   {
     category: "Fizjoterapia dzieci mniejsze",
     items: [
@@ -64,6 +103,16 @@ const pricelistData = [
         title: "Terapia dzieci przed 2 r.ż.",
         description: "45 min",
         price: "180 zł",
+      },
+      {
+        title: "Pakiet 5 wizyt",
+        description: "45 min",
+        price: "875 zł (zamiast 900 zł)",
+      },
+      {
+        title: "Pakiet 10 wizyt",
+        description: "45 min",
+        price: "1750 zł (zamiast 1800 zł)",
       },
     ],
   },
@@ -179,18 +228,18 @@ const pricelistData = [
       {
         title: "Diagnoza neurologopedyczna (dzieci od 0-1r.ż.)",
         description: "1h 30 min",
-        price: "230 zł",
+        price: "250 zł",
       },
       {
         title: "Diagnoza neurologopedyczna (dzieci/dorośli)",
         description: "1h",
-        price: "200 zł",
+        price: "220 zł",
       },
       {
         title:
           "Kolejna wizyta/konsultacja neurologopedyczna (kontrolna wizyta po odbytej diagnozie neurologopedycznej)",
         description: "1h",
-        price: "170 zł",
+        price: "190 zł",
       },
       {
         title: "Terapia neurologopedyczna",
@@ -205,7 +254,7 @@ const pricelistData = [
       {
         title: "Terapia nerwu twarzowego",
         description: "1h 30 min",
-        price: "230 zł",
+        price: "250 zł",
       },
     ],
   },
@@ -216,11 +265,11 @@ const pricelistData = [
         title:
           "Diagnoza logopedyczna/ pierwsza wizyta (Dzieci od 3 r.ż., młodzież, dorośli)",
         description: "1h 15 min",
-        price: "200 zł",
+        price: "220 zł",
       },
-      { title: "Terapia logopedyczna", description: "30 min", price: "130 zł" },
-      { title: "Terapia logopedyczna", description: "45 min", price: "150 zł" },
-      { title: "Terapia logopedyczna", description: "1h", price: "160 zł" },
+      { title: "Terapia logopedyczna", description: "30 min", price: "150 zł" },
+      { title: "Terapia logopedyczna", description: "45 min", price: "170 zł" },
+      { title: "Terapia logopedyczna", description: "1h", price: "180 zł" },
     ],
   },
   {
@@ -282,16 +331,16 @@ export default function Cennik() {
           <PricelistWithSearch sections={pricelistData} />
 
           <p className="mt-8 rounded-card border border-line-cream bg-cream p-5 text-sm leading-relaxed text-ink-body sm:p-6">
-            * Pacjent może odwołać wizytę (zmienić jej termin) na 24 godziny przed
-            umówioną godziną wizyty. W przypadku odwołania (zmiany terminu) wizyty
-            po tym terminie, Podmiot Leczniczy jest uprawniony do dochodzenia od
-            pacjenta równowartości wizyty odwołanej (zmienionej) po terminie,
-            chyba że inny pacjent umówił się na wizytę odwołaną lub zmienioną.
-            Podmiot Leczniczy może zrezygnować z dochodzenia należności
-            wymienionej w zdaniu poprzednim w przypadku gdy pacjent wykaże, że
-            niedotrzymanie terminu odwołania (zmiana terminu) wizyty jest
-            następstwem działania siły wyższej (nagłej choroby, wypadku losowego
-            itp.).
+            * Pacjent może odwołać wizytę (zmienić jej termin) na 24 godziny
+            przed umówioną godziną wizyty. W przypadku odwołania (zmiany
+            terminu) wizyty po tym terminie, Podmiot Leczniczy jest uprawniony
+            do dochodzenia od pacjenta równowartości wizyty odwołanej
+            (zmienionej) po terminie, chyba że inny pacjent umówił się na wizytę
+            odwołaną lub zmienioną. Podmiot Leczniczy może zrezygnować z
+            dochodzenia należności wymienionej w zdaniu poprzednim w przypadku
+            gdy pacjent wykaże, że niedotrzymanie terminu odwołania (zmiana
+            terminu) wizyty jest następstwem działania siły wyższej (nagłej
+            choroby, wypadku losowego itp.).
           </p>
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
@@ -302,7 +351,12 @@ export default function Cennik() {
               href={CONTACT.phoneHref}
               className="flex min-h-11 items-center gap-1.5 whitespace-nowrap font-semibold text-ink hover:text-accent"
             >
-              <IconPhone size={18} stroke={1.75} aria-hidden="true" className="text-brand" />
+              <IconPhone
+                size={18}
+                stroke={1.75}
+                aria-hidden="true"
+                className="text-brand"
+              />
               {CONTACT.phone}
             </a>
           </div>
