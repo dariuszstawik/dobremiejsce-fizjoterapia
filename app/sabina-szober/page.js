@@ -288,34 +288,23 @@ export default function SabinaSzober() {
                 style={{ listStyleImage: 'url("/checkmark.png")' }}
               >
                 {[
-                  "neonatologiczna interwencja logopedyczna i neurologopedyczna, w tym neurologopedyczne doradztwo laktacyjne oraz konsultacje przedporodowe w kierunku przygotowania do karmienia drogą naturalną nowonarodzonego dziecka",
+                  "neonatologiczna interwencja logopedyczna i neurologopedyczna, w tym neurologopedyczne doradztwo laktacyjne",
+
+                  "konsultacje przedporodowe w kierunku przygotowania do karmienia drogą naturalną nowonarodzonego dziecka",
 
                   "neonatologiczna interwencja logopedyczna i neurologopedyczna – wcześniaki",
 
-                  "diagnoza i terapia zaburzeń komunikacji w przebiegu chorób genetycznych u dzieci i dorosłych, w tym pacjenci z wadami dysmorficznymi",
-
                   "diagnoza i terapia w przebiegu rozszczepów podniebienia",
 
-                  "standardowe działania logopedyczne (wady wymowy, jąkanie i inne)",
+                  "rehabilitacja neurologopedyczna w przebiegu porażenia nerwu twarzowego",
 
-                  "diagnoza i terapia opóźnienia rozwoju mowy",
+                  "rehabilitacja neurologopedyczna w przebiegu powikłanego porażenia nerwu twarzowego",
 
-                  "diagnoza i terapia dzieci w przebiegu zaburzeń neurorozwojowych",
+                  "rehabilitacja neurologopedyczna pacjentów po rekonstrukcjach w obrębie języka oraz rekonstrukcjach twarzoczaszki",
 
-                  "diagnoza i terapia dzieci w przebiegu spectrum autyzmu",
+                  "diagnoza i terapia w przebiegu zaburzeń laryngologicznych oraz foniatrycznych (w tym w przebiegu uszkodzenia nerwu krtaniowego, porażeń więzadeł głosowych)",
 
-                  "rehabilitacja neurologopedyczna w przebiegu porażeń nerwu twarzowego",
-
-                  "rehabilitacja neurologopedyczna pacjentów po rekonstrukcjach w obrębie strefy orofacjalnej, w tym języka",
-
-                  "diagnoza i terapia w przebiegu uszkodzeń neurologicznych (udary, urazy mózgowe, powikłania pooperacyjne OUN) u dzieci i dorosłych – afazje, dyzartrie",
-
-                  "diagnoza i terapia w przebiegu chorób neurodegeneracyjnych mózgu",
-
-                  "wspomaganie funkcjonowania osób w przebiegu chorób wieku podeszłego (otępienia, Alzhaimer)",
-
-                  "diagnoza i terapia w przebiegu zaburzeń laryngologicznych oraz foniatrycznych (w tym w przebiegu uszkodzenia nerwu krtaniowego, porażeń więzadeł głosowych) neurologicznych (udary, urazy mózgowe, powikłania pooperacyjne OUN) u dzieci i dorosłych – afazje, dyzartrie",
-                  "poprawa wymowy młodzieży i dorosłych – przygotowanie zawodowe.",
+                  "elektrostymulacja neurologopedyczna.",
                 ].map((item, index) => (
                   <li key={index} className="ml-10 pl-4">
                     <p className="relative -top-2">{item}</p>
