@@ -89,48 +89,35 @@ export default function SabinaSzober() {
       <ul>
         <li>
           neonatologiczna interwencja logopedyczna i neurologopedyczna, w tym
-          neurologopedyczne doradztwo laktacyjne oraz konsultacje przedporodowe
-          w kierunku przygotowania do karmienia drogą naturalną nowonarodzonego
-          dziecka
+          neurologopedyczne doradztwo laktacyjne
+        </li>
+        <li>
+          konsultacje przedporodowe w kierunku przygotowania do karmienia drogą
+          naturalną nowonarodzonego dziecka
         </li>
         <li>
           neonatologiczna interwencja logopedyczna i neurologopedyczna –
           wcześniaki
         </li>
-        <li>
-          diagnoza i terapia zaburzeń komunikacji w przebiegu chorób
-          genetycznych u dzieci i dorosłych, w tym pacjenci z wadami
-          dysmorficznymi
-        </li>
         <li>diagnoza i terapia w przebiegu rozszczepów podniebienia</li>
-        <li>standardowe działania logopedyczne (wady wymowy, jąkanie i inne)</li>
-        <li>diagnoza i terapia opóźnienia rozwoju mowy</li>
-        <li>diagnoza i terapia dzieci w przebiegu zaburzeń neurorozwojowych</li>
-        <li>diagnoza i terapia dzieci w przebiegu spectrum autyzmu</li>
         <li>
-          rehabilitacja neurologopedyczna w przebiegu porażeń nerwu twarzowego
+          rehabilitacja neurologopedyczna w przebiegu porażenia nerwu
+          twarzowego
+        </li>
+        <li>
+          rehabilitacja neurologopedyczna w przebiegu powikłanego porażenia
+          nerwu twarzowego
         </li>
         <li>
           rehabilitacja neurologopedyczna pacjentów po rekonstrukcjach
-          w obrębie strefy orofacjalnej, w tym języka
-        </li>
-        <li>
-          diagnoza i terapia w przebiegu uszkodzeń neurologicznych (udary,
-          urazy mózgowe, powikłania pooperacyjne OUN) u dzieci i dorosłych –
-          afazje, dyzartrie
-        </li>
-        <li>diagnoza i terapia w przebiegu chorób neurodegeneracyjnych mózgu</li>
-        <li>
-          wspomaganie funkcjonowania osób w przebiegu chorób wieku podeszłego
-          (otępienia, Alzhaimer)
+          w obrębie języka oraz rekonstrukcjach twarzoczaszki
         </li>
         <li>
           diagnoza i terapia w przebiegu zaburzeń laryngologicznych oraz
           foniatrycznych (w tym w przebiegu uszkodzenia nerwu krtaniowego,
-          porażeń więzadeł głosowych) neurologicznych (udary, urazy mózgowe,
-          powikłania pooperacyjne OUN) u dzieci i dorosłych – afazje, dyzartrie
+          porażeń więzadeł głosowych)
         </li>
-        <li>poprawa wymowy młodzieży i dorosłych – przygotowanie zawodowe.</li>
+        <li>elektrostymulacja neurologopedyczna.</li>
       </ul>
     </SpecialistProfile>
   );
