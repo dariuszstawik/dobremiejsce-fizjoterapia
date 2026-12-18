@@ -22,8 +22,8 @@ Teksty w makietach są już po korekcie (zgodność z zasadami reklamy w zawodzi
 
 ## Do uzupełnienia przed publikacją (placeholdery widoczne na stronie!)
 
-- [ ] Notka Kamili Włodarczyk: `[sprawdzić]` przy Szpitalu Miejskim w Rudzie Śląskiej i oddziałach neonatologicznych; `[np. NDT-Bobath, HINE – uzupełnić kursy]`.
-- [ ] Notka Martyny Cesarczyk: `[sprawdzić nazwę]` Centrum Terapii Olinek; `[zakres wiekowy / metody – uzupełnić]`.
+- [x] Notka Kamili Włodarczyk (strona główna): placeholdery uzupełnione – Szpital Miejski w Rudzie Śląskiej, oddziały neonatologiczne, metoda NDT-Bobath (PLAN.md punkt 82).
+- [x] Notka Martyny Cesarczyk (strona główna): placeholdery uzupełnione – Centrum Intensywnej Terapii Olinek, terapia niemowląt i dzieci do 2. roku życia (PLAN.md punkt 82).
 - [x] O nas → „Jak do nas trafić”: `[Godziny otwarcia]` – pozycja usunięta ze strony (decyzja 01.12.2026, PLAN.md punkt 81).
 - [ ] Liczba specjalistów („16”, „+14 / 14 kolejnych”) – potwierdzić aktualny stan zespołu.
 - [ ] Linki `href="#"` w makietach – podpiąć do właściwych podstron, systemu rezerwacji online, `tel:+48577611464`, mapy Google.

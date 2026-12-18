@@ -40,7 +40,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Strona `/regulamin-podmiotu-leczniczego` nie ma linku nigdzie na stronie (ani w starej stopce, ani w makiecie) – dodać do stopki obok „Informacji dla pacjenta”?
 - [ ] Jednorazowo (1 na ~10 wczytań) wystąpił w konsoli błąd hydracji React #418 na stronie głównej – prawdopodobnie wyścig ze skryptami Elfsight/CookieYes; obserwować przy kolejnych testach.
 - [ ] Elfsight: podwójny skrypt platformy usunięty (pkt 14). Błąd „Application google-reviews is already registered” zostaje, bo dwa widżety opinii (plakietka i sekcja) używają różnych wersji aplikacji (v3.58.3 / v3.58.4) – do ujednolicenia w panelu Elfsight (np. ponowne zapisanie obu widżetów). Tam też ewentualnie kolory kart (tło `#FFF7EE`).
-- [ ] Notki założycielek na stronie głównej (z makiety): „specjalizuje się w terapii wcześniaków / dzieci z MPD” – wg CLAUDE.md tylko przy formalnej specjalizacji; na O nas zmieniono na „w pracy zajmuje się głównie”. Ujednolicić? (`FOUNDERS` w `app/data/home.js`)
+- [ ] Notki założycielek na stronie głównej (z makiety): „specjalizuje się w terapii wcześniaków / dzieci z MPD” – wg CLAUDE.md tylko przy formalnej specjalizacji; na O nas zmieniono na „w pracy zajmuje się głównie”. Ujednolicić? (`FOUNDERS` w `app/data/home.js`). W punkcie 82 opisy poprawione przez klienta, podtytuły bez zmian.
 - [ ] Build co jakiś czas przerywa się na pobieraniu fontu Google (`next/font/google`, 3 razy w tej sesji). Propozycja: font Figtree w projekcie przez `next/font/local` – build bez zależności od sieci.
 - [ ] Strona główna nie pokazuje już aktualności (makieta), ale zapytanie o `news` w `app/page.js` zostało (bez zmian w pobieraniu danych bez zgody). Usunąć je?
 - [x] Plik `app/pricelistData.js` – usunięty w punkcie 63.
@@ -471,6 +471,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 76. `/kontakt`: dane kontaktowe w jednej kolumnie (adres e-mail nie łamie się w środku słowa), etykiety jak na O nas (małe, szare), wartości i linki bez pogrubienia (linki z delikatnym podkreśleniem). Długi e-mail łamie się tylko, gdy nie mieści się w ekranie.
 - [x] 80. Wpisy bloga i aktualności: szeroki tytuł i wstęp jak w usługach (punkt 75) – w `page-template` wąska kolumna już tylko dla `/zespol`. Szeroki tytuł z `text-pretty` zamiast `text-balance` (pełna pierwsza linia jak na starej stronie, bez sieroty) – dotyczy też usług.
 - [x] 81. O nas – „Jak do nas trafić”: usunięta pozycja „Godziny otwarcia” (placeholder) wraz ze stałą `OPENING_HOURS` – decyzja.
+- [x] 82. Strona główna – notki założycielek (Kamila Włodarczyk, Martyna Cesarczyk): treść poprawiona przez klienta, usunięte placeholdery `[sprawdzić]` / `[uzupełnić]`. Podtytuły („specjalizuje się w…”) bez zmian.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

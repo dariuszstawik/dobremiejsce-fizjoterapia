@@ -102,12 +102,11 @@ export const HOW_WE_WORK = [
 ];
 
 // „Poznaj nasz zespół” – założycielki.
-// UWAGA: [w nawiasach] placeholdery do uzupełnienia przed publikacją (design-ref/ZMIANY-TRESCI.md).
 export const FOUNDERS = [
   {
     name: "Kamila Włodarczyk",
     role: "Fizjoterapeutka dziecięca, specjalizuje się w terapii wcześniaków",
-    bio: "Pracuje w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Szpitalu Miejskim w Rudzie Śląskiej [sprawdzić], na oddziałach neonatologicznych [sprawdzić]. Prowadzi diagnostykę i terapię niemowląt, w tym metodami [np. NDT-Bobath, HINE – uzupełnić kursy]. Współzałożycielka Dobrego Miejsca.",
+    bio: "Pracuje w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Szpitalu Miejskim w Rudzie Śląskiej, na oddziałach neonatologicznych. Prowadzi diagnostykę i terapię niemowląt, stosuje metodę NDT-Bobath. Współzałożycielka Dobrego Miejsca.",
     img: "/home/kamila.jpg",
     href: "/kamila-wlodarczyk",
     cta: "więcej o Kamili",
@@ -115,7 +114,7 @@ export const FOUNDERS = [
   {
     name: "Martyna Cesarczyk",
     role: "Fizjoterapeutka dziecięca, specjalizuje się w terapii dzieci z mózgowym porażeniem dziecięcym",
-    bio: "Pracowała w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Centrum Terapii Olinek w Warszawie [sprawdzić nazwę]. Prowadzi terapię dzieci [zakres wiekowy / metody – uzupełnić]. Współzałożycielka Dobrego Miejsca.",
+    bio: "Pracowała m.in. w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Centrum Intensywnej Terapii Olinek w Warszawie. W Dobrym Miejscu prowadzi głównie terapię niemowląt i dzieci do 2. roku życia. Współzałożycielka Dobrego Miejsca.",
     img: "/home/martyna.jpg",
     href: "/martyna-cesarczyk",
     cta: "więcej o Martynie",
