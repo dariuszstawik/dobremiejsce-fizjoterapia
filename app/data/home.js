@@ -121,7 +121,7 @@ export const FOUNDERS = [
   },
 ];
 
-// Liczba specjalistów – do potwierdzenia (ZMIANY-TRESCI.md)
+// Liczba specjalistów (potwierdzona przez klienta 18.12.2026)
 export const TEAM_SIZE = 15;
 
 // „Jak umówić pierwszą wizytę?” – kroki.

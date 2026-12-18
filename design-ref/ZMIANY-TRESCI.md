@@ -25,7 +25,7 @@ Teksty w makietach są już po korekcie (zgodność z zasadami reklamy w zawodzi
 - [x] Notka Kamili Włodarczyk (strona główna): placeholdery uzupełnione – Szpital Miejski w Rudzie Śląskiej, oddziały neonatologiczne, metoda NDT-Bobath (PLAN.md punkt 82).
 - [x] Notka Martyny Cesarczyk (strona główna): placeholdery uzupełnione – Centrum Intensywnej Terapii Olinek, terapia niemowląt i dzieci do 2. roku życia (PLAN.md punkt 82).
 - [x] O nas → „Jak do nas trafić”: `[Godziny otwarcia]` – pozycja usunięta ze strony (decyzja 01.12.2026, PLAN.md punkt 81).
-- [ ] Liczba specjalistów („16”, „+14 / 14 kolejnych”) – potwierdzić aktualny stan zespołu.
+- [x] Liczba specjalistów: 15 (13 kolejnych poza założycielkami) – potwierdzone przez klienta 18.12.2026 (PLAN.md punkt 83).
 - [ ] Linki `href="#"` w makietach – podpiąć do właściwych podstron, systemu rezerwacji online, `tel:+48577611464`, mapy Google.
 
 ## Otwarte kwestie (do decyzji klienta – nie zmieniaj samodzielnie)
