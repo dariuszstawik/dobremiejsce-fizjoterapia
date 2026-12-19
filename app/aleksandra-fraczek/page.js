@@ -34,13 +34,11 @@ export default function AleksandraFraczek() {
       name="Aleksandra Frączek"
       role="Logopeda Katowice"
       photo="/logopeda-sm.webp"
-      intro="Jestem absolwentką kierunku logopedia na Uniwersytecie Jagielloński w Krakowie, gdzie zdobyłam rzetelne przygotowanie teoretyczne oraz praktyczne w zakresie diagnozy i terapii zaburzeń mowy. Swoje doświadczenie zdobywałam m.in. podczas praktyk w Polskim Centrum Rehabilitacji Funkcjonalnej VOTUM oraz na Oddziale Klinicznym Psychiatrii Dorosłych, Dzieci i Młodzieży Szpitala Uniwersyteckiego w Krakowie."
+      intro="Jestem absolwentką kierunku logopedia na Uniwersytecie Jagiellońskim w Krakowie, gdzie zdobyłam przygotowanie teoretyczne oraz praktyczne w zakresie diagnozy i terapii zaburzeń mowy. Swoje doświadczenie zdobywałam m.in. podczas praktyk w Polskim Centrum Rehabilitacji Funkcjonalnej VOTUM oraz na Oddziale Klinicznym Psychiatrii Dorosłych, Dzieci i Młodzieży Szpitala Uniwersyteckiego w Krakowie."
     >
       <p>
-        Od 2019 roku pracuję jako logopeda. W swojej pracy łączę profesjonalizm
-        z empatią i uważnością na potrzeby Pacjenta. Tworzę bezpieczną,
-        wspierającą przestrzeń, w której terapia przebiega skutecznie
-        i w przyjaznej atmosferze.
+        Od 2019 roku pracuję jako logopeda. W pracy zwracam uwagę na potrzeby
+        pacjenta i staram się, by terapia przebiegała w przyjaznej atmosferze.
       </p>
       <p>
         <strong>

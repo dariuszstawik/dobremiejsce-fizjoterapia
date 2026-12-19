@@ -196,6 +196,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/aleksandra-fraczek` (punkt 44)
 
+**Decyzja 19.12.2026 (punkt 92):** wprowadzone – „Uniwersytecie Jagiellońskim”, bez „rzetelne”, nowy akapit 2 (bez „profesjonalizm”, „skutecznie”; „pacjenta” małą literą). Bez zmian (decyzja) – rola „Logopeda Katowice”. Zdjęcie `logopeda-sm.webp` potwierdzone przez klienta.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Rola (H1), tytuł strony | „Logopeda Katowice” | „Logopedka – Katowice” (do decyzji – forma zawodu) |
@@ -497,6 +499,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 89. `/zespol` – opis meta, nowy wstęp bez ocen (zasady KIF), rola osteopatów „Osteopata D.O., fizjoterapeuta” (zgoda klienta).
 - [x] 90. `/kamila-wlodarczyk` – „w pracy zajmuję się głównie…” zamiast „specjalizuję się…” i poprawione literówki (zgoda klienta).
 - [x] 91. `/martyna-cesarczyk` – poprawione literówki w kwalifikacjach (zgoda klienta).
+- [x] 92. `/aleksandra-fraczek` – literówka w nazwie uczelni, wstęp i akapit 2 bez ocen (zasady KIF, zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
