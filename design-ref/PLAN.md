@@ -208,6 +208,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/anna-plaszczyk` (punkt 45)
 
+**Decyzja 19.12.2026 (punkt 93):** wprowadzone – wstęp „w pracy zajmuję się głównie…”, akapit 2 bez ocen, „Metody: …”, „staram się, by ćwiczenia sprawiały dziecku radość”, interpunkcja. Bez zmian (decyzja) – rola i tytuł, zakończenie „Mój cel to…”.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice” | „Fizjoterapeutka dziecięca – Katowice” |
@@ -500,6 +502,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 90. `/kamila-wlodarczyk` – „w pracy zajmuję się głównie…” zamiast „specjalizuję się…” i poprawione literówki (zgoda klienta).
 - [x] 91. `/martyna-cesarczyk` – poprawione literówki w kwalifikacjach (zgoda klienta).
 - [x] 92. `/aleksandra-fraczek` – literówka w nazwie uczelni, wstęp i akapit 2 bez ocen (zasady KIF, zgoda klienta).
+- [x] 93. `/anna-plaszczyk` – wstęp, akapit o metodach i lista „Jak wygląda praca ze mną?” bez ocen i obietnic (zasady KIF), interpunkcja (zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
