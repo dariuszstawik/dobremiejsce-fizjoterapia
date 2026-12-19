@@ -39,18 +39,16 @@ export default function JakubSmistek() {
       photo="/jakub-smistek.webp"
       intro={
         <>
-          Na co dzień pracuje z dziećmi z wadami postawy, wadami stóp, MPD,
-          autyzmem, aspergerem, zespółem Downa oraz zaburzeniami procesów{" "}
+          Na co dzień pracuję z dziećmi z wadami postawy, wadami stóp, MPD,
+          autyzmem, zespołem Aspergera, zespołem Downa oraz zaburzeniami procesów{" "}
           <Link href="/terapia-si-w-katowicach">integracji sensorycznej.</Link>{" "}
-          W swojej pracy łączę różne metody fizjoterapeutyczne aby uzyskać jak
-          najlepsze efekty terapeutyczne. Każdy plan terapii przygotowuje
-          indywidualnie, tak aby był nie tylko skuteczny, ale też ciekawy
-          i motywujący.
+          W pracy łączę różne metody fizjoterapeutyczne. Każdy plan terapii
+          przygotowuję indywidualnie, tak aby był ciekawy i motywujący.
         </>
       }
       qualificationsTitle="Wykształcenie"
       qualifications={[
-        "Absolwent Uniwersytetu Jana Kochanowskiego w Kielcach na Collegium Medicum, kierunek - Fizjoterapia",
+        "Absolwent Uniwersytetu Jana Kochanowskiego w Kielcach na Collegium Medicum, kierunek: fizjoterapia",
       ]}
     >
       <p>
@@ -58,8 +56,8 @@ export default function JakubSmistek() {
         — pełen empatii, cierpliwości i wiary w potencjał każdego dziecka.
         Wierzę, że nawet najmniejsze postępy są wielkimi zwycięstwami, a każdy
         dzień w gabinecie to szansa, by pomóc komuś poczuć się silniejszym. Poza
-        swoją pracą lubie również podróżę górskie, bieganie, taniec, a dla
-        relaksu lubię zanurzyć się w media w świecie fantazy lub grać w gry
+        swoją pracą lubię również podróże górskie, bieganie, taniec, a dla
+        relaksu lubię zanurzyć się w media w świecie fantasy lub grać w gry
         komputerowe.
       </p>
     </SpecialistProfile>

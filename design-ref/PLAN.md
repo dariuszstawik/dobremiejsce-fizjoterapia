@@ -221,6 +221,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/ewelina-roszkowska` (punkt 46)
 
+**Decyzja 19.12.2026:** wszystkie propozycje bez zmian (decyzja klienta).
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice” | „Fizjoterapeutka dziecięca – Katowice” |
@@ -228,6 +230,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Literówka | „terapii wad postawy- pomagam” | „terapii wad postawy – pracuję z dziećmi i młodzieżą ze skoliozami…” |
 
 ### `/jakub-smistek` (punkt 47)
+
+**Decyzja 19.12.2026 (punkt 94):** wprowadzone – 1. osoba („pracuję”, „przygotowuję”), wstęp bez „jak najlepsze efekty” / „skuteczny”, literówki. Bez zmian (decyzja) – akapit „Dla mnie fizjoterapia to…”.
 
 | Gdzie | Jest | Propozycja |
 |---|---|---|
@@ -503,6 +507,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 91. `/martyna-cesarczyk` – poprawione literówki w kwalifikacjach (zgoda klienta).
 - [x] 92. `/aleksandra-fraczek` – literówka w nazwie uczelni, wstęp i akapit 2 bez ocen (zasady KIF, zgoda klienta).
 - [x] 93. `/anna-plaszczyk` – wstęp, akapit o metodach i lista „Jak wygląda praca ze mną?” bez ocen i obietnic (zasady KIF), interpunkcja (zgoda klienta).
+- [x] 94. `/jakub-smistek` – wstęp w 1. osobie i bez obietnic efektu (zasady KIF), literówki (zgoda klienta). Przy okazji zapisana decyzja dla `/ewelina-roszkowska`: bez zmian.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
