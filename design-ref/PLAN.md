@@ -310,6 +310,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/sabina-szober` (punkt 55)
 
+**Decyzja 19.12.2026:** bez zmian (decyzja klienta). Literówki „spectrum”, „Alzhaimer” i doklejony fragment listy usunięte wcześniej przez klienta (commit `94f5bc1`). Logo Logmed z zewnętrznego serwera i osobna rejestracja – zostają.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Wstęp | „Neurologopeda **z wieloletnim doświadczeniem** w zakresie prowadzenia terapii…” | „Neurologopedka. Prowadziła terapię neurologopedyczną w oddziale klinicznym neurologii, laryngologii…” |
@@ -319,6 +321,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Rejestracja | logo Logmed ładowane z serwera logmedporadnie.pl; osobny telefon i Booksy | logo skopiować do `public/` (gdyby zmienili adres, zniknie); ustalić, czy rejestracja do neurologopedów ma być spójna (zob. otwarte kwestie) |
 
 ### `/sebastian-niemczyk` (punkt 56)
+
+**Decyzja 19.12.2026 (punkt 101):** wprowadzone – „fizjoterapię” małą literą, bez „jak najlepiej”, spacje wokół półpauzy w kwalifikacjach. Bez zmian (decyzja) – wstęp („prawdziwa pasja”, „stawiając ich z powrotem na nogi” – opis pracy w szpitalu, nie usługi gabinetu), „efektywna”.
 
 | Gdzie | Jest | Propozycja |
 |---|---|---|
@@ -528,6 +532,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 98. `/katarzyna-gaweda` – literówki, „w pracy zajmuję się głównie…” zamiast „specjalizuję się…”, bez „jak najlepiej” (zgoda klienta).
 - [x] 99. `/michal-handzlik` – wstęp z celem terapii zamiast obietnicy efektu (zasady KIF), literówki w kwalifikacjach (zgoda klienta). Przy okazji zapisana decyzja dla `/katarzyna-loranc`: bez zmian.
 - [x] 100. `/michal-matuszak` – literówka „Flanders International College of Osteopathy” (zgoda klienta).
+- [x] 101. `/sebastian-niemczyk` – literówki i bez „jak najlepiej” (zgoda klienta). Przy okazji zapisana decyzja dla `/sabina-szober`: bez zmian.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

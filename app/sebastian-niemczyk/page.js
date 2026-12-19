@@ -42,7 +42,7 @@ export default function SebastianNiemczyk() {
         "Blizna - terapia kompleksowa 2019",
         "Uszkodzenie więzadła krzyżowego przedniego 2023",
         "Mały sportowiec 2023",
-        "Fizjoterapia w oddziałach intensywnej terapii i intensywnego nadzoru–od tlenoterapii biernej do nieinwazyjnej wentylacji 2023",
+        "Fizjoterapia w oddziałach intensywnej terapii i intensywnego nadzoru – od tlenoterapii biernej do nieinwazyjnej wentylacji 2023",
         "Staw kolanowy - badanie i strategie leczenia 2023",
         "Leczenie operacyjne w ortopedii 2023",
         "Choroba Osgood-Schlattera 2024",
@@ -60,12 +60,12 @@ export default function SebastianNiemczyk() {
         sprawiać radość i być częścią aktywnego, pełnego energii życia.
       </p>
       <p>
-        Studiowałem Fizjoterapię na Akademii Wychowania Fizycznego w Katowicach,
+        Studiowałem fizjoterapię na Akademii Wychowania Fizycznego w Katowicach,
         a od 2017 roku rozwijam się zawodowo, korzystając z różnorodnych szkoleń
         oraz doświadczeń zdobytych w pracy z pacjentami na wielu oddziałach
         szpitalnych. Na co dzień staram się też być na bieżąco – szukam
         nowości, czytam i poszerzam wiedzę z zakresu fizjoterapii, bo wierzę, że
-        tylko dzięki ciągłemu rozwojowi mogę jak najlepiej wspierać swoich
+        tylko dzięki ciągłemu rozwojowi mogę wspierać swoich
         pacjentów.
       </p>
     </SpecialistProfile>
