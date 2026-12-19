@@ -4,7 +4,7 @@ import PageTemplate from "../components/page-template";
 export const metadata = {
   title: "Terapia wad postawy u dzieci Katowice | Dobre Miejsce",
   description:
-    "Profesjonalna terapia wad postawy u dzieci w Katowicach – ćwiczenia korekcyjne, wkładki ortopedyczne",
+    "Terapia wad postawy u dzieci w Katowicach – ocena postawy i stóp, ćwiczenia korekcyjne, wkładki ortopedyczne. Dobre Miejsce, tel. 577 611 464.",
   robots: {
     index: true,
     follow: true,
@@ -13,7 +13,7 @@ export const metadata = {
   openGraph: {
     title: "Terapia wad postawy u dzieci Katowice",
     description:
-      "Profesjonalna terapia wad postawy u dzieci w Katowicach – ćwiczenia korekcyjne, wkładki ortopedyczne",
+      "Terapia wad postawy u dzieci w Katowicach – ocena postawy i stóp, ćwiczenia korekcyjne, wkładki ortopedyczne. Dobre Miejsce, tel. 577 611 464.",
     url: "https://dobremiejsce-fizjoterapia.pl/terapia-wad-postawy-u-dzieci",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
@@ -37,11 +37,11 @@ export default function TerapiaWadPostawyUDzieci() {
           Terapia wad postawy <br /> Katowice
         </>
       }
-      lead="Czy zauważyłeś/aś, że Twoje dziecko często się garbi, ma asymetryczne ramiona lub skarży się na bóle pleców? Te sygnały mogą wskazywać na wady postawy, które - wcześnie wykryte i leczone - można skutecznie skorygować."
+      lead="Czy zauważyłeś/aś, że Twoje dziecko często się garbi, ma asymetryczne ramiona lub skarży się na bóle pleców? Te sygnały mogą wskazywać na wady postawy. Warto je skonsultować z fizjoterapeutą możliwie wcześnie."
       img="/dm7.webp"
       alt="Terapia wad postawy w Katowicach"
       bannerTitle="Rehabilitacja wad postawy Katowice"
-      bannerBody="Nie czekaj, aż wady postawy się pogłębią. Umów się na wizytę diagnostyczną, podczas której ocenimy postawę Twojego dziecka i zaproponujemy odpowiedni plan terapii. W Dobrym Miejscu łączymy profesjonalizm z przyjazną atmosferą, dzięki czemu dzieci chętnie uczestniczą w zajęciach."
+      bannerBody="Umów się na wizytę diagnostyczną, podczas której ocenimy postawę Twojego dziecka i zaproponujemy plan terapii. Ćwiczenia prowadzimy w formie dopasowanej do wieku dziecka."
       imgBottom
     >
       <h2>Dlaczego wady postawy są tak istotnym problemem?</h2>
@@ -58,7 +58,7 @@ export default function TerapiaWadPostawyUDzieci() {
         <li>zmniejszonej wydolności fizycznej</li>
       </ul>
 
-      <h2>Kompleksowa diagnostyka wad postawy</h2>
+      <h2>Diagnostyka wad postawy</h2>
       <p>
         <Link href="/">W Dobrym Miejscu w Katowicach</Link> przeprowadzamy
         szczegółową ocenę postawy ciała dziecka, która obejmuje:
@@ -66,15 +66,14 @@ export default function TerapiaWadPostawyUDzieci() {
       <ul>
         <li>badanie postawy w statyce i podczas ruchu</li>
         <li>analizę rozkładu ciężaru ciała</li>
-        <li>ocenę stóp przy użyciu specjalistycznego podoskopu</li>
+        <li>ocenę stóp na podoskopie</li>
         <li>badanie zakresu ruchomości stawów</li>
-        <li>specjalistyczne testy funkcjonalne</li>
+        <li>testy funkcjonalne</li>
       </ul>
 
-      <h2>Rehabilitacja wad postawy Katowice - jak pomagamy?</h2>
+      <h2>Rehabilitacja wad postawy Katowice – jak wygląda terapia?</h2>
       <p>
-        Nasz program terapeutyczny jest zawsze dostosowany do indywidualnych
-        potrzeb dziecka i może obejmować:
+        Program terapii dostosowujemy do potrzeb dziecka; może obejmować:
       </p>
       <ul>
         <li>ćwiczenia korekcyjne dopasowane do wieku i możliwości</li>
@@ -91,9 +90,8 @@ export default function TerapiaWadPostawyUDzieci() {
         <li>
           dobór indywidualnie dopasowanych{" "}
           <Link href="/wkladki-ortopedyczne-igli-junior">
-            wkładk ortopedycznych IGLI Junior
+            wkładek ortopedycznych
           </Link>
-          ,
         </li>
         <li>program ćwiczeń wzmacniających mięśnie stóp</li>
         <li>porady dotyczące odpowiedniego obuwia</li>

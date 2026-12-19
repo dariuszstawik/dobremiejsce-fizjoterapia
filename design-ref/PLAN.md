@@ -96,6 +96,8 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 
 ### `/terapia-wad-postawy-u-dzieci` (punkt 36)
 
+**Decyzja 19.12.2026 (punkt 86):** wprowadzone – opis meta, wstęp, baner, nagłówki, „Program terapii dostosowujemy…”, podoskop i testy bez „specjalistyczny”, „wkładek ortopedycznych” bez marki (adres linku bez zmian). Bez zmian (decyzja) – oba zdania w „Profilaktyce”, myślnik „siedzącej - przed”.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Opis meta | „**Profesjonalna** terapia wad postawy u dzieci w Katowicach – ćwiczenia korekcyjne, wkładki ortopedyczne” | „Terapia wad postawy u dzieci w Katowicach – ocena postawy i stóp, ćwiczenia korekcyjne, wkładki ortopedyczne. Dobre Miejsce, tel. 577 611 464.” |
@@ -479,6 +481,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 83. Liczba specjalistów 15 (`TEAM_SIZE`) potwierdzona przez klienta – zaktualizowany komentarz w `app/data/home.js` i lista w `ZMIANY-TRESCI.md`.
 - [x] 84. `/diagnostyka-metoda-prechtla` – zmiany treści wg zasad KIF zaakceptowane przez klienta (zob. „Rekomendacje zmian treści”): baner, „Czym jest”, „Co daje badanie?”, „Kto przeprowadza badanie?”, spacja w tytule strony.
 - [x] 85. `/terapia-si-w-katowicach` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, baner, nagłówki, opisy terapeutów, usunięte zakończenie z linkiem do rezerwacji.
+- [x] 86. `/terapia-wad-postawy-u-dzieci` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, wstęp, baner, nagłówki, program terapii, diagnostyka, wkładki bez nazwy marki.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
