@@ -43,6 +43,21 @@ Wynik wyszukiwania fraz z `ZMIANY-TRESCI.md`:
 
 ### 1.1 `osteopatiaDziecica` → `/osteopata-dzieciecy`
 
+**Decyzja 20.12.2026 (punkt 105) – do wklejenia w Contentful (stan treści sprawdzony 19.12.2026, treść wpisu zmieniła się od 25.11):**
+
+1. body, „Bezpieczeństwo przede wszystkim”: „Nasi osteopaci ukończyli wieloletnie kształcenie osteopatyczne.” (zamiast „…profesjonalne… co gwarantuje wysoki poziom wiedzy i umiejętności”).
+2. body, Michał Matuszak: „specjalista z wieloletnim doświadczeniem” – **bez zmian** (spójnie z profilem, punkt 100).
+3. body, Michał Matuszak: „Pracuje m.in. z dziećmi z refluksem, kolkami, asymetriami i opóźnieniami rozwojowymi, a z dorosłymi – z bólami kręgosłupa i głowy, zaburzeniami TMJ oraz dolegliwościami trawiennymi.” (zamiast „Pomaga m.in. przy…”).
+4. body: „Wizyta wkrótce po porodzie pozwala ocenić napięcia w ciele maluszka i w razie potrzeby rozpocząć terapię.”
+5. body, nagłówek: „Osteopatia a fizjoterapia” (bez „– idealne połączenie”).
+6. body: „Obie metody się uzupełniają:”.
+7. body: „Ponieważ nasi specjaliści są jednocześnie osteopatami i fizjoterapeutami, mogą łączyć w terapii techniki osteopatyczne i ćwiczenia fizjoterapeutyczne.”
+8. body, nagłówek „Korzyści z osteopatii” → „Cele terapii osteopatycznej” (lista bez zmian).
+9. bannerBody: „Jeśli masz pytania dotyczące napięć w ciele dziecka, zapraszamy na konsultację osteopatyczną. W Dobrym Miejscu jesteśmy po to, by wspierać Was na każdym kroku tej drogi.”
+10. body, koniec: usunąć dwa puste akapity (jeden ze znakami „__”).
+
+Tabela poniżej – stan z 25.11.2026.
+
 | Pole | Fragment | Prio | Propozycja |
 |---|---|---|---|
 | body | „Nasi osteopaci ukończyli wieloletnie, profesjonalne kształcenie osteopatyczne, co **gwarantuje wysoki poziom wiedzy i umiejętności**.” | A | „Nasi osteopaci ukończyli wieloletnie kształcenie osteopatyczne (Flanders International College of Osteopathy).” |
