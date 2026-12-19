@@ -34,7 +34,7 @@ export default function JuliannaGwozdz() {
       name="Julianna Gwóźdź"
       role="Fizjoterapeuta dziecięcy Katowice"
       photo="/julianna-gwozdz.webp"
-      intro="Jestem magistrem fizjoterapii, absolwentką Śląskiego Uniwersytetu Medycznego w Katowicach oraz studiów podyplomowych przygotowania pedagogicznego. Posiadam 10 letnie doświadczenie w pracy z dziećmi. Od początku swojej pracy zawodowej pracowałam z najmłodszymi pacjentami."
+      intro="Jestem magistrem fizjoterapii, absolwentką Śląskiego Uniwersytetu Medycznego w Katowicach oraz studiów podyplomowych przygotowania pedagogicznego. Posiadam 10-letnie doświadczenie w pracy z dziećmi. Od początku swojej pracy zawodowej pracowałam z najmłodszymi pacjentami."
     >
       <p>
         Jestem terapeutką koncepcji NDT Bobath, której założenia wykorzystuję
@@ -42,7 +42,7 @@ export default function JuliannaGwozdz() {
         każdą terapię planuję w oparciu o najnowsze standardy wiedzy medycznej,
         stawiając bezpieczeństwo pacjenta na pierwszym miejscu. Terapię
         uzupełniam elementami metody PNF, Trójpłaszczyznowej Terapii Manualnej
-        Stóp oraz Tapingu rehabilitacyjnego.
+        Stóp oraz tapingu rehabilitacyjnego.
       </p>
       <p>
         Zajmuję się terapią wcześniaków i niemowląt z grupy ryzyka

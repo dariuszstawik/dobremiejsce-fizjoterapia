@@ -241,6 +241,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/julianna-gwozdz` (punkt 48)
 
+**Decyzja 19.12.2026 (punkt 95):** wprowadzone – „10-letnie”, „tapingu” małą literą. Bez zmian (decyzja) – rola i tytuł, „najnowsze standardy”.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice” | „Fizjoterapeutka dziecięca – Katowice” |
@@ -508,6 +510,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 92. `/aleksandra-fraczek` – literówka w nazwie uczelni, wstęp i akapit 2 bez ocen (zasady KIF, zgoda klienta).
 - [x] 93. `/anna-plaszczyk` – wstęp, akapit o metodach i lista „Jak wygląda praca ze mną?” bez ocen i obietnic (zasady KIF), interpunkcja (zgoda klienta).
 - [x] 94. `/jakub-smistek` – wstęp w 1. osobie i bez obietnic efektu (zasady KIF), literówki (zgoda klienta). Przy okazji zapisana decyzja dla `/ewelina-roszkowska`: bez zmian.
+- [x] 95. `/julianna-gwozdz` – literówki („10-letnie”, „tapingu”), zgoda klienta.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
