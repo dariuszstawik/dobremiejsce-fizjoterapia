@@ -348,6 +348,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/informacje-dla-pacjenta` (punkt 58)
 
+**Decyzja 19.12.2026:** na razie bez zmian (decyzja klienta). Standardy Ochrony Małoletnich i link do pełnego regulaminu – nadal otwarte.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | **Standardy Ochrony Małoletnich** | pozycja była zakomentowana w kodzie (bez pliku) | **ważne:** podmioty pracujące z dziećmi mają obowiązek mieć i opublikować standardy ochrony małoletnich (tzw. ustawa Kamilka, od 15.02.2024, wdrożenie do 15.08.2024) – w wersji pełnej i skróconej dla dzieci. Do sprawdzenia przez gabinet; gdy będzie plik PDF – dodać pozycję do listy |
@@ -357,6 +359,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 | Przyciski | „pobierz” | ewentualnie „pobierz PDF” (czytnik ekranu dostaje już pełną nazwę pliku) |
 
 ### `/kontakt` (punkt 59)
+
+**Decyzja 19.12.2026 (punkt 103):** wprowadzone – etykieta „Dobre Miejsce – fizjoterapia dzieci”. Bez zmian (decyzja) – zapis adresu, informacja o zmianie adresu, adresy e-mail. Alt zdjęcia zmieniony już w punkcie 68.
 
 | Gdzie | Jest | Propozycja |
 |---|---|---|
@@ -536,6 +540,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 100. `/michal-matuszak` – literówka „Flanders International College of Osteopathy” (zgoda klienta).
 - [x] 101. `/sebastian-niemczyk` – literówki i bez „jak najlepiej” (zgoda klienta). Przy okazji zapisana decyzja dla `/sabina-szober`: bez zmian.
 - [x] 102. `/cennik` – pełne nazwiska osteopatów w pozycjach cennika (zgoda klienta).
+- [x] 103. `/kontakt` – etykieta nad H1 „Dobre Miejsce – fizjoterapia dzieci” jak na innych stronach (zgoda klienta). Przy okazji zapisana decyzja dla `/informacje-dla-pacjenta`: na razie bez zmian.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

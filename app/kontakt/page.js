@@ -76,7 +76,7 @@ export default function Kontakt() {
       <section className="bg-white">
         <Container className="grid items-center gap-[clamp(40px,6vw,88px)] pb-section pt-[clamp(32px,4.5vw,56px)] md2:grid-cols-[1fr_minmax(0,420px)]">
           <div className="flex min-w-0 flex-col items-start">
-            <Eyebrow>Dobre Miejsce fizjoterapia dzieci</Eyebrow>
+            <Eyebrow>Dobre Miejsce – fizjoterapia dzieci</Eyebrow>
             <h1 className="mt-2 text-h1-sub text-ink-heading">Kontakt</h1>
 
             <dl className="mt-8 flex w-full flex-col gap-5">
