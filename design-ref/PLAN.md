@@ -374,6 +374,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/polityka-prywatnosci` (punkt 60)
 
+**Decyzja 19.12.2026:** bez zmian (decyzja klienta). Luki w dokumencie (usługi zewnętrzne: GTM, CookieYes, Elfsight, mapa Google; podstawa prawna, kontakt w sprawie danych, prawa) – do przekazania gabinetowi.
+
 Treść prawna – zmiany powinien zatwierdzić gabinet (ewentualnie prawnik / IOD).
 
 | Gdzie | Jest | Propozycja |
@@ -387,6 +389,8 @@ Treść prawna – zmiany powinien zatwierdzić gabinet (ewentualnie prawnik / I
 
 ### `/regulamin-podmiotu-leczniczego` (punkt 61)
 
+**Decyzja 19.12.2026:** bez zmian (decyzja klienta). Pełna treść §8–§15, ceny w załączniku, godziny i link do regulaminu – do ustalenia z gabinetem.
+
 Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 
 | Gdzie | Jest | Propozycja |
@@ -398,6 +402,8 @@ Treść prawna – zmiany zatwierdza kierownik podmiotu leczniczego.
 | Opis meta | brak (dodany tylko tytuł „Regulamin organizacyjny | Dobre Miejsce”) | „Regulamin organizacyjny podmiotu leczniczego Dobre Miejsce Fizjoterapia Dzieci sp. z o.o. w Katowicach.” |
 
 ### `/maintenance` i tryb serwisowy w `middleware.js` (punkt 62)
+
+**Decyzja 19.12.2026 (punkt 104):** wszystkie propozycje wprowadzone – „Przerwa techniczna” / „Strona wróci za chwilę.”, telefon „577 611 464”, przycisk „Umów wizytę online” (Booksy) na `/maintenance` i w HTML trybu serwisowego. Logika middleware bez zmian (sprawdzone: 503 + Retry-After).
 
 | Gdzie | Jest | Propozycja |
 |---|---|---|
@@ -541,6 +547,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 101. `/sebastian-niemczyk` – literówki i bez „jak najlepiej” (zgoda klienta). Przy okazji zapisana decyzja dla `/sabina-szober`: bez zmian.
 - [x] 102. `/cennik` – pełne nazwiska osteopatów w pozycjach cennika (zgoda klienta).
 - [x] 103. `/kontakt` – etykieta nad H1 „Dobre Miejsce – fizjoterapia dzieci” jak na innych stronach (zgoda klienta). Przy okazji zapisana decyzja dla `/informacje-dla-pacjenta`: na razie bez zmian.
+- [x] 104. Tryb serwisowy (`/maintenance`, HTML w `middleware.js`): „Przerwa techniczna”, ujednolicony telefon, link do Booksy (zgoda klienta). Przy okazji zapisane decyzje dla `/polityka-prywatnosci` i `/regulamin-podmiotu-leczniczego`: bez zmian.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

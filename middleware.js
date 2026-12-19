@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { CONTACT } from "./app/data/site";
 
 export function middleware(request) {
   const isMaintenanceMode = process.env.MAINTENANCE_MODE === "true";
@@ -16,7 +17,7 @@ export function middleware(request) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex">
-    <title>Strona w budowie</title>
+    <title>Przerwa techniczna</title>
     <style>
       /* style w pliku – bez zewnętrznych skryptów (kolory i kształty jak na stronie) */
       * { box-sizing: border-box; }
@@ -31,6 +32,9 @@ export function middleware(request) {
       a { color: #1F1B18; font-weight: 600; text-decoration: none; }
       a:hover { color: #C9431A; text-decoration: underline; }
       a:focus-visible { outline: 3px solid #1F1B18; outline-offset: 3px; border-radius: 4px; }
+      .btn { display: inline-flex; align-items: center; min-height: 48px; margin-top: 20px; padding: 0 24px; border-radius: 9999px;
+        background: #C9431A; color: #fff; box-shadow: 0 10px 22px rgba(201,67,26,.22); }
+      .btn:hover { background: #A63610; color: #fff; text-decoration: none; }
       .bar { margin-top: 24px; height: 6px; border-radius: 9999px; background: #FFEFE0; overflow: hidden; }
       .bar span { display: block; width: 66%; height: 100%; margin: 0 auto; border-radius: 9999px; background: #FFCEA0; }
     </style>
@@ -38,11 +42,12 @@ export function middleware(request) {
   <body>
     <main class="card">
       <img class="logo" src="/logo-dm-znak.svg" alt="Dobre Miejsce" width="72" height="72">
-      <h1>Strona w budowie</h1>
+      <h1>Przerwa techniczna</h1>
       <p>
-        Zapraszamy wkrótce!<br>
+        Strona wróci za chwilę.<br>
         <a href="tel:+48577611464">Tel. 577 611 464</a>
       </p>
+      <a class="btn" href="${CONTACT.bookingUrl}">Umów wizytę online</a>
       <div class="bar" aria-hidden="true"><span></span></div>
     </main>
   </body>
