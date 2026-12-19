@@ -34,7 +34,7 @@ export default function KajaSmolenskaOzog() {
       name="Kaja Smoleńska-Ożóg"
       role="Neurologopeda Katowice"
       photo="/kaja-smolenska-ozog.webp"
-      intro="Jestem logopedą, neurologopedą oraz pedagogiem. Doświadczenie zdobyłam pracując w Poradni Logopedycznej w Górnośląskim Centrum Zdrowia, poradniach rehabilitacyjnych oraz licznych placówkach szkolno-przedszkolnych."
+      intro="Jestem logopedą, neurologopedą oraz pedagogiem. Doświadczenie zdobyłam pracując w Poradni Logopedycznej w Górnośląskim Centrum Zdrowia Dziecka, poradniach rehabilitacyjnych oraz licznych placówkach szkolno-przedszkolnych."
     >
       <p>
         W mojej pracy najważniejsze jest dla mnie zdobycie zaufania

@@ -251,6 +251,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/kaja-smolenska-ozog` (punkt 49)
 
+**Decyzja 19.12.2026 (punkt 96):** wprowadzone – „Górnośląskim Centrum Zdrowia Dziecka” (pełna nazwa potwierdzona przez klienta). Bez zmian (decyzja) – rola, „licznych”, formy zawodu we wstępie.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Rola (H1) | „Neurologopeda Katowice” | „Neurologopedka – Katowice” (do decyzji – forma zawodu) |
@@ -511,6 +513,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 93. `/anna-plaszczyk` – wstęp, akapit o metodach i lista „Jak wygląda praca ze mną?” bez ocen i obietnic (zasady KIF), interpunkcja (zgoda klienta).
 - [x] 94. `/jakub-smistek` – wstęp w 1. osobie i bez obietnic efektu (zasady KIF), literówki (zgoda klienta). Przy okazji zapisana decyzja dla `/ewelina-roszkowska`: bez zmian.
 - [x] 95. `/julianna-gwozdz` – literówki („10-letnie”, „tapingu”), zgoda klienta.
+- [x] 96. `/kaja-smolenska-ozog` – pełna nazwa „Górnośląskie Centrum Zdrowia Dziecka” we wstępie (zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
