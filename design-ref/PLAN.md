@@ -281,12 +281,16 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/katarzyna-loranc` (punkt 52)
 
+**Decyzja 19.12.2026:** bez zmian – nazwisko „Katarzyna Gruszecki” potwierdzone (na stronie już poprawne), adres `/katarzyna-loranc` zostaje, wstęp bez zmian.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | **Nazwisko** | na stronie „Katarzyna Gruszecki”, a adres `/katarzyna-loranc`, plik zdjęcia `katarzyna-loranc-sm.webp`, tytuł strony z „Loranc”? | potwierdzić aktualne nazwisko. Jeśli „Gruszecki”: tytuł i opis meta z nowym nazwiskiem; adres może zostać (SEO) albo nowy `/katarzyna-gruszecki` z przekierowaniem 301 ze starego (decyzja) |
 | Wstęp | „…skupiam się na **bezpiecznym** wprowadzaniu ruchu…” | może zostać (opis podejścia) |
 
 ### `/michal-handzlik` (punkt 53)
+
+**Decyzja 19.12.2026 (punkt 99):** wprowadzone – wstęp: „pracuję z dorosłymi, dziećmi i niemowlętami. Celem terapii jest zmniejszenie dolegliwości bólowych i poprawa funkcjonowania ciała w codziennym życiu.” (wariant opisujący cel terapii, nie obietnicę); kwalifikacje – mianownik („Mobilizacja”, „Masaż głęboki”, „Terapia”), bez zbędnego cudzysłowu. Bez zmian (decyzja) – rola, „holistycznym”, nazwisko „Wilieme”, myślniki.
 
 | Gdzie | Jest | Propozycja |
 |---|---|---|
@@ -520,6 +524,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 96. `/kaja-smolenska-ozog` – pełna nazwa „Górnośląskie Centrum Zdrowia Dziecka” we wstępie (zgoda klienta).
 - [x] 97. `/kamila-tomaszkiewicz` – „nieskupianie się”, usunięta emotikona; profil psychologa zostaje (zgoda klienta).
 - [x] 98. `/katarzyna-gaweda` – literówki, „w pracy zajmuję się głównie…” zamiast „specjalizuję się…”, bez „jak najlepiej” (zgoda klienta).
+- [x] 99. `/michal-handzlik` – wstęp z celem terapii zamiast obietnicy efektu (zasady KIF), literówki w kwalifikacjach (zgoda klienta). Przy okazji zapisana decyzja dla `/katarzyna-loranc`: bez zmian.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

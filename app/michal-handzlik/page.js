@@ -42,9 +42,9 @@ export default function MichalHandzlik() {
           W swojej pracy stawiam na uważność, bezpieczeństwo i indywidualne
           podejście do każdego pacjenta. Jako dyplomowany{" "}
           <Link href="/osteopata-dzieciecy">osteopata</Link> i fizjoterapeuta
-          pomagam osobom dorosłym, dzieciom oraz niemowlętom w łagodzeniu bólu,
-          poprawie funkcjonowania ciała i odzyskaniu komfortu w codziennym
-          życiu.
+          pracuję z dorosłymi, dziećmi i niemowlętami. Celem terapii jest
+          zmniejszenie dolegliwości bólowych i poprawa funkcjonowania ciała
+          w codziennym życiu.
         </>
       }
       qualifications={[
@@ -59,11 +59,11 @@ export default function MichalHandzlik() {
         "Suche igłowanie - medyczna akupunktura – moduł I 2020",
         "Terapia manualna wg Standardów IFOMPT 10 modułów zakończonych egzaminem MT I 2016/2019",
         "PNF Basic 2017",
-        "Mobilizacji tkanek miękkich 2014/2015",
+        "Mobilizacja tkanek miękkich 2014/2015",
         "Aktywne i pasywne techniki rozluźniania mięśniowo-powięziowego 2014/2015",
-        "Masażu głębokiego tkanek miękkich 2014/2015",
-        "Terapii punktów spustowych 2014/2015",
-        "Integracja strukturalna w oparciu o łańcuchy mięśniowo-powięziowe” – Kurs podstawowy 2014/2015",
+        "Masaż głęboki tkanek miękkich 2014/2015",
+        "Terapia punktów spustowych 2014/2015",
+        "Integracja strukturalna w oparciu o łańcuchy mięśniowo-powięziowe – kurs podstawowy 2014/2015",
         "Kinesiotaping - kurs podstawowy 2013",
       ]}
     >
