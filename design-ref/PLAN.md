@@ -114,6 +114,8 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 
 ### `/terapia-oddechowa` (punkt 37)
 
+**Decyzja 19.12.2026 (punkt 87):** wprowadzone – opis meta (krótszy), wstęp, baner, opis Kamili Włodarczyk, AFE jako lista celów, nagłówek „Kto prowadzi terapię i jakie metody stosuje?”, „Terapię dostosowujemy…”, „tłumaczymy”, „odpowiadamy na pytania”. Bez zmian (decyzja) – lista „Wczesna interwencja” w sekcji „Dlaczego warto rozpocząć terapię jak najwcześniej?”.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Opis meta i wstęp (ten sam tekst) | „…W Dobrym Miejscu w Katowicach **pomagamy najmłodszym pacjentom oddychać swobodniej i rozwijać się harmonijnie**.” | „…W Dobrym Miejscu w Katowicach prowadzimy terapię oddechową noworodków, niemowląt i małych dzieci.” Opis meta skrócić do ok. 160 znaków, np. „Terapia oddechowa noworodków, niemowląt i małych dzieci w Katowicach – ocena oddychania, techniki manualne, metoda AFE. Dobre Miejsce, tel. 577 611 464.” |
@@ -482,6 +484,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 84. `/diagnostyka-metoda-prechtla` – zmiany treści wg zasad KIF zaakceptowane przez klienta (zob. „Rekomendacje zmian treści”): baner, „Czym jest”, „Co daje badanie?”, „Kto przeprowadza badanie?”, spacja w tytule strony.
 - [x] 85. `/terapia-si-w-katowicach` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, baner, nagłówki, opisy terapeutów, usunięte zakończenie z linkiem do rezerwacji.
 - [x] 86. `/terapia-wad-postawy-u-dzieci` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, wstęp, baner, nagłówki, program terapii, diagnostyka, wkładki bez nazwy marki.
+- [x] 87. `/terapia-oddechowa` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, wstęp, baner, opis terapeutki, metoda AFE, nagłówek, sekcje o terapii i rodzicach.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

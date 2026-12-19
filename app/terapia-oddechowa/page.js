@@ -5,7 +5,7 @@ export const metadata = {
   title:
     "Terapia oddechowa noworodków, niemowląt i małych dzieci | Dobre Miejsce",
   description:
-    "Czy Twoje dziecko ma trudności z oddychaniem, męczy się szybko podczas karmienia lub ma częste infekcje dróg oddechowych? Może to być związane z zaburzeniami mechaniki oddechowej. W Dobrym Miejscu w Katowicach pomagamy najmłodszym pacjentom oddychać swobodniej i rozwijać się harmonijnie.",
+    "Terapia oddechowa noworodków, niemowląt i małych dzieci w Katowicach – ocena oddychania, techniki manualne, metoda AFE. Dobre Miejsce, tel. 577 611 464.",
   robots: {
     index: true,
     follow: true,
@@ -15,7 +15,7 @@ export const metadata = {
     title:
       "Terapia oddechowa noworodków, niemowląt i małych dzieci | Dobre Miejsce",
     description:
-      "Czy Twoje dziecko ma trudności z oddychaniem, męczy się szybko podczas karmienia lub ma częste infekcje dróg oddechowych? Może to być związane z zaburzeniami mechaniki oddechowej. W Dobrym Miejscu w Katowicach pomagamy najmłodszym pacjentom oddychać swobodniej i rozwijać się harmonijnie.",
+      "Terapia oddechowa noworodków, niemowląt i małych dzieci w Katowicach – ocena oddychania, techniki manualne, metoda AFE. Dobre Miejsce, tel. 577 611 464.",
     url: "https://dobremiejsce-fizjoterapia.pl/terapia-oddechowa",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
@@ -35,10 +35,10 @@ export default function TerapiaOddechowa() {
   return (
     <PageTemplate
       title="Terapia oddechowa noworodków, niemowląt i małych dzieci"
-      lead="Czy Twoje dziecko ma trudności z oddychaniem, męczy się szybko podczas karmienia lub ma częste infekcje dróg oddechowych? Może to być związane z zaburzeniami mechaniki oddechowej. W Dobrym Miejscu w Katowicach pomagamy najmłodszym pacjentom oddychać swobodniej i rozwijać się harmonijnie."
+      lead="Czy Twoje dziecko ma trudności z oddychaniem, męczy się szybko podczas karmienia lub ma częste infekcje dróg oddechowych? Może to być związane z zaburzeniami mechaniki oddechowej. W Dobrym Miejscu w Katowicach prowadzimy terapię oddechową noworodków, niemowląt i małych dzieci."
       img="/baby-hero.jpg"
       alt="Terapia oddechowa w Katowicach"
-      bannerBody="Nie czekaj, aż problem się pogłębi — umów się na konsultację oddechową i zadbaj o spokojny, swobodny oddech swojego dziecka."
+      bannerBody="Jeśli masz pytania dotyczące oddychania Twojego dziecka, umów się na konsultację oddechową."
     >
       <h2>Kiedy warto zgłosić się na terapię oddechową?</h2>
       <p>Terapia oddechowa może być pomocna w przypadku dzieci, które:</p>
@@ -60,29 +60,26 @@ export default function TerapiaOddechowa() {
         </li>
       </ul>
 
-      <h2>Jak pomagamy?</h2>
+      <h2>Kto prowadzi terapię i jakie metody stosuje?</h2>
       <p>
         W Dobrym Miejscu terapię oddechową prowadzi{" "}
         <Link href="/kamila-wlodarczyk">Kamila Włodarczyk</Link>,
-        fizjoterapeutka pediatryczna z wieloletnim doświadczeniem w pracy
+        fizjoterapeutka pediatryczna, pracuje
         z noworodkami i niemowlętami, również w warunkach szpitalnych – m.in.
         w Górnośląskim Centrum Zdrowia Dziecka. Podczas terapii wykorzystuje
         m.in. metodę zwiększania przepływu oddechowego AFE (Augmentation Flow
-        Expiration) – nowoczesne i skuteczne podejście, które:
+        Expiration) – technikę, której celem jest:
       </p>
       <ul>
-        <li>wspomaga oczyszczanie dróg oddechowych z zalegającej wydzieliny,</li>
-        <li>poprawia wentylację płuc,</li>
-        <li>reguluje rytm oddechowy,</li>
-        <li>wspiera rozwój prawidłowego toru oddechowego,</li>
-        <li>
-          zwiększa komfort dziecka i wspomaga jego rozwój psychoruchowy.
-        </li>
+        <li>wspomaganie oczyszczania dróg oddechowych z wydzieliny,</li>
+        <li>poprawa wentylacji płuc,</li>
+        <li>regulacja rytmu oddechowego,</li>
+        <li>wspieranie prawidłowego toru oddechowego.</li>
       </ul>
 
       <h2>Na czym polega terapia?</h2>
       <p>
-        Terapia zawsze jest dostosowana indywidualnie do potrzeb dziecka – jego
+        Terapię dostosowujemy do potrzeb dziecka – jego
         wieku, stanu zdrowia oraz historii choroby. Zajęcia przebiegają
         w spokojnej, bezpiecznej atmosferze, z uwzględnieniem komfortu zarówno
         dziecka, jak i rodziców.
@@ -112,8 +109,8 @@ export default function TerapiaOddechowa() {
         z problemami oddechowymi. Dlatego:
       </p>
       <ul>
-        <li>dokładnie tłumaczymy przebieg terapii,</li>
-        <li>odpowiadamy na wszystkie pytania i wątpliwości,</li>
+        <li>tłumaczymy przebieg terapii,</li>
+        <li>odpowiadamy na pytania i wątpliwości,</li>
         <li>
           wspieramy emocjonalnie rodziców, dając im narzędzia do codziennego
           wspierania dziecka.
