@@ -334,6 +334,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/cennik` (punkt 57)
 
+**Decyzja 19.12.2026 (punkt 102):** wprowadzone – pełne nazwiska osteopatów w pozycjach („Terapia osteopatyczna – Michał Matuszak / Michał Handzlik”). Bez zmian (decyzja) – „IGLI”, nazwy kategorii, „Trening personalny dla dzieci i dorosłych”, zapis i literówki, data cennika. Kategorie z pełnymi nazwiskami fizjoterapeutek i „Osteopatia dzieci i dorosłych” – zmienione wcześniej przez klienta (commit `45f060f`). Psycholog w cenniku zostaje.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | **Marka** | „Wykonanie wkładek korekcyjnych **IGLI**” | „Wykonanie wkładek korekcyjnych” (zasada z `CLAUDE.md`; wyszukiwanie „wkładki” dalej zadziała) |
@@ -533,6 +535,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 99. `/michal-handzlik` – wstęp z celem terapii zamiast obietnicy efektu (zasady KIF), literówki w kwalifikacjach (zgoda klienta). Przy okazji zapisana decyzja dla `/katarzyna-loranc`: bez zmian.
 - [x] 100. `/michal-matuszak` – literówka „Flanders International College of Osteopathy” (zgoda klienta).
 - [x] 101. `/sebastian-niemczyk` – literówki i bez „jak najlepiej” (zgoda klienta). Przy okazji zapisana decyzja dla `/sabina-szober`: bez zmian.
+- [x] 102. `/cennik` – pełne nazwiska osteopatów w pozycjach cennika (zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

@@ -166,12 +166,12 @@ const pricelistData = [
     category: "Osteopatia dzieci i dorosłych",
     items: [
       {
-        title: "Terapia Osteopatyczna Michał M.",
+        title: "Terapia osteopatyczna – Michał Matuszak",
         description: "40 min",
         price: "230 zł",
       },
       {
-        title: "Terapia osteopatyczna Michał H.",
+        title: "Terapia osteopatyczna – Michał Handzlik",
         description: "1h",
         price: "250 zł",
       },
