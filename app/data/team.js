@@ -51,13 +51,13 @@ export const TEAM = [
   },
   {
     name: "Michał Matuszak",
-    role: "D.O. Dyplomowany osteopata, fizjoterapeuta",
+    role: "Osteopata D.O., fizjoterapeuta",
     photo: "/michal-matuszak.webp",
     href: "/michal-matuszak",
   },
   {
     name: "Michał Handzlik",
-    role: "D.O. Dyplomowany osteopata, fizjoterapeuta",
+    role: "Osteopata D.O., fizjoterapeuta",
     photo: "/michal-handzlik.webp",
     href: "/michal-handzlik",
   },

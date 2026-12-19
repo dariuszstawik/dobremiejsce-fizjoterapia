@@ -8,8 +8,12 @@ import { TEAM } from "../data/team";
 
 export const metadata = {
   title: "Nasz zespół | Dobre Miejsce",
+  description:
+    "Zespół Dobrego Miejsca w Katowicach: fizjoterapeutki i fizjoterapeuci dziecięcy, osteopaci, neurologopedki, logopedka, terapeuta SI, psycholog i trenerka personalna.",
   openGraph: {
     title: "Nasz zespół | Dobre Miejsce",
+    description:
+      "Zespół Dobrego Miejsca w Katowicach: fizjoterapeutki i fizjoterapeuci dziecięcy, osteopaci, neurologopedki, logopedka, terapeuta SI, psycholog i trenerka personalna.",
     url: "https://dobremiejsce-fizjoterapia.pl/zespol",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
@@ -39,7 +43,7 @@ export default function Zespol() {
     <PageTemplate
       isTeamPage
       title="Nasz zespół"
-      lead="W Dobrym Miejscu najważniejsze są dzieci i ich potrzeby – dlatego tworzymy zespół specjalistów, którzy łączą wiedzę, doświadczenie i ogromne serce do pracy z najmłodszymi. Każdy z nas ma swoją specjalizację, ale wspólnie dążymy do jednego celu: wspierać rozwój dziecka w bezpiecznej, pełnej ciepła atmosferze, w której ruch staje się źródłem zdrowia i radości."
+      lead="W Dobrym Miejscu pracują fizjoterapeuci dziecięcy, osteopaci, neurologopedki, logopedka, terapeuta integracji sensorycznej, psycholog i trenerka personalna. Każda osoba zajmuje się innym obszarem pracy z dziećmi, a w razie potrzeby konsultujemy się ze sobą."
     >
       <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4">
         {TEAM.map((person) => (

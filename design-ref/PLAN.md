@@ -148,6 +148,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/zespol` (punkt 40)
 
+**Decyzja 19.12.2026 (punkt 89):** wprowadzone – opis meta, wstęp, „Osteopata D.O., fizjoterapeuta”. Bez zmian (decyzja) – role „Fizjoterapeuta dziecięcy”, „Neurologopeda”, „Logopeda”. Potwierdzone przez klienta: nazwisko „Katarzyna Gruszecki” aktualne; psycholog (Kamila Tomaszkiewicz) zostaje na liście zespołu.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Opis meta | brak (strona dziedziczy ogólny opis z layoutu); dodany tylko tytuł „Nasz zespół \| Dobre Miejsce” | „Zespół Dobrego Miejsca w Katowicach: fizjoterapeutki i fizjoterapeuci dziecięcy, osteopaci, neurologopedki, logopedka, terapeuta SI, psycholog i trenerka personalna.” |
@@ -488,6 +490,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 86. `/terapia-wad-postawy-u-dzieci` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, wstęp, baner, nagłówki, program terapii, diagnostyka, wkładki bez nazwy marki.
 - [x] 87. `/terapia-oddechowa` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, wstęp, baner, opis terapeutki, metoda AFE, nagłówek, sekcje o terapii i rodzicach.
 - [x] 88. `/wkladki-ortopedyczne-igli-junior` – treść bez nazwy marki i ocen (zasady KIF, zgoda klienta): tytuł, H1, opis meta, wstęp, baner, alt, nagłówki; usunięte sekcje reklamowe. Adres URL bez zmian.
+- [x] 89. `/zespol` – opis meta, nowy wstęp bez ocen (zasady KIF), rola osteopatów „Osteopata D.O., fizjoterapeuta” (zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
