@@ -129,6 +129,8 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 
 ### `/wkladki-ortopedyczne-igli-junior` (punkt 38)
 
+**Decyzja 19.12.2026 (punkt 88):** wszystkie propozycje wprowadzone; sekcje „Co wyróżnia wkładki…” i „Wybierz najlepsze…” usunięte. Z listy „Wkładki stosujemy razem z:” pominięty punkt „noszeniem wkładek ortopedycznych” (powtórzenie). Adres URL i nazwa pliku zdjęcia bez zmian.
+
 Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw marek („wkładki ortopedyczne”). Adres URL zostaje (SEO/Google Ads); zmienić można tytuł, H1, treść i nazwę obrazu w opisie. Strona w obecnej formie ma charakter reklamy produktu – do decyzji, czy ją przepisać na opis usługi „dobór wkładek ortopedycznych”.
 
 | Gdzie | Jest | Propozycja |
@@ -485,6 +487,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 85. `/terapia-si-w-katowicach` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, baner, nagłówki, opisy terapeutów, usunięte zakończenie z linkiem do rezerwacji.
 - [x] 86. `/terapia-wad-postawy-u-dzieci` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, wstęp, baner, nagłówki, program terapii, diagnostyka, wkładki bez nazwy marki.
 - [x] 87. `/terapia-oddechowa` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, wstęp, baner, opis terapeutki, metoda AFE, nagłówek, sekcje o terapii i rodzicach.
+- [x] 88. `/wkladki-ortopedyczne-igli-junior` – treść bez nazwy marki i ocen (zasady KIF, zgoda klienta): tytuł, H1, opis meta, wstęp, baner, alt, nagłówki; usunięte sekcje reklamowe. Adres URL bez zmian.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
