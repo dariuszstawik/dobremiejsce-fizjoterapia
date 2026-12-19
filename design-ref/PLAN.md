@@ -173,6 +173,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/martyna-cesarczyk` (punkt 42)
 
+**Decyzja 19.12.2026 (punkt 91):** wprowadzone – literówki w kwalifikacjach („słabowzroczności”, „Guzzetta”, „Hammersmith Infant Neurological Examination”, półpauzy w „GTS – Stopa Dziecka – …”). Bez zmian (decyzja) – rola i tytuł, „pasjonuje mnie”, kurs „Igli MEDI” (nazwa kwalifikacji). Nazwa „Centrum Intensywnej Terapii Olinek” potwierdzona.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice”, „…fizjoterapeuta dzieci w Katowicach” | „Fizjoterapeutka dziecięca – Katowice” |
@@ -494,6 +496,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 88. `/wkladki-ortopedyczne-igli-junior` – treść bez nazwy marki i ocen (zasady KIF, zgoda klienta): tytuł, H1, opis meta, wstęp, baner, alt, nagłówki; usunięte sekcje reklamowe. Adres URL bez zmian.
 - [x] 89. `/zespol` – opis meta, nowy wstęp bez ocen (zasady KIF), rola osteopatów „Osteopata D.O., fizjoterapeuta” (zgoda klienta).
 - [x] 90. `/kamila-wlodarczyk` – „w pracy zajmuję się głównie…” zamiast „specjalizuję się…” i poprawione literówki (zgoda klienta).
+- [x] 91. `/martyna-cesarczyk` – poprawione literówki w kwalifikacjach (zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
