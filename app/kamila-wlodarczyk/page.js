@@ -36,7 +36,7 @@ export default function KamilaWlodarczyk() {
       role="Fizjoterapeuta dziecięcy Katowice"
       photo="/kamila-wlodarczyk.png"
       email="kamilawlodarczyk.med@gmail.com"
-      intro="Jestem absolwentką Śląskiego Uniwersytetu Medycznego. Od 2016 roku zajmuję się fizjoterapią pediatryczną. Terapię neurorozwojową niemowląt prowadzę wg. metody NDT-Bobath. Pracuję również ze starszymi dziećmi z wadami postawy ciała, natomiast specjalizuję się w diagnozie rozwojowej oraz terapii noworodków i dzieci do pierwszego roku życia."
+      intro="Jestem absolwentką Śląskiego Uniwersytetu Medycznego. Od 2016 roku zajmuję się fizjoterapią pediatryczną. Terapię neurorozwojową niemowląt prowadzę wg metody NDT-Bobath. Pracuję również ze starszymi dziećmi z wadami postawy ciała, natomiast w pracy zajmuję się głównie diagnozą rozwojową oraz terapią noworodków i dzieci do pierwszego roku życia."
       qualifications={[
         "PNF kurs podstawowy (PNF Basic course) 2017",
         "NDT-Bobath dla dzieci (EBTA) 2018",
@@ -61,8 +61,8 @@ export default function KamilaWlodarczyk() {
       </p>
       <p>
         Pasja zawodowa zaprowadziła mnie do wyjątkowego porozumienia
-        z najmniejszymi pacjentami-jedną z moich misji jest pomoc noworodkom
-        i ich Rodzinom w adaptacji do nowego Świata- również tego po wyjściu
+        z najmniejszymi pacjentami – jedną z moich misji jest pomoc noworodkom
+        i ich rodzinom w adaptacji do nowego świata – również tego po wyjściu
         z Oddziału Intensywnej Terapii. Podczas pracy terapeutycznej szczególnie
         ważna jest dla mnie indywidualność każdego dziecka i to na jej bazie
         buduję diagnozę i terapię.

@@ -161,6 +161,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/kamila-wlodarczyk` (punkt 41)
 
+**Decyzja 19.12.2026 (punkt 90):** wprowadzone – „w pracy zajmuję się głównie…” zamiast „specjalizuję się…”, literówki („wg”, półpauzy, „rodzinom”, „świata”). Bez zmian (decyzja) – rola i tytuł strony, akapit „Pasja zawodowa…”. Szpital Miejski w Rudzie Śląskiej potwierdzony (punkt 82).
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice”, „…fizjoterapeuta dzieci w Katowicach” | „Fizjoterapeutka dziecięca – Katowice” |
@@ -491,6 +493,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 87. `/terapia-oddechowa` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, wstęp, baner, opis terapeutki, metoda AFE, nagłówek, sekcje o terapii i rodzicach.
 - [x] 88. `/wkladki-ortopedyczne-igli-junior` – treść bez nazwy marki i ocen (zasady KIF, zgoda klienta): tytuł, H1, opis meta, wstęp, baner, alt, nagłówki; usunięte sekcje reklamowe. Adres URL bez zmian.
 - [x] 89. `/zespol` – opis meta, nowy wstęp bez ocen (zasady KIF), rola osteopatów „Osteopata D.O., fizjoterapeuta” (zgoda klienta).
+- [x] 90. `/kamila-wlodarczyk` – „w pracy zajmuję się głównie…” zamiast „specjalizuję się…” i poprawione literówki (zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
