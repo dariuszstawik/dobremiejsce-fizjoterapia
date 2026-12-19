@@ -35,7 +35,7 @@ export default function KatarzynaGaweda() {
       name="Katarzyna Gawęda"
       role="Fizjoterapeuta dziecięcy Katowice"
       photo="/katarzyna-gaweda-sm.webp"
-      intro="Jestem absolwentką kierunku fizjoterapii Śląskiego Uniwersytetu Medycznego w Katowicach, oraz studiów podyplomowych na kierunku pedagigika."
+      intro="Jestem absolwentką kierunku fizjoterapii Śląskiego Uniwersytetu Medycznego w Katowicach oraz studiów podyplomowych na kierunku pedagogika."
       qualifications={[
         "NDT Bobath Basic dla dzieci 2021/2022 (EBTA)",
         "Kurs diagnozy i terapii Integracji Sensorycznej I i II stopień 2019/2020",
@@ -45,7 +45,7 @@ export default function KatarzynaGaweda() {
         "Kurs Terapia oddechowa 2018",
         "Kurs Analiza rozwoju ruchowego dziecka w pierwszym roku życia 2017",
         "Kurs Diagnostyka i podstawowe zasady leczenia zachowawczego skolioz idiopatycznych 2019",
-        "Kurs Babywork - Rozluźnianie mięśniowo - powięziowe w pediatrii 2022",
+        "Kurs Babywork – Rozluźnianie mięśniowo-powięziowe w pediatrii 2022",
         "Elastyczny Terapeutyczny Taping w pediatrii 2021",
       ]}
     >
@@ -57,13 +57,13 @@ export default function KatarzynaGaweda() {
         i szkolnych w wielu placówkach pedagogicznych.
       </p>
       <p>
-        Specjalizuję się w pracy z niemowlętami. Z uwagi na to, że sama jestem
-        mamą wiem jak ważne jest poczucie bezpieczeństwa dziecka i rodzica
+        W pracy zajmuję się głównie niemowlętami. Z uwagi na to, że sama jestem
+        mamą, wiem, jak ważne jest poczucie bezpieczeństwa dziecka i rodzica
         podczas terapii.
       </p>
       <p>
-        Staram się dostosowywać swoją wiedzę z różnych dziedzin, aby móc jak
-        najlepiej otoczyć indywidualną opieką każdego pacjenta. Mam
+        Staram się dostosowywać swoją wiedzę z różnych dziedzin, aby otoczyć
+        indywidualną opieką każdego pacjenta. Mam
         doświadczenie w pracy z dziećmi z wadami postawy ciała, dziećmi
         autystycznymi, i z zaburzeniami integracji sensorycznej.
       </p>

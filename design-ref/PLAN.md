@@ -270,6 +270,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/katarzyna-gaweda` (punkt 51)
 
+**Decyzja 19.12.2026 (punkt 98):** wprowadzone – literówki we wstępie i w kursie Babywork, „W pracy zajmuję się głównie niemowlętami”, przecinki, bez „jak najlepiej”. Bez zmian (decyzja) – rola i tytuł.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Rola (H1), tytuł strony | „Fizjoterapeuta dziecięcy Katowice” | „Fizjoterapeutka dziecięca – Katowice” |
@@ -517,6 +519,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 95. `/julianna-gwozdz` – literówki („10-letnie”, „tapingu”), zgoda klienta.
 - [x] 96. `/kaja-smolenska-ozog` – pełna nazwa „Górnośląskie Centrum Zdrowia Dziecka” we wstępie (zgoda klienta).
 - [x] 97. `/kamila-tomaszkiewicz` – „nieskupianie się”, usunięta emotikona; profil psychologa zostaje (zgoda klienta).
+- [x] 98. `/katarzyna-gaweda` – literówki, „w pracy zajmuję się głównie…” zamiast „specjalizuję się…”, bez „jak najlepiej” (zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
