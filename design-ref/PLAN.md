@@ -301,6 +301,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/michal-matuszak` (punkt 54)
 
+**Decyzja 19.12.2026 (punkt 100):** wprowadzona tylko literówka „Osteopathy”. Bez zmian (decyzja) – „specjalista z wieloletnim doświadczeniem”, „kompleksową”, „leczę”.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Wstęp | „Absolwent Flanders International College of **Osteophaty**, **specjalista z wieloletnim doświadczeniem**.” | „Absolwent Flanders International College of Osteopathy.” (literówka + ocena) |
@@ -525,6 +527,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 97. `/kamila-tomaszkiewicz` – „nieskupianie się”, usunięta emotikona; profil psychologa zostaje (zgoda klienta).
 - [x] 98. `/katarzyna-gaweda` – literówki, „w pracy zajmuję się głównie…” zamiast „specjalizuję się…”, bez „jak najlepiej” (zgoda klienta).
 - [x] 99. `/michal-handzlik` – wstęp z celem terapii zamiast obietnicy efektu (zasady KIF), literówki w kwalifikacjach (zgoda klienta). Przy okazji zapisana decyzja dla `/katarzyna-loranc`: bez zmian.
+- [x] 100. `/michal-matuszak` – literówka „Flanders International College of Osteopathy” (zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

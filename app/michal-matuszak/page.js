@@ -37,7 +37,7 @@ export default function MichalMatuszak() {
       name="Michał Matuszak D.O."
       role="Osteopata i fizjoterapeuta dziecięcy Katowice"
       photo="/michal-matuszak.webp"
-      intro="Absolwent Flanders International College of Osteophaty, specjalista z wieloletnim doświadczeniem."
+      intro="Absolwent Flanders International College of Osteopathy, specjalista z wieloletnim doświadczeniem."
     >
       <p>
         Pracuję w oparciu o trzy filary{" "}
