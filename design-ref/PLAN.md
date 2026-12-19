@@ -60,6 +60,8 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 
 ### `/diagnostyka-metoda-prechtla` (punkt 34)
 
+**Decyzja 19.12.2026 (punkt 84):** wprowadzone – tytuł strony (spacja), baner, „Czym jest”, „Co daje badanie?”, „Kto przeprowadza badanie?”. Bez zmian (decyzja) – opis meta, H1, wstęp, „Przyglądamy się dokładnie”, „Kiedy wykonujemy badanie?” (merytoryka).
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Tytuł strony (`title`, og) | „Diagnostyka metodą Prechtla Katowice**\|** Dobre Miejsce” | „…Katowice \| Dobre Miejsce” (brak spacji) |
@@ -473,6 +475,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 81. O nas – „Jak do nas trafić”: usunięta pozycja „Godziny otwarcia” (placeholder) wraz ze stałą `OPENING_HOURS` – decyzja.
 - [x] 82. Strona główna – notki założycielek (Kamila Włodarczyk, Martyna Cesarczyk): treść poprawiona przez klienta, usunięte placeholdery `[sprawdzić]` / `[uzupełnić]`. Podtytuły („specjalizuje się w…”) bez zmian.
 - [x] 83. Liczba specjalistów 15 (`TEAM_SIZE`) potwierdzona przez klienta – zaktualizowany komentarz w `app/data/home.js` i lista w `ZMIANY-TRESCI.md`.
+- [x] 84. `/diagnostyka-metoda-prechtla` – zmiany treści wg zasad KIF zaakceptowane przez klienta (zob. „Rekomendacje zmian treści”): baner, „Czym jest”, „Co daje badanie?”, „Kto przeprowadza badanie?”, spacja w tytule strony.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

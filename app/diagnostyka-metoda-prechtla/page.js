@@ -1,7 +1,7 @@
 import PageTemplate from "../components/page-template";
 
 export const metadata = {
-  title: "Diagnostyka metodą Prechtla Katowice| Dobre Miejsce",
+  title: "Diagnostyka metodą Prechtla Katowice | Dobre Miejsce",
   description:
     "Specjalistyczna diagnostyka rozwoju niemowląt metodą Prechtla w Katowicach. Wczesne wykrywanie zaburzeń rozwojowych u wcześniaków i noworodków.",
   robots: {
@@ -10,7 +10,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Diagnostyka metodą Prechtla Katowice| Dobre Miejsce",
+    title: "Diagnostyka metodą Prechtla Katowice | Dobre Miejsce",
     description:
       "Specjalistyczna diagnostyka rozwoju niemowląt metodą Prechtla w Katowicach. Wczesne wykrywanie zaburzeń rozwojowych u wcześniaków i noworodków.",
     url: "https://dobremiejsce-fizjoterapia.pl/diagnostyka-metoda-prechtla",
@@ -40,13 +40,13 @@ export default function DiagnostykaMetodaPrechtla() {
       lead="Czy wiesz, że już w pierwszych miesiącach życia możemy ocenić, czy rozwój Twojego maluszka przebiega prawidłowo? Diagnostyka metodą Prechtla to delikatne i precyzyjne narzędzie, które pomaga nam w tym zadaniu."
       img="/baby-hero.jpg"
       alt="Diagnostyka metodą Prechtla w Katowicach"
-      bannerBody="Nie czekaj - zadbaj o rozwój swojego maluszka już dziś. Umów się na badanie metodą Prechtla w Katowicach i zyskaj pewność, że rozwój Twojego dziecka jest pod najlepszą opieką."
+      bannerBody="Jeśli masz pytania dotyczące rozwoju ruchowego Twojego niemowlęcia, umów się na badanie metodą Prechtla. Po badaniu omówimy z Tobą wyniki i ewentualne dalsze kroki."
     >
       <h2>Czym jest metoda Prechtla?</h2>
       <p>
-        To specjalistyczne badanie, które pozwala nam obserwować naturalne ruchy
-        dziecka - bez dotykania go czy wymuszania jakichkolwiek zachowań. Jest
-        szczególnie cenne dla:
+        To badanie, które polega na obserwacji naturalnych ruchów
+        dziecka - bez dotykania go czy wymuszania jakichkolwiek zachowań.
+        Wykonuje się je szczególnie u:
       </p>
       <ul>
         <li>wcześniaków</li>
@@ -78,12 +78,12 @@ export default function DiagnostykaMetodaPrechtla() {
         <li>naturalny przebieg sekwencji ruchowych</li>
       </ul>
 
-      <h2>Dlaczego warto wykonać badanie?</h2>
+      <h2>Co daje badanie?</h2>
       <p>Diagnostyka metodą Prechtla:</p>
       <ul>
-        <li>jest całkowicie bezpieczna i nieinwazyjna</li>
-        <li>pozwala wcześnie wykryć ewentualne trudności rozwojowe</li>
-        <li>umożliwia szybkie rozpoczęcie odpowiedniej terapii</li>
+        <li>jest nieinwazyjna – polega na obserwacji dziecka</li>
+        <li>pozwala wcześnie zauważyć ewentualne trudności rozwojowe</li>
+        <li>w razie potrzeby pozwala wcześnie rozpocząć terapię</li>
         <li>daje wskazówki do dalszej pracy z dzieckiem</li>
         <li>pomaga monitorować postępy rozwoju</li>
       </ul>
@@ -105,12 +105,11 @@ export default function DiagnostykaMetodaPrechtla() {
         <li>udzielamy wskazówek do pracy w domu</li>
       </ul>
 
-      <h2>Diagnostyka Prechtla w Katowicach: profesjonalne wsparcie</h2>
+      <h2>Kto przeprowadza badanie?</h2>
       <p>
         W Dobrym Miejscu w Katowicach badanie przeprowadzają certyfikowani
-        specjaliści z wieloletnim doświadczeniem w pracy z najmłodszymi
-        pacjentami. Rozumiemy, jak ważna jest wczesna diagnostyka, dlatego dbamy
-        o spokojną, przyjazną atmosferę podczas badania.
+        fizjoterapeuci, którzy na co dzień pracują z najmłodszymi pacjentami.
+        Dbamy o spokojną atmosferę podczas badania.
       </p>
     </PageTemplate>
   );
