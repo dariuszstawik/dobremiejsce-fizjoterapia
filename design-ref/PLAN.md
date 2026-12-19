@@ -261,6 +261,8 @@ Cała strona jest opisem produktu konkretnej marki – wg `CLAUDE.md` bez nazw m
 
 ### `/kamila-tomaszkiewicz` (punkt 50)
 
+**Decyzja 19.12.2026 (punkt 97):** profil zostaje (potwierdzone przez klienta). Wprowadzone – „nieskupianie się”, bez emotikony.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Cała strona | profil psychologa | strona główna wg makiety nie wspomina psychologa – do decyzji, czy profil zostaje (zob. `RAPORT-CONTENTFUL.md`, 1.5) |
@@ -514,6 +516,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 94. `/jakub-smistek` – wstęp w 1. osobie i bez obietnic efektu (zasady KIF), literówki (zgoda klienta). Przy okazji zapisana decyzja dla `/ewelina-roszkowska`: bez zmian.
 - [x] 95. `/julianna-gwozdz` – literówki („10-letnie”, „tapingu”), zgoda klienta.
 - [x] 96. `/kaja-smolenska-ozog` – pełna nazwa „Górnośląskie Centrum Zdrowia Dziecka” we wstępie (zgoda klienta).
+- [x] 97. `/kamila-tomaszkiewicz` – „nieskupianie się”, usunięta emotikona; profil psychologa zostaje (zgoda klienta).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

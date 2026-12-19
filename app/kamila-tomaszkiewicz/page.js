@@ -40,9 +40,9 @@ export default function KamilaTomaszkiewicz() {
       <p>
         W mojej pracy najważniejsza dla mnie jest dobra relacja z osobami,
         które zwracają się do mnie po wsparcie, interdyscyplinarne podejście,
-        zwracanie uwagi na mocne strony, nie skupianie się tylko na trudnościach
+        zwracanie uwagi na mocne strony, nieskupianie się tylko na trudnościach
         i deficytach, a także wiara w to, że warto szukać rozwiązań dla
-        wszelkich problemów i dbać o jakość życia swoją i swoich bliskich :)
+        wszelkich problemów i dbać o jakość życia swoją i swoich bliskich.
       </p>
     </SpecialistProfile>
   );
