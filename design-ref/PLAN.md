@@ -77,6 +77,8 @@ Od punktu 34 treść przenoszona ze starej strony zostaje **bez zmian** (tylko z
 
 ### `/terapia-si-w-katowicach` (punkt 35)
 
+**Decyzja 19.12.2026 (punkt 85):** wprowadzone – opis meta, baner („Po diagnozie omówimy z Tobą wyniki i plan terapii.”), nagłówki, „ćwiczymy”, „odpowiadamy na pytania”, „Kto prowadzi terapię SI?”, opisy Martyny i Jakuba; zakończenie („Wierzymy…” + link „Umów wizytę…”) usunięte w całości. Bez zmian (decyzja) – myślniki. Nazwa „Centrum Intensywnej Terapii Olinek” potwierdzona.
+
 | Gdzie | Jest | Propozycja |
 |---|---|---|
 | Opis meta | „…Certyfikowani terapeuci SI Martyna Cesarczyk i Jakub Śmistek **pomogą Twojemu dziecku**. Umów wizytę!” | „Diagnoza i terapia integracji sensorycznej w Katowicach. Prowadzą certyfikowani terapeuci SI: Martyna Cesarczyk i Jakub Śmistek. Dobre Miejsce, tel. 577 611 464.” |
@@ -476,6 +478,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 82. Strona główna – notki założycielek (Kamila Włodarczyk, Martyna Cesarczyk): treść poprawiona przez klienta, usunięte placeholdery `[sprawdzić]` / `[uzupełnić]`. Podtytuły („specjalizuje się w…”) bez zmian.
 - [x] 83. Liczba specjalistów 15 (`TEAM_SIZE`) potwierdzona przez klienta – zaktualizowany komentarz w `app/data/home.js` i lista w `ZMIANY-TRESCI.md`.
 - [x] 84. `/diagnostyka-metoda-prechtla` – zmiany treści wg zasad KIF zaakceptowane przez klienta (zob. „Rekomendacje zmian treści”): baner, „Czym jest”, „Co daje badanie?”, „Kto przeprowadza badanie?”, spacja w tytule strony.
+- [x] 85. `/terapia-si-w-katowicach` – zmiany treści wg zasad KIF zaakceptowane przez klienta: opis meta, baner, nagłówki, opisy terapeutów, usunięte zakończenie z linkiem do rezerwacji.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
