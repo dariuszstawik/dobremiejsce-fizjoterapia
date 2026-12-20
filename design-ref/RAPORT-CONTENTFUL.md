@@ -70,6 +70,20 @@ Tabela poniżej – stan z 25.11.2026.
 
 ### 1.2 `neurologopeda` → `/neurologopeda-katowice`
 
+**Decyzja 20.12.2026 (punkt 106) – do wklejenia w Contentful (stan sprawdzony 19.12.2026; klient wprowadza zmiany):**
+
+1. lead: „Kiedy mowa dziecka niepokoi, gdy karmienie sprawia trudności albo diagnoza rodzi więcej pytań niż odpowiedzi — warto skonsultować się z neurologopedą.”
+2. body, Sabina Szober: „…to neurologopedka. Przez lata pracowała na oddziałach…” (bez „z bogatym doświadczeniem klinicznym”).
+3. body, Sabina Szober: „Do każdego pacjenta podchodzi indywidualnie — z uwagą i spokojem.” (bez „który pozwala poczuć się w dobrych rękach”).
+4. body: „Obie podchodzą do pacjenta całościowo i z uwagą.” (bez „tak, by każdy poczuł się w dobrych rękach”).
+5. bannerBody, akapit 1: „…Skontaktuj się z nami, a razem ustalimy dalsze kroki.”
+6. bannerBody, akapit 1: „Wczesna interwencja neurologopedyczna ma ogromne znaczenie…” – może zostać (informacja ogólna); ewentualnie bez „ogromne”.
+7. bannerBody, akapit 2: „W przypadku pacjenta dorosłego warto zgłosić się do neurologopedy możliwie wcześnie po zachorowaniu.”
+
+Bez zmian (spójnie z profilami): „Nauczyciel akademicki” (Sabina Szober), „licznych placówek” (Kaja Smoleńska-Ożóg).
+
+Tabela poniżej – stan z 25.11.2026.
+
 | Pole | Fragment | Prio | Propozycja |
 |---|---|---|---|
 | lead | „…potrzebne jest wsparcie kogoś z **prawdziwym doświadczeniem i wiedzą**.” | A | „…warto skonsultować się z neurologopedą.” |

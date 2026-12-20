@@ -549,6 +549,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 103. `/kontakt` – etykieta nad H1 „Dobre Miejsce – fizjoterapia dzieci” jak na innych stronach (zgoda klienta). Przy okazji zapisana decyzja dla `/informacje-dla-pacjenta`: na razie bez zmian.
 - [x] 104. Tryb serwisowy (`/maintenance`, HTML w `middleware.js`): „Przerwa techniczna”, ujednolicony telefon, link do Booksy (zgoda klienta). Przy okazji zapisane decyzje dla `/polityka-prywatnosci` i `/regulamin-podmiotu-leczniczego`: bez zmian.
 - [x] 105. Contentful – `/osteopata-dzieciecy`: decyzje klienta i teksty do wklejenia zapisane w `RAPORT-CONTENTFUL.md` (w kodzie bez zmian).
+- [x] 106. Contentful – `/neurologopeda-katowice`: decyzje klienta i teksty do wklejenia zapisane w `RAPORT-CONTENTFUL.md` (w kodzie bez zmian).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
