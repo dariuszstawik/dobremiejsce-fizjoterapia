@@ -194,6 +194,8 @@ To wpis z największą liczbą sformułowań do poprawy.
 - `czy-kazdy-wczesniak-wymaga-rehabilitacji`: „W Dobrym Miejscu zajmujemy się…”, usunięte „wyjątkowe zrozumienie”, „podjąć decyzje”. Bez zmian (decyzja) – „Badania naukowe i nasze doświadczenie w Dobrym Miejscu pokazują…”.
 - `czy-zaburzenia-si-da-sie-wyleczyc`: „…można je wspomagać i niwelować ich wpływ…”, „Od czego zależy przebieg terapii?”, „Zanim odpowiemy”.
 
+**Część 2 (punkt 113, build 20.12.2026):** wprowadzone – `dlaczego-moje-dziecko-gryzie…` („zaproponujemy metody wsparcia”), `co-rodzic-powinien-wiedziec…` („…są ważną częścią powrotu dziecka do aktywności”), `kiedy-warto-zglosic-sie-z-dwulatkiem…` („wyraz troski”). Bez zmian – `moje-dziecko-chodzi-na-palcach…` („im szybciej zareagujemy…”), `zaburzenia-napiecia…` („tym lepsze efekty możemy osiągnąć”). **Niewidoczne w buildzie (do potwierdzenia: decyzja czy brak publikacji):** `witamy-na-blogu` („profesjonalnego wsparcia”), `moje-dziecko-jeszcze-nie-chodzi…` („skuteczne rozwiązanie”, „doskonale rozumiemy”), `zaburzenia-napiecia…` („może znacząco pomóc”).
+
 Pole `lead` wpisu bloga jest też opisem strony dla Google, więc jego poprawka zmienia jednocześnie opis w wynikach wyszukiwania.
 
 | Wpis (slug) | Pole | Fragment | Prio | Propozycja |

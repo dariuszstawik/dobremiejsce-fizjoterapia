@@ -556,6 +556,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 110. Contentful – `/trener-personalny-dla-dzieci`: decyzje zapisane w `RAPORT-CONTENTFUL.md`, kontrola zmian w buildzie.
 - [x] 111. Contentful – `/trening-personalny-dla-kobiet-w-ciazy-i-po-porodzie`: decyzje zapisane w `RAPORT-CONTENTFUL.md`, wszystkie zmiany widoczne w buildzie.
 - [x] 112. Contentful – blog, część 1 (4 wpisy: kolki, osteopata dla niemowlaka, wcześniaki, SI): decyzje zapisane w `RAPORT-CONTENTFUL.md`, sprawdzone w buildzie.
+- [x] 113. Contentful – blog, część 2 (7 wpisów): decyzje i stan w buildzie zapisane w `RAPORT-CONTENTFUL.md`.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 
