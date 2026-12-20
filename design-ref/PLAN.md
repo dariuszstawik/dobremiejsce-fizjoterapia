@@ -53,6 +53,7 @@ Zasady pracy (Contentful, adresy URL, zależności, treści zgodne z KIF, dostę
 - [ ] Mapy Google na `/kontakt` i `/o-nas` wczytują się od razu (punkty 68 i 74, decyzja) – Google może zapisać cookies przed zgodą. Do sprawdzenia w CookieYes: blokowanie iframe Google Maps do czasu zgody na cookies (komponent „Pokaż mapę” usunięty w punkcie 74 – w razie potrzeby do odtworzenia z historii Gita).
 - [ ] Zdjęcie w hero na stronie głównej (`hero-img.webp`) ma tylko 624×636 px (tak samo w makiecie) – na dużych ekranach jest powiększane ok. 1,3× (na ekranach retina więcej) i lekko nieostre. Propozycja: ten sam kadr w 1300 px (`design-ref/assets/baby.jpg`) z kształtem nadanym przez CSS albo nowy eksport wyciętego kształtu w ok. 1600 px.
 - [ ] Placeholdery do uzupełnienia przed publikacją – lista w [`ZMIANY-TRESCI.md`](ZMIANY-TRESCI.md).
+- [ ] Contentful – drobne poprawki i opisy zdjęć do dokończenia: lista na końcu [`RAPORT-CONTENTFUL.md`](RAPORT-CONTENTFUL.md).
 
 ## Rekomendacje zmian treści (do decyzji – niewprowadzone)
 
@@ -558,6 +559,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 112. Contentful – blog, część 1 (4 wpisy: kolki, osteopata dla niemowlaka, wcześniaki, SI): decyzje zapisane w `RAPORT-CONTENTFUL.md`, sprawdzone w buildzie.
 - [x] 113. Contentful – blog, część 2 (7 wpisów): decyzje i stan w buildzie zapisane w `RAPORT-CONTENTFUL.md`.
 - [x] 114. Contentful – aktualności (3 wpisy): decyzje i stan w buildzie zapisane w `RAPORT-CONTENTFUL.md`; zamknięte kwestie nazwiska trenerki i psychologa.
+- [x] 115. Contentful – przegląd zakończony; lista rzeczy do dokończenia (w tym odłożone opisy zdjęć) na końcu `RAPORT-CONTENTFUL.md`.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

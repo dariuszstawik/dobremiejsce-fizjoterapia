@@ -254,7 +254,7 @@ Aktualność o osteopacie to cytat z wypowiedzi samego specjalisty. Zasady dotyc
 ## 4. Inne rzeczy do sprawdzenia w Contentful
 
 1. ✅ **Nazwisko trenerki** – „Katarzyna Gruszecki” potwierdzone przez klienta (19.12.2026), adres `/katarzyna-loranc` zostaje.<br>Poprzednia notatka: We wpisach `trenerPersonalny` i `treningPersonalnyDlaKobietWCiazy` występuje „Katarzyna Gruszecki”, a link prowadzi do `/katarzyna-loranc`. Trzeba potwierdzić aktualne nazwisko. Adres URL zostaje bez zmian. Treść strony profilu zostanie sprawdzona w punkcie 52.
-2. **Opisy zdjęć.** Strona używa pola *Description* zasobu (Media) jako tekstu alternatywnego zdjęcia. Warto uzupełnić je we wszystkich zdjęciach wpisów i usług. Wystarczy krótko opisać, co jest na zdjęciu, bez słów kluczowych.
+2. ⏳ **Opisy zdjęć** – odłożone przez klienta (20.12.2026). Stan w buildzie 20.12.2026: brak opisu – zdjęcia we wpisach `dziecko-odgina-glowke-do-tylu…` i `kolki-niemowlece…`; do poprawy (ogólniki / słowa kluczowe) – `terapia-ortopedyczna` („terapia-ortopedyczna”), `neurologopeda-katowice`, `trener-personalny-dla-dzieci`, blog: osteopata dla niemowlaka („niemowlak”), SI, opieka pooperacyjna.<br>Poprzednia notatka: Strona używa pola *Description* zasobu (Media) jako tekstu alternatywnego zdjęcia. Warto uzupełnić je we wszystkich zdjęciach wpisów i usług. Wystarczy krótko opisać, co jest na zdjęciu, bez słów kluczowych.
 3. ✅ **Psycholog** – zostaje na stronie (decyzja klienta, 19.12.2026).
 
 ## Kontrola wprowadzonych zmian (build 20.12.2026)
@@ -267,3 +267,16 @@ Aktualność o osteopacie to cytat z wypowiedzi samego specjalisty. Zasady dotyc
 - Ponowna kontrola (kolejne buildy 20.12.2026): trzy poprawki z osteopatii, neurologopedy i terapii ortopedycznej oraz wielkie litery u psychologa – jeszcze niewidoczne (sprawdzić, czy wpisy są opublikowane).
 - `/trener-personalny-dla-dzieci` – zmiany widoczne; **„twoje dziecko” nadal małą literą**.
 - `/trening-personalny-dla-kobiet-w-ciazy-i-po-porodzie` – wszystkie zmiany widoczne.
+
+## Do dokończenia w Contentful (stan na 20.12.2026)
+
+- [ ] `osteopatiaDziecica` – usunąć pusty akapit „__” na końcu `body`.
+- [ ] `neurologopeda` – „neurologopedka z bogatym doświadczeniem klinicznym” → „neurologopedka. Przez lata pracowała…”.
+- [ ] `terapiaOrtopedyczna` – nagłówek „Cele terapii?” → „Cele terapii”.
+- [ ] `psychologDziecicy` – „Twoje / Twojego / Twojej” wielką literą (3 miejsca).
+- [ ] `trenerPersonalny` – „jeśli Twoje dziecko:” wielką literą.
+- [ ] `news` „Nowy fizjoterapeuta” – powtórzone „dołącza dołącza”.
+- [ ] Blog – do potwierdzenia, czy bez zmian: `witamy-na-blogu` („profesjonalnego wsparcia”), `moje-dziecko-jeszcze-nie-chodzi…` („skuteczne rozwiązanie”, „doskonale rozumiemy”), `zaburzenia-napiecia…` („może znacząco pomóc”).
+- [ ] Opisy zdjęć (pole *Description*) – odłożone.
+
+Po wprowadzeniu: build kontrolny wszystkich wpisów.
