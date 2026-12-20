@@ -97,6 +97,17 @@ Uwaga: kod strony nie zawiera już bloku „rejestracja wyłącznie telefoniczna
 
 ### 1.3 `terapiaOrtopedyczna` → `/terapia-ortopedyczna`
 
+**Decyzja 20.12.2026 (punkt 107) – wprowadzone przez klienta w Contentful:**
+
+1. lead: „…W Dobrym Miejscu w Katowicach prowadzimy terapię ortopedyczną dostosowaną do potrzeb dzieci i nastolatków.”
+2. body, Sebastian Niemczyk: usunięte tylko słowo „bogatym” („fizjoterapeuta z doświadczeniem w pracy z dziećmi i młodzieżą…”).
+3. body: nagłówek „Cele terapii”, „Terapia ortopedyczna ma na celu:” + lista celów (powrót do sprawności, zmniejszenie bólu i zapobieganie nawrotom, poprawa zakresu ruchu, siły i koordynacji, zmniejszenie ryzyka kontuzji, wspieranie rozwoju układu ruchu).
+4. body: „…by ćwiczenia były dopasowane do wieku, angażujące i motywujące.”
+5. body: „Budujemy relacje, które dają poczucie bezpieczeństwa.”
+6. bannerBody: „…zapraszamy na konsultację. Razem ustalimy plan terapii.”
+
+Tabela poniżej – stan z 25.11.2026.
+
 | Pole | Fragment | Prio | Propozycja |
 |---|---|---|---|
 | lead | „…oferujemy **kompleksową** terapię ortopedyczną… – **z empatią, wiedzą i ogromnym zaangażowaniem**.” | A | „…prowadzimy terapię ortopedyczną dzieci i nastolatków.” |
