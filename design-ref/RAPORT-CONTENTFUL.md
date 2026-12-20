@@ -187,6 +187,13 @@ To wpis z największą liczbą sformułowań do poprawy.
 
 ## 2. Blog (`blogPost`)
 
+**Decyzja 20.12.2026 (punkt 112), część 1 – wprowadzone przez klienta w Contentful (sprawdzone w buildzie 20.12.2026):**
+
+- `kolki-niemowlece-czy-pomoze-wizyta-u-osteopaty`: „Reakcja na terapię bywa różna…” zamiast „bardzo pozytywnie / spektakularnie”; usunięte „dyskomfort jest znacznie mniejszy, a rodzina może w końcu odpocząć”, „osteopatia może wiele pomóc” (→ „warto skonsultować się z osteopatą”), „doświadczony”, „zrobi wszystko, co w jego mocy…”. Bez zmian (decyzja) – „Po 2–3 wizytach w naszej praktyce wiele dzieci wykazuje znaczną poprawę…”, „Tego samego wieczoru płacz może być krótszy…”.
+- `kiedy-warto-zglosic-sie-z-niemowlakiem-do-osteopaty`: wszystkie trzy zmiany (lead, „Delikatne techniki mają na celu…”, bez „z pełnym przekonaniem”).
+- `czy-kazdy-wczesniak-wymaga-rehabilitacji`: „W Dobrym Miejscu zajmujemy się…”, usunięte „wyjątkowe zrozumienie”, „podjąć decyzje”. Bez zmian (decyzja) – „Badania naukowe i nasze doświadczenie w Dobrym Miejscu pokazują…”.
+- `czy-zaburzenia-si-da-sie-wyleczyc`: „…można je wspomagać i niwelować ich wpływ…”, „Od czego zależy przebieg terapii?”, „Zanim odpowiemy”.
+
 Pole `lead` wpisu bloga jest też opisem strony dla Google, więc jego poprawka zmienia jednocześnie opis w wynikach wyszukiwania.
 
 | Wpis (slug) | Pole | Fragment | Prio | Propozycja |
