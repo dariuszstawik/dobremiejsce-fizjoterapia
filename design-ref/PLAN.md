@@ -560,6 +560,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 113. Contentful – blog, część 2 (7 wpisów): decyzje i stan w buildzie zapisane w `RAPORT-CONTENTFUL.md`.
 - [x] 114. Contentful – aktualności (3 wpisy): decyzje i stan w buildzie zapisane w `RAPORT-CONTENTFUL.md`; zamknięte kwestie nazwiska trenerki i psychologa.
 - [x] 115. Contentful – przegląd zakończony; lista rzeczy do dokończenia (w tym odłożone opisy zdjęć) na końcu `RAPORT-CONTENTFUL.md`.
+- [x] 116. Strona główna – „Przyjmujemy też dorosłych”: linki do osteopatii, neurologopedy i treningu dla kobiet w ciąży i po porodzie (podkreślone, WCAG 1.4.1).
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

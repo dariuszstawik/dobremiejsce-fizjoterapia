@@ -1,6 +1,11 @@
 import Image from "next/image";
+import Link from "next/link";
 import { AGE_GROUPS } from "@/app/data/home";
 import { Eyebrow, Pill, Section, SectionHeading, cx } from "@/app/components/ui";
+
+// Link w tekście: podkreślenie odróżnia go od tekstu nie tylko kolorem (WCAG 1.4.1).
+const INLINE_LINK =
+  "font-medium text-link underline decoration-1 underline-offset-2 hover:text-link-hover";
 
 // „W czym możemy pomóc?” – 4 grupy wiekowe: zdjęcie w organicznym kształcie,
 // objawy i pigułki z linkami. Od 760px zdjęcie i tekst na przemian lewo/prawo.
@@ -58,8 +63,19 @@ export default function AgeGroups() {
       </div>
 
       <p className="mx-auto mt-16 max-w-[720px] rounded-card bg-cream px-6 py-4 text-center text-[15px] text-ink-body text-pretty">
-        <b className="font-semibold text-ink">Przyjmujemy też dorosłych</b>: osteopatia, neurologopedia
-        (m.in. porażenie nerwu twarzowego), trening dla kobiet w ciąży i po porodzie.
+        <b className="font-semibold text-ink">Przyjmujemy też dorosłych</b>:{" "}
+        <Link href="/osteopata-dzieciecy" className={INLINE_LINK}>
+          osteopatia
+        </Link>
+        ,{" "}
+        <Link href="/neurologopeda-katowice" className={INLINE_LINK}>
+          neurologopedia
+        </Link>{" "}
+        (m.in. porażenie nerwu twarzowego),{" "}
+        <Link href="/trening-personalny-dla-kobiet-w-ciazy-i-po-porodzie" className={INLINE_LINK}>
+          trening dla kobiet w ciąży i po porodzie
+        </Link>
+        .
       </p>
     </Section>
   );
