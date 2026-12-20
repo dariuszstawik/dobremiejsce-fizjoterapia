@@ -553,6 +553,7 @@ Stare zdjęcia wnętrz pokazywały poprzedni lokal. Nowe zdjęcia skonwertowane 
 - [x] 107. Contentful – `/terapia-ortopedyczna`: decyzje klienta zapisane w `RAPORT-CONTENTFUL.md`, zmiany wprowadzone przez klienta w Contentful.
 - [x] 108. Contentful – `/fizjoterapia-sportowa`: decyzje zapisane w `RAPORT-CONTENTFUL.md`; kontrola zmian wprowadzonych przez klienta w czterech wpisach usług (build 20.12.2026) – 3 drobne poprawki do dokończenia.
 - [x] 109. Contentful – `/psycholog-dzieciecy`: decyzje zapisane w `RAPORT-CONTENTFUL.md`, kontrola zmian w buildzie.
+- [x] 110. Contentful – `/trener-personalny-dla-dzieci`: decyzje zapisane w `RAPORT-CONTENTFUL.md`, kontrola zmian w buildzie.
 
 ### L. Galeria (prośba klientek, decyzja 01.12.2026)
 

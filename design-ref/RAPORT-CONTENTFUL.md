@@ -147,6 +147,10 @@ Uwaga: psycholog został usunięty ze strony głównej (`ZMIANY-TRESCI.md`), ale
 
 ### 1.6 `trenerPersonalny` → `/trener-personalny-dla-dzieci`
 
+**Decyzja 20.12.2026 (punkt 110) – wprowadzone przez klienta w Contentful (sprawdzone w buildzie 20.12.2026):** lead „…Jeśli szukasz zajęć ruchowych dopasowanych do wieku dziecka – jesteś w dobrym miejscu.”; nagłówek „Nad czym pracujemy na treningach?”; „Zajęcia z trenerem personalnym obejmują ćwiczenia siły, koordynacji i równowagi dopasowane do wieku dziecka.”; bannerBody „…pomożemy dobrać formę zajęć.” Bez zmian – „dziecko ćwiczy najlepiej wtedy, gdy…”. **Do dokończenia:** „Warto rozważyć zajęcia, jeśli Twoje dziecko:” (wielka litera).
+
+Tabela poniżej – stan z 25.11.2026.
+
 | Pole | Fragment | Prio | Propozycja |
 |---|---|---|---|
 | lead | „…kogoś, kto pomoże Twojemu dziecku pokochać aktywność fizyczną – i zrobi to **mądrze, bezpiecznie i z uśmiechem**…” | B | „…zajęć ruchowych dopasowanych do wieku dziecka…” |
@@ -245,4 +249,5 @@ Aktualność o osteopacie to cytat z wypowiedzi samego specjalisty. Zasady dotyc
 - `/terapia-ortopedyczna` – zmiany widoczne; **nagłówek „Cele terapii?” ma zbędny znak zapytania**.
 - `/fizjoterapia-sportowa` – zmiany widoczne.
 - `/psycholog-dzieciecy` – zmiany 1–3 widoczne; **„twoje / twojego / twojej” nadal małą literą** w trzech miejscach.
-- Ponowna kontrola (drugi build 20.12.2026): trzy poprawki z osteopatii, neurologopedy i terapii ortopedycznej jeszcze niewidoczne.
+- Ponowna kontrola (kolejne buildy 20.12.2026): trzy poprawki z osteopatii, neurologopedy i terapii ortopedycznej oraz wielkie litery u psychologa – jeszcze niewidoczne (sprawdzić, czy wpisy są opublikowane).
+- `/trener-personalny-dla-dzieci` – zmiany widoczne; **„twoje dziecko” nadal małą literą**.
