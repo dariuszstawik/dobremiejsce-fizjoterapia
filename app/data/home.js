@@ -57,6 +57,7 @@ export const AGE_GROUPS = [
       { label: "Logopedia", href: "/neurologopeda-katowice" },
       { label: "Integracja sensoryczna", href: "/terapia-si-w-katowicach" },
       { label: "Trening personalny", href: "/trener-personalny-dla-dzieci" },
+      { label: "Osteopatia", href: "/osteopata-dzieciecy" },
     ],
   },
   {
@@ -71,7 +72,8 @@ export const AGE_GROUPS = [
     text: "Skolioza i wady postawy, kontuzje sportowe, powrót do sprawności po operacji.",
     links: [
       { label: "Terapia skolioz FITS", href: "/terapia-wad-postawy-u-dzieci" },
-      { label: "Fizjoterapia sportowa i ortopedyczna", href: "/fizjoterapia-sportowa" },
+      { label: "Fizjoterapia sportowa", href: "/fizjoterapia-sportowa" },
+      { label: "Fizjoterapia ortopedyczna", href: "/terapia-ortopedyczna" },
       { label: "Osteopatia", href: "/osteopata-dzieciecy" },
     ],
   },
