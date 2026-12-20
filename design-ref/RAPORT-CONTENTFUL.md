@@ -133,6 +133,10 @@ Tabela poniżej – stan z 25.11.2026.
 
 ### 1.5 `psychologDziecicy` → `/psycholog-dzieciecy`
 
+**Decyzja 20.12.2026 (punkt 109) – wprowadzone przez klienta w Contentful (sprawdzone w buildzie 20.12.2026):** body „…i nieustannie poszerza swoją wiedzę.” (bez „by móc oferować wsparcie na jak najwyższym poziomie”); bannerBody „…jakie wsparcie będzie odpowiednie…”, „W Dobrym Miejscu każdy znajdzie życzliwe przyjęcie.” **Do dokończenia:** „Twoje / Twojego / Twojej” wielką literą (lead, body – akapit o podejściu interdyscyplinarnym, bannerBody). Psycholog zostaje na stronie (decyzja klienta, punkt 89).
+
+Tabela poniżej – stan z 25.11.2026.
+
 | Pole | Fragment | Prio | Propozycja |
 |---|---|---|---|
 | body | „…nieustannie poszerza swoją wiedzę, by móc oferować wsparcie **na jak najwyższym poziomie**.” | A | „…uczestniczy w szkoleniach z zakresu [tematy].” |
@@ -240,3 +244,5 @@ Aktualność o osteopacie to cytat z wypowiedzi samego specjalisty. Zasady dotyc
 - `/neurologopeda-katowice` – zmiany 1 i 3–7 widoczne; **nadal jest „neurologopedka z bogatym doświadczeniem klinicznym”** (punkt 2).
 - `/terapia-ortopedyczna` – zmiany widoczne; **nagłówek „Cele terapii?” ma zbędny znak zapytania**.
 - `/fizjoterapia-sportowa` – zmiany widoczne.
+- `/psycholog-dzieciecy` – zmiany 1–3 widoczne; **„twoje / twojego / twojej” nadal małą literą** w trzech miejscach.
+- Ponowna kontrola (drugi build 20.12.2026): trzy poprawki z osteopatii, neurologopedy i terapii ortopedycznej jeszcze niewidoczne.
