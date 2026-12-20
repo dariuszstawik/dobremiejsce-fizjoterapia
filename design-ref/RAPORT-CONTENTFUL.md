@@ -161,6 +161,10 @@ Tabela poniżej – stan z 25.11.2026.
 
 ### 1.7 `treningPersonalnyDlaKobietWCiazy` → `/trening-personalny-dla-kobiet-w-ciazy-i-po-porodzie`
 
+**Decyzja 20.12.2026 (punkt 111) – wprowadzone przez klienta w Contentful (sprawdzone w buildzie 20.12.2026):** akapit wstępny („…wiemy, że takie obawy i pytania są naturalne. Ćwiczenia dobieramy do etapu ciąży lub połogu…”); „Dlaczego warto…” – wariant minimalny (bez „skutecznie”, „Wspierać regenerację po porodzie”, „może zmniejszać stres”); oba akapity o trenerce bez ocen i obietnic; „Trening dopasowujemy do etapu ciąży lub połogu:”; literówka „trenerka omówi”; nowy bannerBody.
+
+Tabela poniżej – stan z 25.11.2026.
+
 To wpis z największą liczbą sformułowań do poprawy.
 
 | Pole | Fragment | Prio | Propozycja |
@@ -251,3 +255,4 @@ Aktualność o osteopacie to cytat z wypowiedzi samego specjalisty. Zasady dotyc
 - `/psycholog-dzieciecy` – zmiany 1–3 widoczne; **„twoje / twojego / twojej” nadal małą literą** w trzech miejscach.
 - Ponowna kontrola (kolejne buildy 20.12.2026): trzy poprawki z osteopatii, neurologopedy i terapii ortopedycznej oraz wielkie litery u psychologa – jeszcze niewidoczne (sprawdzić, czy wpisy są opublikowane).
 - `/trener-personalny-dla-dzieci` – zmiany widoczne; **„twoje dziecko” nadal małą literą**.
+- `/trening-personalny-dla-kobiet-w-ciazy-i-po-porodzie` – wszystkie zmiany widoczne.
