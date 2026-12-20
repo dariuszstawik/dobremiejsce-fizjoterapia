@@ -119,6 +119,10 @@ Tabela poniżej – stan z 25.11.2026.
 
 ### 1.4 `fizjoterapiaSportowa` → `/fizjoterapia-sportowa`
 
+**Decyzja 20.12.2026 (punkt 108) – wprowadzone przez klienta w Contentful (sprawdzone w buildzie 20.12.2026):** lead „…prowadzimy fizjoterapię dzieci i młodzieży uprawiających sport.”; body „Jeśli ból się powtarza, warto skonsultować go z fizjoterapeutą.”, „…to element profilaktyki kolejnych kontuzji”; bannerBody „…warto skonsultować się z fizjoterapeutą, gdy coś zaczyna boleć…”. Bez zmian – „W Dobrym Miejscu jesteśmy po to, żeby Twoje dziecko mogło wrócić do ruchu – i czerpać z niego radość.”
+
+Tabela poniżej – stan z 25.11.2026.
+
 | Pole | Fragment | Prio | Propozycja |
 |---|---|---|---|
 | lead | „W Dobrym Miejscu **pomożemy mu wrócić do pełnej sprawności** i znowu robić to, co kocha.” | A | „W Dobrym Miejscu prowadzimy fizjoterapię dzieci i młodzieży uprawiających sport.” |
@@ -229,3 +233,10 @@ Aktualność o osteopacie to cytat z wypowiedzi samego specjalisty. Zasady dotyc
 1. **Nazwisko trenerki.** We wpisach `trenerPersonalny` i `treningPersonalnyDlaKobietWCiazy` występuje „Katarzyna Gruszecki”, a link prowadzi do `/katarzyna-loranc`. Trzeba potwierdzić aktualne nazwisko. Adres URL zostaje bez zmian. Treść strony profilu zostanie sprawdzona w punkcie 52.
 2. **Opisy zdjęć.** Strona używa pola *Description* zasobu (Media) jako tekstu alternatywnego zdjęcia. Warto uzupełnić je we wszystkich zdjęciach wpisów i usług. Wystarczy krótko opisać, co jest na zdjęciu, bez słów kluczowych.
 3. **Psycholog.** Patrz uwaga w punkcie 1.5.
+
+## Kontrola wprowadzonych zmian (build 20.12.2026)
+
+- `/osteopata-dzieciecy` – zmiany 1–9 widoczne; **na końcu treści nadal jest akapit „__”** (punkt 10).
+- `/neurologopeda-katowice` – zmiany 1 i 3–7 widoczne; **nadal jest „neurologopedka z bogatym doświadczeniem klinicznym”** (punkt 2).
+- `/terapia-ortopedyczna` – zmiany widoczne; **nagłówek „Cele terapii?” ma zbędny znak zapytania**.
+- `/fizjoterapia-sportowa` – zmiany widoczne.
