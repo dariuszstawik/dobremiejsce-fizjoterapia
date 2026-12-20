@@ -17,8 +17,9 @@ export default function Hero() {
         <HeroTitle>Dobre Miejsce dla rozwoju Twojego dziecka</HeroTitle>
 
         <p className="mt-[22px] max-w-[60ch] text-[clamp(17px,1.1vw,20px)] leading-[1.6] text-ink-lead text-pretty">
-          Fizjoterapia, neurologopedia, integracja sensoryczna i osteopatia – 15 specjalistów pod
-          jednym dachem. Pomagamy od pierwszych dni życia aż po wiek nastoletni.
+          Fizjoterapia dzieci, neurologopedia, integracja sensoryczna i
+          osteopatia – 15 specjalistów pod jednym dachem. Pomagamy od pierwszych
+          dni życia aż po wiek nastoletni.
         </p>
 
         <div className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-4 self-stretch">
@@ -31,7 +32,9 @@ export default function Hero() {
             Umów wizytę
           </a>
           <p className="text-base leading-normal text-ink-lead">
-            <span className="whitespace-nowrap">Nie wiesz, od czego zacząć?</span>
+            <span className="whitespace-nowrap">
+              Nie wiesz, od czego zacząć?
+            </span>
             <br />
             <a
               href={CONTACT.phoneHref}

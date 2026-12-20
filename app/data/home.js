@@ -15,7 +15,10 @@ export const AGE_GROUPS = [
     text: "Asymetria i przekrzywiona główka, wzmożone lub obniżone napięcie mięśni, wcześniactwo, kłopoty ze ssaniem i karmieniem, kolki i ulewanie.",
     links: [
       { label: "Fizjoterapia niemowląt", href: "/rehabilitacja-noworodkow" },
-      { label: "Rehabilitacja wcześniaków", href: "/rehabilitacja-wczesniakow" },
+      {
+        label: "Rehabilitacja wcześniaków",
+        href: "/rehabilitacja-wczesniakow",
+      },
       { label: "Diagnostyka HINE i Prechtla", href: "/diagnostyka-hine" },
       { label: "Neurologopedia", href: "/neurologopeda-katowice" },
       { label: "Osteopatia", href: "/osteopata-dzieciecy" },
@@ -34,7 +37,7 @@ export const AGE_GROUPS = [
     text: "Opóźniony rozwój ruchowy, dziecko mało mówi, nadwrażliwość na dźwięki, dotyk lub ubrania.",
     links: [
       // brak osobnej podstrony fizjoterapii małych dzieci – kierujemy do fizjoterapii niemowląt
-      { label: "Fizjoterapia", href: "/rehabilitacja-noworodkow" },
+      { label: "Fizjoterapia dzieci", href: "/rehabilitacja-noworodkow" },
       { label: "Wady postawy", href: "/terapia-wad-postawy-u-dzieci" },
       { label: "Neurologopedia", href: "/neurologopeda-katowice" },
       { label: "Integracja sensoryczna", href: "/terapia-si-w-katowicach" },
@@ -53,11 +56,13 @@ export const AGE_GROUPS = [
     text: "Wady postawy i stóp, wady wymowy, trudności z koordynacją i koncentracją.",
     links: [
       { label: "Wady postawy", href: "/terapia-wad-postawy-u-dzieci" },
-      { label: "Wkładki ortopedyczne", href: "/wkladki-ortopedyczne-igli-junior" },
+      {
+        label: "Wkładki ortopedyczne",
+        href: "/wkladki-ortopedyczne-igli-junior",
+      },
       { label: "Logopedia", href: "/neurologopeda-katowice" },
       { label: "Integracja sensoryczna", href: "/terapia-si-w-katowicach" },
       { label: "Trening personalny", href: "/trener-personalny-dla-dzieci" },
-      { label: "Osteopatia", href: "/osteopata-dzieciecy" },
     ],
   },
   {
@@ -72,8 +77,10 @@ export const AGE_GROUPS = [
     text: "Skolioza i wady postawy, kontuzje sportowe, powrót do sprawności po operacji.",
     links: [
       { label: "Terapia skolioz FITS", href: "/terapia-wad-postawy-u-dzieci" },
-      { label: "Fizjoterapia sportowa", href: "/fizjoterapia-sportowa" },
-      { label: "Fizjoterapia ortopedyczna", href: "/terapia-ortopedyczna" },
+      {
+        label: "Fizjoterapia sportowa i ortopedyczna",
+        href: "/fizjoterapia-sportowa",
+      },
       { label: "Osteopatia", href: "/osteopata-dzieciecy" },
     ],
   },
@@ -104,11 +111,12 @@ export const HOW_WE_WORK = [
 ];
 
 // „Poznaj nasz zespół” – założycielki.
+// UWAGA: [w nawiasach] placeholdery do uzupełnienia przed publikacją (design-ref/ZMIANY-TRESCI.md).
 export const FOUNDERS = [
   {
     name: "Kamila Włodarczyk",
     role: "Fizjoterapeutka dziecięca, specjalizuje się w terapii wcześniaków",
-    bio: "Pracuje w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Szpitalu Miejskim w Rudzie Śląskiej, na oddziałach neonatologicznych. Prowadzi diagnostykę i terapię niemowląt, stosuje metodę NDT-Bobath. Współzałożycielka Dobrego Miejsca.",
+    bio: "Pracuje w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Szpitalu Miejskim w Rudzie Śląskiej [sprawdzić], na oddziałach neonatologicznych [sprawdzić]. Prowadzi diagnostykę i terapię niemowląt, w tym metodami [np. NDT-Bobath, HINE – uzupełnić kursy]. Współzałożycielka Dobrego Miejsca.",
     img: "/home/kamila.jpg",
     href: "/kamila-wlodarczyk",
     cta: "więcej o Kamili",
@@ -116,14 +124,14 @@ export const FOUNDERS = [
   {
     name: "Martyna Cesarczyk",
     role: "Fizjoterapeutka dziecięca, specjalizuje się w terapii dzieci z mózgowym porażeniem dziecięcym",
-    bio: "Pracowała m.in. w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Centrum Intensywnej Terapii Olinek w Warszawie. W Dobrym Miejscu prowadzi głównie terapię niemowląt i dzieci do 2. roku życia. Współzałożycielka Dobrego Miejsca.",
+    bio: "Pracowała w Górnośląskim Centrum Zdrowia Dziecka w Katowicach oraz w Centrum Terapii Olinek w Warszawie [sprawdzić nazwę]. Prowadzi terapię dzieci [zakres wiekowy / metody – uzupełnić]. Współzałożycielka Dobrego Miejsca.",
     img: "/home/martyna.jpg",
     href: "/martyna-cesarczyk",
     cta: "więcej o Martynie",
   },
 ];
 
-// Liczba specjalistów (potwierdzona przez klienta 18.12.2026)
+// Liczba specjalistów – do potwierdzenia (ZMIANY-TRESCI.md)
 export const TEAM_SIZE = 15;
 
 // „Jak umówić pierwszą wizytę?” – kroki.
@@ -146,7 +154,11 @@ export const FIRST_VISIT_STEPS = [
 // sprawdź, czy te wartości nadal są najniższymi cenami w danej kategorii.
 export const SAMPLE_PRICES = [
   { name: "Fizjoterapia dzieci", time: "45 min", price: "180 zł" },
-  { name: "Wizyta diagnostyczna fizjoterapeutyczna", time: "1 h", price: "230 zł" },
+  {
+    name: "Wizyta diagnostyczna fizjoterapeutyczna",
+    time: "1 h",
+    price: "230 zł",
+  },
   { name: "Terapia integracji sensorycznej", time: "45 min", price: "180 zł" },
   { name: "Logopedia / neurologopedia", time: "30 min", price: "130 zł" },
   { name: "Osteopatia", time: "", price: "230 zł" },
