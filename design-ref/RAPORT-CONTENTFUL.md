@@ -234,6 +234,8 @@ Wpisy `witamy-na-blogu2` i `zaburzenia-napiecia-miesniowego-u-niemowlakow2` nie 
 
 ## 3. Aktualności (`news`)
 
+**Decyzja 20.12.2026 (punkt 114) – wprowadzone przez klienta w Contentful (build 20.12.2026):** `nowy-fizjoterapeuta` – „który w pracy zajmuje się głównie ortopedią…”, bez „skutecznie wspierać”, bez „specjalistycznej”; **do poprawy: powtórzone „dołącza dołącza”**. `osteopata-w-dobrym-miejscu` – usunięte „prowadzonych przez najlepszych specjalistów…”; bez zmian (decyzja) – „praca jest jednocześnie pasją”, „na najwyższym poziomie”. `zmiana-cennika-od-wrzesnia-2026` – „W ostatnim czasie przenieśliśmy się do nowego, większego gabinetu… rosnących kosztów prowadzenia gabinetu.”
+
 | Wpis (slug) | Pole | Fragment | Prio | Propozycja |
 |---|---|---|---|---|
 | `nowy-fizjoterapeuta` | body | „…nowy fizjoterapeuta **specjalizujący się** w ortopedii dzieci i młodzieży…” | A | „…fizjoterapeuta, który w pracy zajmuje się głównie ortopedią dzieci i młodzieży…” (chyba że ma formalną specjalizację) |
@@ -251,9 +253,9 @@ Aktualność o osteopacie to cytat z wypowiedzi samego specjalisty. Zasady dotyc
 
 ## 4. Inne rzeczy do sprawdzenia w Contentful
 
-1. **Nazwisko trenerki.** We wpisach `trenerPersonalny` i `treningPersonalnyDlaKobietWCiazy` występuje „Katarzyna Gruszecki”, a link prowadzi do `/katarzyna-loranc`. Trzeba potwierdzić aktualne nazwisko. Adres URL zostaje bez zmian. Treść strony profilu zostanie sprawdzona w punkcie 52.
+1. ✅ **Nazwisko trenerki** – „Katarzyna Gruszecki” potwierdzone przez klienta (19.12.2026), adres `/katarzyna-loranc` zostaje.<br>Poprzednia notatka: We wpisach `trenerPersonalny` i `treningPersonalnyDlaKobietWCiazy` występuje „Katarzyna Gruszecki”, a link prowadzi do `/katarzyna-loranc`. Trzeba potwierdzić aktualne nazwisko. Adres URL zostaje bez zmian. Treść strony profilu zostanie sprawdzona w punkcie 52.
 2. **Opisy zdjęć.** Strona używa pola *Description* zasobu (Media) jako tekstu alternatywnego zdjęcia. Warto uzupełnić je we wszystkich zdjęciach wpisów i usług. Wystarczy krótko opisać, co jest na zdjęciu, bez słów kluczowych.
-3. **Psycholog.** Patrz uwaga w punkcie 1.5.
+3. ✅ **Psycholog** – zostaje na stronie (decyzja klienta, 19.12.2026).
 
 ## Kontrola wprowadzonych zmian (build 20.12.2026)
 
