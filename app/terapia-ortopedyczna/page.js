@@ -1,46 +1,13 @@
-import Navbar from "@/app/components/navbar";
 import PageTemplate from "@/app/components/page-template";
 import { client } from "@/lib/contentful/client";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
 
-// Dynamiczne generowanie metadanych
-// export async function generateMetadata({ params }) {
-//   const { slug } = params;
-//   const blogPost = await getContentfulBlogPosts(slug);
-
-//   const imageUrl = blogPost.fields.image
-//     ? `https:${blogPost.fields.image.fields.file.url}`
-//     : "https://dobremiejsce-fizjoterapia.pl/dobremiejsce009.jpg";
-
-//   return {
-//     title: `${blogPost.fields.title || "Blog"} | Dobre Miejsce`,
-//     description: blogPost.fields.lead,
-//     openGraph: {
-//       title: `${blogPost.fields.title || "Blog"} | Dobre Miejsce`,
-//       description: blogPost.fields.lead,
-//       url: `https://dobremiejsce-fizjoterapia.pl/blog/${slug}`,
-//       siteName: "Dobre Miejsce - fizjoterapia dzieci",
-//       locale: "pl_PL",
-//       type: "website",
-
-//       images: [
-//         {
-//           url: imageUrl,
-//           width: blogPost.fields.image?.fields.file.details.image.width || 1200,
-//           height:
-//             blogPost.fields.image?.fields.file.details.image.height || 800,
-//           alt:
-//             blogPost.fields.image?.fields.description || "Fizjoterapia dzieci",
-//         },
-//       ],
-//     },
-//   };
-// }
+const DESCRIPTION =
+  "Terapia ortopedyczna dzieci i młodzieży w Katowicach: ból kolan, stóp i pleców, powrót do sprawności po urazach i zabiegach. Dobre Miejsce, ul. Waltera-Jankego 48/1, tel. 577 611 464.";
 
 export const metadata = {
   title: "Terapia ortopedyczna dla dzieci i młodzieży Katowice | Dobre Miejsce",
-  description:
-    "Czy Twoje dziecko skarży się na ból kolan, stóp lub pleców? A może przeszło uraz lub zabieg chirurgiczny i potrzebuje wsparcia w powrocie do sprawności? W Dobrym Miejscu w Katowicach oferujemy kompleksową terapię ortopedyczną, dostosowaną do potrzeb dzieci i nastolatków – z empatią, wiedzą i ogromnym zaangażowaniem.",
+  description: DESCRIPTION,
   robots: {
     index: true,
     follow: true,
@@ -49,9 +16,8 @@ export const metadata = {
   openGraph: {
     title:
       "Terapia ortopedyczna dla dzieci i młodzieży Katowice | Dobre Miejsce",
-    description:
-      "Czy Twoje dziecko skarży się na ból kolan, stóp lub pleców? A może przeszło uraz lub zabieg chirurgiczny i potrzebuje wsparcia w powrocie do sprawności? W Dobrym Miejscu w Katowicach oferujemy kompleksową terapię ortopedyczną, dostosowaną do potrzeb dzieci i nastolatków – z empatią, wiedzą i ogromnym zaangażowaniem.",
-    url: "https://dobremiejsce-fizjoterapia.pl/rehabilitacja-wczesniakow",
+    description: DESCRIPTION,
+    url: "https://dobremiejsce-fizjoterapia.pl/terapia-ortopedyczna",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
     type: "website",
@@ -79,18 +45,13 @@ export default async function TerapiaOrtopedyczna() {
 
   return (
     <>
-      <Navbar />
       <PageTemplate
-        // isBlog
         title={content.fields.title}
         lead={content.fields.lead}
         img={`https:${
           content.fields.image ? content.fields.image.fields.file.url : ""
-        }`} //content.fields.image ? content.fields.image.fields.file.url : ""}
-        // alt={
-        //   content.fields.image ? content.fields.image.fields.description : ""
-        // }
-        alt=""
+        }`}
+        alt={content.fields.image?.fields?.description || ""}
         bannerTitle={content.fields.bannerTitle || ""}
         bannerBody={documentToReactComponents(content.fields.bannerBody) || ""}
       >

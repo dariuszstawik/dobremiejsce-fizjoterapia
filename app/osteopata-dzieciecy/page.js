@@ -1,12 +1,13 @@
-import Navbar from "@/app/components/navbar";
 import PageTemplate from "@/app/components/page-template";
 import { client } from "@/lib/contentful/client";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
 
+const DESCRIPTION =
+  "Osteopata dla niemowląt, dzieci i dorosłych w Katowicach. W Dobrym Miejscu osteopatia jest połączona z fizjoterapią dziecięcą. ul. Waltera-Jankego 48/1, tel. 577 611 464.";
+
 export const metadata = {
   title: "Osteopata dziecięcy Katowice | Dobre Miejsce",
-  description:
-    "Osteopatia to delikatne, holistyczne podejście do zdrowia Twojego dziecka. W Dobrym Miejscu łączymy osteopatię z fizjoterapią, aby zapewnić Waszym maluchom kompleksową opiekę od pierwszych dni życia.",
+  description: DESCRIPTION,
   robots: {
     index: true,
     follow: true,
@@ -14,9 +15,8 @@ export const metadata = {
 
   openGraph: {
     title: "Osteopata dziecięcy Katowice | Dobre Miejsce",
-    description:
-      "Osteopatia to delikatne, holistyczne podejście do zdrowia Twojego dziecka. W Dobrym Miejscu łączymy osteopatię z fizjoterapią, aby zapewnić Waszym maluchom kompleksową opiekę od pierwszych dni życia.",
-    url: "https://dobremiejsce-fizjoterapia.pl/osteopatia-dziecieca",
+    description: DESCRIPTION,
+    url: "https://dobremiejsce-fizjoterapia.pl/osteopata-dzieciecy",
     siteName: "Dobre Miejsce - fizjoterapia dzieci",
     locale: "pl_PL",
     type: "website",
@@ -44,18 +44,13 @@ export default async function OsteopataDzieciecy() {
 
   return (
     <>
-      <Navbar />
       <PageTemplate
-        // isBlog
         title={content.fields.title}
         lead={content.fields.lead}
         img={`https:${
           content.fields.image ? content.fields.image.fields.file.url : ""
-        }`} //content.fields.image ? content.fields.image.fields.file.url : ""}
-        // alt={
-        //   content.fields.image ? content.fields.image.fields.description : ""
-        // }
-        alt=""
+        }`}
+        alt={content.fields.image?.fields?.description || ""}
         bannerTitle={content.fields.bannerTitle || ""}
         bannerBody={documentToReactComponents(content.fields.bannerBody) || ""}
       >

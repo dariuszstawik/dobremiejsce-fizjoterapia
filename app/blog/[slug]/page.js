@@ -1,7 +1,9 @@
-import Navbar from "@/app/components/navbar";
 import PageTemplate from "@/app/components/page-template";
 import { client } from "@/lib/contentful/client";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
+import RelatedPosts from "@/app/components/related-posts";
+
+const RELATED_COUNT = 3;
 
 export async function generateStaticParams() {
   const res = await client.getEntries({ content_type: "blogPost" });
@@ -54,30 +56,34 @@ async function getContentfulBlogPosts(slug) {
   return resNewsPosts.items[0];
 }
 
+// „Przeczytaj też” – lista wpisów blogPost (zapytanie dodane za zgodą, punkt 20 planu)
+async function getOtherBlogPosts(slug) {
+  const res = await client.getEntries({ content_type: "blogPost" });
+  return res.items.filter((p) => p.fields.slug !== slug).slice(0, RELATED_COUNT);
+}
+
 export default async function Page({ params }) {
   const { slug } = await params;
-  const blogPost = await getContentfulBlogPosts(slug);
-
-  console.log(blogPost);
+  const [blogPost, otherPosts] = await Promise.all([
+    getContentfulBlogPosts(slug),
+    getOtherBlogPosts(slug),
+  ]);
 
   return (
     <>
-      <Navbar />
       <PageTemplate
         isBlog
         title={blogPost.fields.title}
         lead={blogPost.fields.lead}
         img={`https:${
           blogPost.fields.image ? blogPost.fields.image.fields.file.url : ""
-        }`} //blogPost.fields.image ? blogPost.fields.image.fields.file.url : ""}
-        // alt={
-        //   blogPost.fields.image ? blogPost.fields.image.fields.description : ""
-        // }
-        alt=""
+        }`}
+        alt={blogPost.fields.image?.fields?.description || ""}
         imgHeight={blogPost.fields.imgHeight}
       >
         {documentToReactComponents(blogPost.fields.body)}
       </PageTemplate>
+      <RelatedPosts posts={otherPosts} />
     </>
   );
 }

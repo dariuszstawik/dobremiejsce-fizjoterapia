@@ -1,8 +1,6 @@
 import { client } from "@/lib/contentful/client";
-import BlogCard from "../components/blog-card";
 import BlogList from "../components/blog-list";
-import Navbar from "../components/navbar";
-import SectionTitle from "../components/section-title";
+import { Container, Eyebrow } from "../components/ui";
 
 export const metadata = {
   title: "Blog Dobre Miejsce – pytania rodziców, porady specjalistów",
@@ -39,18 +37,23 @@ export default async function Blog() {
   const blogPosts = await getContentfulContent();
 
   return (
-    <>
-      <Navbar />
-      <section className="container pt-32 mb-44 px-4 mt-12 md:pt-24 mx-auto max-w-[90%] ">
-        <img
-          src="/blob3.svg"
-          className="w-[1024px] absolute bottom-64 -left-32 -z-10"
-        />
-        <SectionTitle title="Blog: pytania rodziców" />
-        <div className="w-full flex flex-wrap gap-16 justify-center items-center ">
-          {blogPosts && <BlogList blogPosts={blogPosts} amount={6} />}
-        </div>
-      </section>
-    </>
+    <section className="bg-white">
+      <Container className="pb-section pt-[clamp(32px,4.5vw,56px)]">
+        <header className="mb-[clamp(40px,5vw,56px)] flex flex-col items-start">
+          <Eyebrow>Blog</Eyebrow>
+          <h1 className="mt-2 text-h1-sub text-ink-heading">Blog: pytania rodziców</h1>
+          <p className="mt-[18px] max-w-[68ch] text-[clamp(17px,1.1vw,19px)] leading-[1.6] text-ink-lead text-pretty">
+            Specjaliści Dobrego Miejsca odpowiadają na pytania rodziców dotyczące wcześniaków,
+            napięcia mięśniowego, integracji sensorycznej, wad postawy, mowy i karmienia.
+          </p>
+        </header>
+
+        {blogPosts?.length ? (
+          <BlogList blogPosts={blogPosts} amount={9} />
+        ) : (
+          <p className="text-ink-body">Wkrótce pojawią się tu pierwsze wpisy.</p>
+        )}
+      </Container>
+    </section>
   );
 }

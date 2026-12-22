@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { CONTACT } from "./app/data/site";
 
 export function middleware(request) {
   const isMaintenanceMode = process.env.MAINTENANCE_MODE === "true";
@@ -10,37 +11,53 @@ export function middleware(request) {
   if (isMaintenanceMode && !isPublicFile) {
     // Zwracamy czysty HTML bezpośrednio, co gwarantuje status 503
     return new NextResponse(
-      `
-      <!DOCTYPE html>
-      <html lang="pl">
-        <head>
-          <meta charset="UTF-8">
-          <meta name="viewport" content="width=device-width, initial-scale=1.0">
-          <script src="https://cdn.tailwindcss.com"></script>
-          <title>Strona w budowie</title>
-        </head>
-        <body class="bg-gray-50 flex items-center justify-center min-h-screen px-4">
-          <div class="max-w-md w-full text-center space-y-6 bg-white p-10 rounded-xl shadow-lg border border-gray-100">
-            <div class="text-6xl">🛠️</div>
-            <h1 class="text-3xl font-bold text-gray-900 tracking-tight">Strona w budowie</h1>
-            <p class="text-gray-600 text-lg">
-              Zapraszamy wkrótce!<br>
-              <span class="font-semibold text-gray-800">Tel. 577 611 464</span>
-            </p>
-            <div class="pt-4">
-              <div class="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden">
-                <div class="h-full bg-orange-300 w-2/3 mx-auto"></div>
-              </div>
-            </div>
-          </div>
-        </body>
-      </html>
-      `,
+      `<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Przerwa techniczna</title>
+    <style>
+      /* style w pliku – bez zewnętrznych skryptów (kolory i kształty jak na stronie) */
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+        padding: 24px; background: #FFF7EE; color: #1F1B18;
+        font-family: Figtree, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+      .card { width: 100%; max-width: 448px; padding: 40px; text-align: center; background: #fff;
+        border-radius: 20px; box-shadow: 0 10px 30px rgba(120, 60, 20, .10); }
+      .logo { width: 72px; height: 72px; }
+      h1 { margin: 20px 0 0; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.2; letter-spacing: -.015em; color: #2E2925; }
+      p { margin: 12px 0 0; font-size: 18px; color: #524A44; }
+      a { color: #1F1B18; font-weight: 600; text-decoration: none; }
+      a:hover { color: #C9431A; text-decoration: underline; }
+      a:focus-visible { outline: 3px solid #1F1B18; outline-offset: 3px; border-radius: 4px; }
+      .btn { display: inline-flex; align-items: center; min-height: 48px; margin-top: 20px; padding: 0 24px; border-radius: 9999px;
+        background: #C9431A; color: #fff; box-shadow: 0 10px 22px rgba(201,67,26,.22); }
+      .btn:hover { background: #A63610; color: #fff; text-decoration: none; }
+      .bar { margin-top: 24px; height: 6px; border-radius: 9999px; background: #FFEFE0; overflow: hidden; }
+      .bar span { display: block; width: 66%; height: 100%; margin: 0 auto; border-radius: 9999px; background: #FFCEA0; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <img class="logo" src="/logo-dm-znak.svg" alt="Dobre Miejsce" width="72" height="72">
+      <h1>Przerwa techniczna</h1>
+      <p>
+        Strona wróci za chwilę.<br>
+        <a href="tel:+48577611464">Tel. 577 611 464</a>
+      </p>
+      <a class="btn" href="${CONTACT.bookingUrl}">Umów wizytę online</a>
+      <div class="bar" aria-hidden="true"><span></span></div>
+    </main>
+  </body>
+</html>
+`,
       {
         status: 503,
         headers: {
           "content-type": "text/html; charset=utf-8",
-          "Retry-After": "14400", // Sugestia dla Google, by wróciło za godzinę
+          "Retry-After": "14400", // sugestia dla Google, by wróciło za 4 godziny (14400 s)
         },
       },
     );
