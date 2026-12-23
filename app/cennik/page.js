@@ -268,8 +268,14 @@ const pricelistData = [
         price: "220 zł",
       },
       { title: "Terapia logopedyczna", description: "30 min", price: "150 zł" },
-      { title: "Terapia logopedyczna", description: "45 min", price: "170 zł" },
-      { title: "Terapia logopedyczna", description: "1h", price: "180 zł" },
+      { title: "Terapia logopedyczna", description: "45 min", price: "160 zł" },
+      // Do potwierdzenia, czy usługa jest aktualna:
+      // { title: "Terapia logopedyczna", description: "1h", price: "180 zł" },
+      {
+        title: "Opinia logopedyczna",
+        description: "Czas na wydanie – tydzień",
+        price: "100 zł (pierwszorazowa, kolejne – bezpłatnie)",
+      },
     ],
   },
   {
